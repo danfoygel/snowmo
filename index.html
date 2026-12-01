@@ -290,6 +290,17 @@ select,input[type=number]{width:100%;font:inherit;font-size:.92rem;padding:8px 1
 .dot{fill:var(--data);stroke:var(--surface);stroke-width:2}
 .xhair{stroke:var(--ink-2);stroke-width:1;stroke-dasharray:3 3}
 
+.ladder{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:end}
+@media (max-width:900px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}}
+@media (max-width:480px){.ladder{grid-template-columns:minmax(0,1fr)}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:var(--shadow)}
+.step .bar{height:var(--h);background:linear-gradient(180deg,var(--data),var(--data-2));border-radius:8px 8px 3px 3px;margin-bottom:12px}
+@media (max-width:900px){.step .bar{height:10px;width:var(--w)}}
+.step h4{margin-bottom:.15em}
+.step .age{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.04em}
+.step p{font-size:.84rem;color:var(--ink-2);margin:.4em 0 0}
+.rrow.ref .rbar{background:repeating-linear-gradient(135deg,var(--muted) 0 4px,transparent 4px 7px);border:1px solid var(--muted)}
+.rrow.ref .rl{color:var(--muted);font-style:italic}
 footer{margin-top:80px;padding:40px 0 60px;border-top:1px solid var(--line);background:var(--surface);font-size:.88rem;color:var(--ink-2)}
 footer h4{color:var(--ink)}
 footer ul{padding-left:1.1em}
@@ -302,7 +313,7 @@ footer ul{padding-left:1.1em}
   <div class="wrap">
     <a class="brand" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2 2.5M12 2l2 2.5M12 22l-2-2.5M12 22l2-2.5"/></svg>Sled School</a>
     <div class="navlinks" id="navlinks">
-      <a href="#start">Start</a><a href="#anatomy">Anatomy</a><a href="#types">Types</a><a href="#riding">Riding</a><a href="#weight">Weight</a><a href="#engines">Engines</a><a href="#power">Power</a><a href="#brands">Brands</a><a href="#reliability">Reliability</a><a href="#maintenance">Maintenance</a><a href="#prices">Prices</a><a href="#newused">New vs used</a><a href="#cost">True cost</a><a href="#gear">Gear &amp; safety</a><a href="#finder">Sled finder</a><a href="#glossary">Glossary</a>
+      <a href="#start">Start</a><a href="#anatomy">Anatomy</a><a href="#types">Types</a><a href="#riding">Riding</a><a href="#weight">Weight</a><a href="#engines">Engines</a><a href="#noise">Noise &amp; emissions</a><a href="#power">Power</a><a href="#brands">Brands</a><a href="#reliability">Reliability</a><a href="#maintenance">Maintenance</a><a href="#prices">Prices</a><a href="#newused">New vs used</a><a href="#cost">True cost</a><a href="#gear">Gear &amp; safety</a><a href="#finder">Sled finder</a><a href="#glossary">Glossary</a>
     </div>
     <button class="themebtn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
   </div>
@@ -436,7 +447,7 @@ footer ul{padding-left:1.1em}
           <tr><td>Mountain / deep snow</td><td>146–175" × 2.5–3.25"</td><td>~36–40" (narrow)</td><td>410–480 lb</td><td>850 2-stroke, turbos</td><td>Steep, deep powder, sidehilling</td><td>Trails (tippy, wears slides, overheats)</td></tr>
           <tr><td>Touring / 2-up</td><td>137–154" × 1.25–1.6"</td><td>~42–43"</td><td>580–720 lb</td><td>4-stroke ACE, 600 2-stroke, turbo 4-stroke</td><td>Passenger comfort, long days, storage</td><td>Agility, deep snow</td></tr>
           <tr><td>Utility / work</td><td>146–156" × 1.5–2.0", 20–24" wide</td><td>~38–43"</td><td>580–760 lb</td><td>Fan-cooled, 4-stroke, 600–850</td><td>Towing, hauling, ice fishing, trapping</td><td>Speed, trail handling</td></tr>
-          <tr><td>Youth / entry</td><td>~95–137" × 0.75–1.25"</td><td>Narrow to standard</td><td>150–480 lb</td><td>120–200cc 4-stroke; 550/600 fan or EFI</td><td>Learning, kids, light trail use</td><td>Power, deep snow</td></tr>
+          <tr><td>Youth / entry</td><td>~67–137" × 0.75–1.25"</td><td>Narrow to standard</td><td>150–480 lb</td><td>120–200cc 4-stroke; 550/600 fan or EFI</td><td>Learning, kids, light trail use</td><td>Power, deep snow</td></tr>
         </tbody>
       </table>
     </div>
@@ -483,6 +494,25 @@ footer ul{padding-left:1.1em}
       <div class="card"><h4>2 · Flotation</h4><p class="small">In deep snow every pound has to be held up by track area. A 250 lb rider on a 146" track sinks more than a 160 lb rider on the same sled. Heavier riders who go off-trail should go one size up in track length, or pick a taller lug.</p></div>
       <div class="card"><h4>3 · Power-to-weight</h4><p class="small">A 600-class sled with a 150 lb rider feels very different with a 260 lb rider. That matters most in powder and at altitude. On groomed trails, a 600 has plenty for nearly anyone.</p></div>
     </div>
+
+    <h3 style="margin-top:40px">The other end: how light is too light?</h3>
+    <p class="muted" style="max-width:780px">There's no published minimum rider weight for adult sleds either. What limits a light or small rider is <b>control and fit</b>, not the machine's load rating. A 500 lb sled has to be steered, leaned, and sometimes dug out by the person riding it.</p>
+    <div class="grid g4">
+      <div class="card"><h4>Strength &amp; reach</h4><p class="small">Can the rider hold the bars at full lock, reach the brake and throttle comfortably, keep their feet in the toe holds, and lean the sled into a corner? Can they help lift a stuck ski or tip a 500 lb sled back upright? <b>Electric power steering (EPS)</b>, low risers, and a lighter chassis help a lot.</p></div>
+      <div class="card"><h4>Suspension too stiff</h4><p class="small">Below roughly 140 lb with gear, stock springs barely compress. The ride is harsh, the skis can go light, and the sled skates in corners. Back off the preload, loosen limiter straps, or fit lighter springs, a cheap fix any dealer can do.</p></div>
+      <div class="card"><h4>Too much power</h4><p class="small">Light riders get more power-to-weight for free: a 600 with a 120 lb rider accelerates like an 850 with a 200 lb rider. That's fun for an expert and a handful for a beginner. Smaller engines or adjustable power and speed modes are smarter for light, new riders.</p></div>
+      <div class="card"><h4>A bonus in powder</h4><p class="small">Light riders float better and get stuck less, so they can get away with a shorter track off-trail. Mountain sleds are popular with lighter riders for this reason.</p></div>
+    </div>
+
+    <h4 style="margin:26px 0 12px">Kids and smaller riders: the size ladder</h4>
+    <div class="ladder">
+      <div class="step"><div class="bar" style="--h:28px;--w:20%"></div><span class="age">AGES ~6–9</span><h4>120cc youth</h4><p>A few hp, speed-limited (e.g. the Arctic Cat ZR 120 is governed to 8 mph). Adult supervision, ideally on private land. <i>Arctic Cat ZR 120 ($4,199), Ski-Doo / Lynx 120s.</i></p></div>
+      <div class="step"><div class="bar" style="--h:48px;--w:40%"></div><span class="age">AGES ~10–13</span><h4>200cc youth</h4><p>About 10 hp with a governor (the Polaris INDY 200 tops out at 30 mph). A real trail machine for kids. <i>Polaris INDY 200 ($5,799), Ski-Doo MXZ 200 ($5,649), Arctic Cat ZR 200 ($5,699).</i></p></div>
+      <div class="step"><div class="bar" style="--h:70px;--w:60%"></div><span class="age">TEENS · SMALL ADULTS</span><h4>Mid-size / beginner</h4><p>Smaller chassis or tamer engines: Arctic Cat XF 400 (397cc single), Ski-Doo NEO models, fan-cooled 550s. Good for teens and anyone small or new.</p></div>
+      <div class="step"><div class="bar" style="--h:92px;--w:80%"></div><span class="age">EXPERIENCED TEENS · ADULTS</span><h4>Entry full-size</h4><p>A 600-class trail sled or a 4-stroke ACE, with the suspension set up for the rider's weight.</p></div>
+      <div class="step"><div class="bar" style="--h:112px;--w:100%"></div><span class="age">ADULTS</span><h4>Full-size performance</h4><p>850s, turbos, and mountain sleds. Owner's manuals for full-size sleds commonly state a minimum operator age (often 16), so check yours.</p></div>
+    </div>
+    <div class="callout info"><p><b>Fit beats age.</b> Before moving a child up, check that they can reach and fully work the throttle and brake, steer at full lock, and keep their feet on the boards. <b>Legal ages vary by state and province.</b> Many let kids around 12 and older ride public trails once they've passed a safety course, while younger children may be limited to private land or direct adult supervision. Always use the <b>tether kill switch</b>. As passengers, kids should be able to reach the footrests and hold the passenger handgrips, and they shouldn't ride in front of the driver.</p></div>
     <div class="callout">
       <p><b>Where real limits <em>do</em> exist:</b> two-up and touring sleds are rated for two riders. Utility sleds list <b>towing</b> limits for sleds and trailers (often in the high hundreds to over 1,000 lb on purpose-built work machines). Racks and tunnel bags have their own cargo limits. Youth sleds are sized for child riders and often have rider age and weight guidance. Your owner's manual and the decals on the sled are the authority, so check them.</p>
     </div>
@@ -491,7 +521,7 @@ footer ul{padding-left:1.1em}
       <div class="tool-head"><span class="badge">Tool</span><h3>Load &amp; flotation explorer</h3></div>
       <div class="tool-body">
         <div>
-          <div class="field"><label for="wRider">Rider weight (with gear) <output id="wRiderO"></output></label><input type="range" id="wRider" min="90" max="350" step="5" value="210"></div>
+          <div class="field"><label for="wRider">Rider weight (with gear) <output id="wRiderO"></output></label><input type="range" id="wRider" min="60" max="350" step="5" value="210"></div>
           <div class="field"><label for="wPass">Passenger (with gear) <output id="wPassO"></output></label><input type="range" id="wPass" min="0" max="300" step="5" value="0"></div>
           <div class="field"><label for="wCargo">Cargo &amp; fuel <output id="wCargoO"></output></label><input type="range" id="wCargo" min="0" max="200" step="5" value="75"></div>
           <div class="field"><label>Sled type</label>
@@ -586,11 +616,63 @@ footer ul{padding-left:1.1em}
   </div>
 </section>
 
+<!-- ============ NOISE & EMISSIONS ============ -->
+<section class="chapter" id="noise">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">07 · NOISE &amp; EMISSIONS</span>
+      <h2>How loud, and how clean?</h2>
+      <p>Snowmobiles used to be known for their scream and blue smoke. Industry sound certification (since the 1970s), federal emission standards (since 2006), and direct-injection and four-stroke engines changed that a lot. Real differences remain, though, and they affect trail access, your riding partners, your neighbors, and your own hearing.</p>
+    </div>
+
+    <h3>Noise</h3>
+    <div class="grid g2">
+      <div class="card">
+        <div class="charthead"><h3 style="font-size:1.25rem">Sound limits, in context (dBA)</h3><button class="viewtoggle" data-table="tblNoise">Show table</button></div>
+        <div class="rchart" id="noiseChart"></div>
+        <div class="datatable" id="tblNoise"></div>
+        <p class="small" style="margin:12px 0 0">The sled limits are measured 50 ft from a passing machine. Striped bars are everyday reference points. Every +10 dB sounds roughly <b>twice as loud</b>, so a 78 dB sled at full throttle sounds about twice as loud as a 67 dB Yellowstone-approved sled cruising past.</p>
+      </div>
+      <div class="grid" style="align-content:start">
+        <div class="card"><h4>📏 The rules</h4><p class="small">New sleds are certified to the <b>SAE J192</b> test: no more than <b>78 dBA at full throttle</b>, measured 50 ft away. A 15 mph pass-by limit of 73 dBA has applied to sleds built since 1980. An <b>SSCC</b> (Snowmobile Safety and Certification Committee) label or exhaust stamp is accepted as proof of compliance in many states. Altering the exhaust to make it louder is illegal in most snowbelt states.</p></div>
+        <div class="card"><h4>🤫 Quietest to loudest</h4><p class="small"><b>Electric</b> (mostly track and wind noise) → <b>four-stroke</b> → <b>direct-injection two-stroke</b> → older carbureted two-stroke → anything with an aftermarket "can" exhaust. Studded tracks on ice add a lot of clatter. Turbos sound different (a whoosh), but not necessarily louder.</p></div>
+        <div class="card"><h4>🏡 Why it matters</h4><p class="small">Much of the trail system crosses <b>private land</b> on the owners' goodwill, and noise complaints are a leading reason landowners close trails. Loud pipes also wreck conversations at stops and make cabin neighbors unhappy. Keep the stock exhaust.</p></div>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:20px"><p><b>🎧 Protect your own ears.</b> The rider hears much more than the 50 ft number. In a small field study, 7 of 10 snowmobilers wearing dosimeters under their helmets exceeded OSHA's 85 dBA daily action level, and all 10 exceeded the stricter NIOSH limit. A U.S. Forest Service test found helmets gave almost no hearing protection at 45 mph or below. Above about 40 mph, most of what reaches your ear is wind noise. Wear <b>foam earplugs under the helmet</b> (you can still hear engines and voices). A quieter helmet with a chin curtain and a taller windshield also help. If you use helmet comms, keep the volume low.</p></div>
+
+    <h3 style="margin-top:36px">Emissions</h3>
+    <div class="grid g2">
+      <div class="card">
+        <div class="charthead"><h3 style="font-size:1.25rem">Hydrocarbons (HC), g/kW-hr</h3><button class="viewtoggle" data-table="tblHC">Show table</button></div>
+        <div class="rchart" id="hcChart"></div>
+        <div class="datatable" id="tblHC"></div>
+      </div>
+      <div class="card">
+        <div class="charthead"><h3 style="font-size:1.25rem">Carbon monoxide (CO), g/kW-hr</h3><button class="viewtoggle" data-table="tblCO">Show table</button></div>
+        <div class="rchart" id="coChart"></div>
+        <div class="datatable" id="tblCO"></div>
+      </div>
+    </div>
+    <p class="small" style="margin-top:10px">Lower is cleaner. EPA limits are <b>manufacturer fleet averages</b>: since 2012, Phase 3 uses a combined HC + CO reduction formula, with average caps of 75 g/kW-hr HC and 275 g/kW-hr CO. Yellowstone's Best Available Technology (BAT) limits apply to each approved model. The "typical old two-stroke" figures are the NPS's comparison baseline for a non-BAT two-stroke.</p>
+
+    <div class="grid g3" style="margin-top:18px">
+      <div class="card"><h4>Two-strokes: then and now</h4><p class="small">Old carbureted two-strokes push a large share of their fuel and oil out the exhaust unburned. That's the blue haze and the smell. Direct and semi-direct injection (Rotax E-TEC, Polaris Patriot, Arctic Cat C-TEC2) injects fuel after the exhaust port closes, which sharply cuts hydrocarbons, smoke, and oil use. A modern DI two-stroke is a very different machine from a 1990s sled.</p></div>
+      <div class="card"><h4>Four-strokes</h4><p class="small">Very low hydrocarbons, little smoke or smell, and better fuel economy, so less CO₂ per mile too. Most models on Yellowstone's approved BAT list have been four-strokes. If you'll ride near cabins or in parks, or simply hate exhaust smell, this is the easy choice.</p></div>
+      <div class="card"><h4>Electric</h4><p class="small">No tailpipe emissions and very little noise. That's why tour operators and resorts were the first to adopt them. Lifetime emissions depend on how your electricity is generated. The trade-offs are range and charging (see <a href="#engines">Engines</a>).</p></div>
+      <div class="card"><h4>🏞️ Yellowstone &amp; parks</h4><p class="small">Yellowstone only admits <b>BAT-certified sleds</b>: ≤67 dBA at cruise (SAE J1161 test), ≤15 g/kW-hr HC, ≤90 g/kW-hr CO. Riders must be on <b>commercially guided tours</b> or hold one of a small number of non-commercial guided permits. The approved model list is updated each season, so check NPS before you go. Other parks and forests set their own rules.</p></div>
+      <div class="card"><h4>⚠️ Carbon monoxide</h4><p class="small">Never run a sled inside a closed trailer, garage, or ice shack. In a group, the rider behind breathes the exhaust of the rider in front. Leave space, especially in still, cold air, and don't crowd around a sled that's idling while you dig it out.</p></div>
+      <div class="card"><h4>What you can do</h4><p class="small">Keep the stock exhaust and engine calibration. Keep up with maintenance (plugs, air filter, clutch tuning). Use the specified low-smoke synthetic oil, and consider biodegradable oil if you ride near water. Don't idle for long. Fuel carefully and don't overfill: new sleds' tanks and lines also meet EPA evaporative (permeation) limits.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ POWER ============ -->
 <section class="chapter" id="power">
   <div class="wrap">
     <div class="chapter-head">
-      <span class="num">07 · POWER</span>
+      <span class="num">08 · POWER</span>
       <h2>How much horsepower do you actually need?</h2>
       <p>Less than you'd think on trails, and more than you'd think in the mountains. A modern 600-class sled already gets to highway speeds quickly. Most first-time trail riders are better served by a well-set-up 600 than by an 850 they can't use.</p>
     </div>
@@ -637,7 +719,7 @@ footer ul{padding-left:1.1em}
 <section class="chapter" id="brands">
   <div class="wrap">
     <div class="chapter-head">
-      <span class="num">08 · BRANDS</span>
+      <span class="num">09 · BRANDS</span>
       <h2>Who makes snowmobiles in 2027</h2>
       <p>The market has shifted a lot recently. <b>Yamaha left</b> after the 2025 model year, and <b>Arctic Cat is independent again</b> after Textron sold it in 2025. That leaves two giants and a revived Arctic Cat, plus electric newcomer Taiga. All the major brands build good sleds. The <b>dealer near you</b> often matters more than the logo.</p>
     </div>
@@ -650,7 +732,7 @@ footer ul{padding-left:1.1em}
 <section class="chapter" id="reliability">
   <div class="wrap">
     <div class="chapter-head">
-      <span class="num">09 · RELIABILITY</span>
+      <span class="num">10 · RELIABILITY</span>
       <h2>What wears out, what breaks, and how long things last</h2>
       <p>Modern sleds are generally dependable <em>if maintained</em>. Most trailside breakdowns come from wear items, not engine failures. These lifespans are rules of thumb. Riding style, snow conditions, and upkeep can halve or double them.</p>
     </div>
@@ -689,7 +771,7 @@ footer ul{padding-left:1.1em}
 <section class="chapter" id="maintenance">
   <div class="wrap">
     <div class="chapter-head">
-      <span class="num">10 · MAINTENANCE</span>
+      <span class="num">11 · MAINTENANCE</span>
       <h2>Keeping it running</h2>
       <p>A handy owner can do most routine maintenance with basic tools, a stand to lift the track, and a service manual. Dealer service usually costs <b>$300–$800 a year</b> for a typical pre-season service, more if wear parts need replacing.</p>
     </div>
@@ -720,7 +802,7 @@ footer ul{padding-left:1.1em}
 <section class="chapter" id="prices">
   <div class="wrap">
     <div class="chapter-head">
-      <span class="num">11 · PRICES</span>
+      <span class="num">12 · PRICES</span>
       <h2>What sleds cost in 2027</h2>
       <p>Prices climbed sharply after 2020 and have stayed high. Here are typical U.S. manufacturer suggested retail prices (MSRP) for the 2027 model year by segment. Canadian prices are higher in CAD. Dealers add <b>freight and setup</b> (often $600–$1,500), and then tax.</p>
     </div>
@@ -728,7 +810,7 @@ footer ul{padding-left:1.1em}
       <div class="charthead"><h3>2027 new-sled MSRP ranges by type (USD)</h3><button class="viewtoggle" data-table="tblPrice">Show table</button></div>
       <div class="rchart" id="priceChart"></div>
       <div class="datatable" id="tblPrice"></div>
-      <p class="small" style="margin:12px 0 0">Built from published 2027 starting prices: e.g., Polaris INDY 200 $5,799 · Ski-Doo Summit NEO $8,249 · Ski-Doo MXZ from $10,199 · Polaris INDY SP $13,999 · Switchback Assault $18,899 · RMK SPS $18,599 · Voyageur Adventure $18,999 · TITAN Nordic Pro $22,399 · RMK Factory Edition $25,899 · Taiga Nomad $19,499–$22,249. Options, special editions, and spring-order-only models land at the top of each range.</p>
+      <p class="small" style="margin:12px 0 0">Built from published 2027 starting prices: e.g., Arctic Cat ZR 120 $4,199 · Polaris INDY 200 $5,799 · Ski-Doo Summit NEO $8,249 · Ski-Doo MXZ from $10,199 · Polaris INDY SP $13,999 · Switchback Assault $18,899 · RMK SPS $18,599 · Voyageur Adventure $18,999 · TITAN Nordic Pro $22,399 · RMK Factory Edition $25,899 · Taiga Nomad $19,499–$22,249. Options, special editions, and spring-order-only models land at the top of each range.</p>
     </div>
 
     <div class="grid g2" style="margin-top:22px">
@@ -751,7 +833,7 @@ footer ul{padding-left:1.1em}
 <section class="chapter" id="newused">
   <div class="wrap">
     <div class="chapter-head">
-      <span class="num">12 · BUYING NEW VS. USED</span>
+      <span class="num">13 · BUYING NEW VS. USED</span>
       <h2>New or used for your first sled?</h2>
       <p>Both are reasonable. A <b>2–5-year-old used sled</b> is often the best value for a first-timer. The first owner has taken the biggest depreciation hit, the tech is still modern, and if the sled turns out to be the wrong type you lose less when you sell it.</p>
     </div>
@@ -790,7 +872,7 @@ footer ul{padding-left:1.1em}
 <section class="chapter" id="cost">
   <div class="wrap">
     <div class="chapter-head">
-      <span class="num">13 · TRUE COST OF OWNERSHIP</span>
+      <span class="num">14 · TRUE COST OF OWNERSHIP</span>
       <h2>What a season really costs</h2>
       <p>The sticker price is the start. Here's everything else, with sensible defaults. Change the numbers to match your plans.</p>
     </div>
@@ -832,7 +914,7 @@ footer ul{padding-left:1.1em}
 <section class="chapter" id="gear">
   <div class="wrap">
     <div class="chapter-head">
-      <span class="num">14 · GEAR, LEGAL &amp; SAFETY</span>
+      <span class="num">15 · GEAR, LEGAL &amp; SAFETY</span>
       <h2>Everything else you'll need</h2>
       <p>New buyers often underestimate this part. Good gear is what turns a cold, miserable day into a great one.</p>
     </div>
@@ -856,7 +938,7 @@ footer ul{padding-left:1.1em}
 <section class="chapter" id="finder">
   <div class="wrap">
     <div class="chapter-head">
-      <span class="num">15 · PUT IT TOGETHER</span>
+      <span class="num">16 · PUT IT TOGETHER</span>
       <h2>Sled Finder</h2>
       <p>Answer the questions from Chapter 1 and get a starting-point recommendation for type, track, engine class, and example models. Use it as a shortlist to take to a dealer and a test ride.</p>
     </div>
@@ -877,7 +959,7 @@ footer ul{padding-left:1.1em}
 <section class="chapter" id="glossary">
   <div class="wrap">
     <div class="chapter-head">
-      <span class="num">16 · GLOSSARY</span>
+      <span class="num">17 · GLOSSARY</span>
       <h2>Talk like a sledder</h2>
     </div>
     <input type="search" class="gloss-search" id="glossQ" placeholder="Search terms (e.g. hyfax, boondocking)…" aria-label="Search glossary" style="width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink)">
@@ -900,6 +982,8 @@ footer ul{padding-left:1.1em}
         <li><a href="https://powersportsbusiness.com/news/snowmobile/2025/05/01/newly-acquired-arctic-cat-releases-complete-2026-snowmobile-lineup/">Powersports Business: newly acquired Arctic Cat</a> · <a href="https://www.arcticcat.com/2027">Arctic Cat 2027 lineup</a></li>
         <li><a href="https://www.polaris.com/en-us/news/product/polaris-unveils-2027-snowmobile-lineup-built-for-confidence-capability-and-rider-first-performance/">Polaris 2027 lineup</a> · <a href="https://ski-doo.brp.com/us/en/models.html">Ski-Doo 2027 models</a> · <a href="https://www.brplynx.com/ca/en">Lynx 2027</a></li>
         <li><a href="https://electrek.co/2026/03/12/taiga-launches-120-kw-electric-snowmobiles-ccs-fast-charging/">Electrek: Taiga 2027 lineup</a></li>
+        <li><a href="https://saemobilus.sae.org/standards/j192_202001-maximum-exterior-sound-level-snowmobiles">SAE J192 sound standard</a> · <a href="https://regulations.justia.com/states/new-york/title-9/subtitle-i/chapter-v/subchapter-b/part-459/section-459-4">NY snowmobile sound rule</a> · <a href="https://www.law.cornell.edu/cfr/text/40/1051.103">40 CFR 1051.103 (EPA)</a> · <a href="https://www.nps.gov/yell/planyourvisit/ncgsap-logistics.htm">Yellowstone BAT requirements</a> · <a href="https://digscholarship.unco.edu/capstones/2">Snowmobiler noise-exposure study</a></li>
+        <li><a href="https://www.arcticcat.com/snowmobile/youth">Arctic Cat youth</a> · <a href="https://polaris.com/en-us/snowmobiles/indy/indy-200/">Polaris INDY 200</a> · <a href="https://ski-doo.brp.com/us/en/models/snowmobiles/youth/mxz-200.html">Ski-Doo MXZ 200</a> · <a href="https://www.michigan.gov/dnr/things-to-do/snowmobiling/age-restrictions">Michigan DNR age rules (example)</a></li>
         <li><a href="https://avalanche.org">avalanche.org</a> · <a href="https://avalanche.ca">avalanche.ca</a></li>
       </ul>
     </div>
@@ -960,14 +1044,14 @@ function rangeChart(el, rows, opt){
   const f = opt.fmt || (v => v);
   let html = '';
   rows.forEach((r,i) => {
-    const lo = r.lo, hi = (r.hi == null ? r.lo : r.hi);
-    const left = (lo/max*100), width = Math.max((hi-lo)/max*100, 0.8);
-    const label = r.hi == null || r.hi === r.lo ? f(lo) : rng(f, lo, hi);
+    const single = r.hi == null; const lo = single ? 0 : r.lo, hi = single ? r.lo : r.hi;
+    const left = (lo/max*100), width = (hi===0 && lo===0) ? 0 : Math.max((hi-lo)/max*100, 0.8);
+    const label = single || r.hi === r.lo ? f(single ? r.lo : lo) : rng(f, lo, hi);
     html += `<div class="rrow" data-i="${i}"><div class="rl">${r.label}${r.sub ? `<small class="muted">${r.sub}</small>` : ''}</div>
-      <div class="rtrack"><div class="rbar" style="left:${left}%;width:${width}%${r.color?';background:'+r.color:''}"></div></div><div class="rv">${label}</div></div>`;
+      <div class="rtrack"><div class="rbar" style="left:${left}%;width:${width}%${r.color?';background:'+r.color:''}${width===0?';display:none':''}"></div></div><div class="rv">${label}</div></div>`;
   });
   if (ticks.length) {
-    html += `<div class="raxis"><div></div><div class="ticks">${ticks.map(t => `<span style="left:${t/max*100}%">${f(t)}</span>`).join('')}</div><div></div></div>`;
+    html += `<div class="raxis"><div></div><div class="ticks">${ticks.map(t => `<span style="left:${t/max*100}%">${(opt.tickFmt||f)(t)}</span>`).join('')}</div><div></div></div>`;
   }
   el.innerHTML = html;
   el.querySelectorAll('.rrow').forEach(row => {
@@ -1026,12 +1110,12 @@ const types = [
   {n:'Mountain / Deep snow', tag:'Steep & deep · stand-up riding', ic:icon(165,12), track:'146–175" × 2.5–3.25"', stance:'Narrow, ~36–40"', eng:'850 2-stroke; turbo', who:'Western mountain and backcountry riders. Light, tippy on purpose, and tiring on trails.', ex:'Ski-Doo Summit · Polaris RMK / PRO RMK · Arctic Cat M series · Lynx Shredder'},
   {n:'Touring / 2-up', tag:'Passenger · long distance', ic:icon(140,4,true), track:'137–154" × 1.25–1.6"', stance:'~42–43"', eng:'4-stroke ACE / turbo; 600 2-stroke', who:'Couples, families, and riders doing big miles who value heated everything, storage, and comfort.', ex:'Ski-Doo Grand Touring, Expedition · Polaris Voyageur · Arctic Cat Pantera'},
   {n:'Utility / Work', tag:'Towing · hauling · wide track', ic:icon(150,6), track:'146–156" × 20–24" wide', stance:'~38–43"', eng:'Fan-cooled, 4-stroke, 600–850', who:'Cabin owners, ice fishers, trappers, ranchers, and anyone who pulls a sled or a trailer. Low gearing, reverse, hitch, racks.', ex:'Ski-Doo Skandic, Tundra · Polaris TITAN · Arctic Cat Bearcat · Lynx Ranger / Pro Utility'},
-  {n:'Youth / Entry', tag:'Kids · beginners · light use', ic:icon(95,2), track:'~95–137" × 0.75–1.25"', stance:'Narrow to standard', eng:'120–200cc 4-stroke; 550/600 fan or EFI', who:'Kids (120s for ages ~6–10, 200s for older kids) and adults who want an affordable, gentle machine.', ex:'Polaris INDY 120 / 200 · Ski-Doo NEO models · Arctic Cat ZR 120/200'}
+  {n:'Youth / Entry', tag:'Kids · beginners · light use', ic:icon(95,2), track:'~67–137" × 0.75–1.25"', stance:'Narrow to standard', eng:'120–200cc 4-stroke; 550/600 fan or EFI', who:'Kids (120s for ages ~6–10, 200s for older kids) and adults who want an affordable, gentle machine.', ex:'Arctic Cat ZR 120 / 200 · Polaris INDY 200 · Ski-Doo MXZ 200 · adult beginners: Ski-Doo NEO models, Arctic Cat XF 400'}
 ];
 $('#typeCards').innerHTML = types.map(t => `<div class="card typecard"><div class="typeicon">${t.ic}</div><h3>${t.n}</h3><div class="tag">${t.tag}</div><p class="small" style="margin:0">${t.who}</p><dl><dt>Track</dt><dd>${t.track}</dd><dt>Stance</dt><dd>${t.stance}</dd><dt>Engines</dt><dd>${t.eng}</dd></dl><div class="ex"><b>Examples:</b> ${t.ex}</div></div>`).join('');
 
 const tracks = [
-  {l:'Youth 120', s:'~95" × 1"', len:95, w:12, lug:0.9},
+  {l:'Youth 200', s:'~93" × 1"', len:93, w:12, lug:0.9},
   {l:'Trail', s:'129" × 1.25"', len:129, w:15, lug:1.25},
   {l:'Crossover', s:'146" × 1.75"', len:146, w:15, lug:1.75},
   {l:'Touring', s:'146" × 1.35"', len:146, w:15, lug:1.35},
@@ -1120,8 +1204,8 @@ $('#cvtS').addEventListener('input', cvt); cvt();
 
 /* ---------- HP chart ---------- */
 rangeChart($('#hpChart'), [
-  {label:'Youth 120cc 4-stroke', lo:4, hi:6, note:'Often with a speed limiter parents can adjust.'},
-  {label:'200cc youth / entry', lo:8, hi:12},
+  {label:'Youth 120cc 4-stroke', lo:3, hi:6, note:'Speed-limited; some have a throttle limiter parents can adjust.'},
+  {label:'200cc youth', lo:8, hi:12, note:'Governed. The Polaris INDY 200 tops out at 30 mph.'},
   {label:'Fan-cooled 550 2-stroke', lo:45, hi:55, note:'Simple, light, never overheats. Classic beginner / utility engine.'},
   {label:'600 ACE 4-stroke', lo:55, hi:60},
   {label:'900 ACE 4-stroke', lo:85, hi:95},
@@ -1131,6 +1215,35 @@ rangeChart($('#hpChart'), [
   {label:'Turbo 2-stroke', lo:165, hi:185, note:'Rotax 850 E-TEC Turbo R (~180), Polaris Patriot Boost.'},
   {label:'Electric (Taiga 2027)', lo:80, hi:160, note:'Up to 120 kW peak (~160 hp) on the top model.'}
 ], {max:200, ticks:[0,50,100,150,200], fmt:v=>v+' hp', table:'tblHp', tableHead:['Engine class','Approx. hp']});
+
+
+/* ---------- noise & emissions charts ---------- */
+function refRows(el, rows){ el.querySelectorAll('.rrow').forEach((r,i) => { if (rows[i].ref) r.classList.add('ref'); }); }
+const noiseRows = [
+  {label:'Normal conversation', sub:'reference, ~3 ft', lo:60, ref:true},
+  {label:'Yellowstone BAT limit', sub:'cruising, SAE J1161', lo:67, note:'Model mean may not exceed 67 dBA; no single test over 69.'},
+  {label:'Industry limit, 15 mph', sub:'sleds built since 1980', lo:73},
+  {label:'Industry limit, full throttle', sub:'SAE J192 / SSCC, since 1975', lo:78, note:'Measured 50 ft to the side at full throttle.'},
+  {label:'NIOSH 8-hour exposure limit', sub:'reference, at the ear', lo:85, ref:true, note:'Each +3 dB halves the safe exposure time. Riders often exceed this under the helmet.'}
+];
+rangeChart($('#noiseChart'), noiseRows, {max:100, ticks:[0,25,50,75,100], fmt:v=>v+' dBA', tickFmt:v=>v, table:'tblNoise', tableHead:['Level','dBA']});
+refRows($('#noiseChart'), noiseRows);
+const hcRows = [
+  {label:'Typical old 2-stroke', sub:'non-BAT baseline', lo:150},
+  {label:'EPA Phase 1 (2006)', sub:'fleet average', lo:100},
+  {label:'EPA Phase 2–3 cap (2010+)', sub:'fleet average', lo:75},
+  {label:'Yellowstone BAT', sub:'per model', lo:15},
+  {label:'Electric', sub:'at the tailpipe', lo:0}
+];
+rangeChart($('#hcChart'), hcRows, {max:160, ticks:[0,40,80,120,160], fmt:v=>v===0?'0':v, table:'tblHC', tableHead:['Source','HC g/kW-hr']});
+const coRows = [
+  {label:'Typical old 2-stroke', sub:'non-BAT baseline', lo:400},
+  {label:'EPA Phase 1 (2006)', sub:'fleet average', lo:275},
+  {label:'EPA Phase 2–3 cap (2010+)', sub:'fleet average', lo:275},
+  {label:'Yellowstone BAT', sub:'per model', lo:90},
+  {label:'Electric', sub:'at the tailpipe', lo:0}
+];
+rangeChart($('#coChart'), coRows, {max:420, ticks:[0,100,200,300,400], fmt:v=>v===0?'0':v, table:'tblCO', tableHead:['Source','CO g/kW-hr']});
 
 /* ---------- altitude calc ---------- */
 let pInd = 'na';
@@ -1184,7 +1297,7 @@ rangeChart($('#maintChart'), [
 
 /* ---------- price charts ---------- */
 rangeChart($('#priceChart'), [
-  {label:'Youth', sub:'120–200cc', lo:4000, hi:7500, note:'e.g. Polaris INDY 200 from $5,799.'},
+  {label:'Youth', sub:'120–200cc', lo:4000, hi:6500, note:'e.g. Arctic Cat ZR 120 $4,199 · Ski-Doo MXZ 200 $5,649 · Arctic Cat ZR 200 $5,699 · Polaris INDY 200 $5,799.'},
   {label:'Entry / beginner', sub:'fan-cooled, NEO, base trail', lo:8000, hi:11500, note:'e.g. Ski-Doo Summit NEO $8,249, MXZ from $10,199.'},
   {label:'Trail, 600-class', lo:11500, hi:16000, note:'e.g. Polaris INDY SP from $13,999.'},
   {label:'Performance trail', sub:'850 / turbo', lo:16000, hi:22000, note:'e.g. Polaris INDY VR1 from ~$17.7k, INDY XCR $19,199.'},
@@ -1315,6 +1428,8 @@ const gloss = [
   ['2-up','A sled with seating and a rating for two riders.'],
   ['ACE','Rotax four-stroke engine family used by Ski-Doo and Lynx (600, 900, 900 Turbo R).'],
   ['Boondocking','Riding off-trail in deep snow and trees, usually in the mountains.'],
+  ['BAT','Best Available Technology: Yellowstone\'s noise and emissions standard for sleds allowed in the park.'],
+  ['dBA','Decibels, A-weighted to match human hearing. +10 dBA sounds about twice as loud.'],
   ['Bulkhead','The front structural part of the chassis where the suspension and steering mount. Cracks here are serious.'],
   ['Carbides','Hardened steel runners under the skis that bite into packed snow for steering.'],
   ['Chaincase','The enclosed chain or gear drive that connects the secondary clutch to the track drive axle.'],
@@ -1342,6 +1457,7 @@ const gloss = [
   ['Ski stance','Center-to-center distance between the skis. Wide is stable, narrow is nimble.'],
   ['SnowCheck / spring order','Pre-order programs in spring with incentives, exclusive models, and extended warranty.'],
   ['Snocross','Motocross-style racing on snow tracks with jumps.'],
+  ['SSCC','Snowmobile Safety and Certification Committee. Its label certifies that a sled meets industry sound and safety standards.'],
   ['Studs','Metal spikes added to the track for grip on ice. Must be balanced with stronger carbides, and they\'re restricted in some areas.'],
   ['Top end','The pistons, rings, and cylinders of a two-stroke engine. A "top-end rebuild" replaces them.'],
   ['Tunnel','The aluminum body section covering the track. The seat and running boards mount on it.'],
