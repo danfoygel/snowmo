@@ -16,6 +16,8 @@
     "ski_stance_in": 42,
     "dry_weight_lb": 505,
     "fuel_gal": 9.5,
+    "mpg": 16.5,
+    "range_mi": 155,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -30,7 +32,10 @@
       "CA"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 16.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/trail/rave.html",
     "image": "img/lynx-rave-re.webp",
     "verified": "2026-12-01",
@@ -53,6 +58,8 @@
     "ski_stance_in": 42,
     "dry_weight_lb": 527,
     "fuel_gal": 9.5,
+    "mpg": 14,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -68,7 +75,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/trail/rave.html",
     "image": "img/lynx-rave-re.webp",
     "verified": "2026-12-01",
@@ -91,6 +101,8 @@
     "ski_stance_in": 42,
     "dry_weight_lb": 529,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -106,7 +118,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/trail/rave.html",
     "image": "img/lynx-rave-re.webp",
     "verified": "2026-12-01",
@@ -129,6 +144,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 445,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -144,7 +161,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-ds.webp",
     "verified": "2026-12-01",
@@ -167,6 +187,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 465,
     "fuel_gal": 9.5,
+    "mpg": 10.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -182,7 +204,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-ds.webp",
     "verified": "2026-12-01",
@@ -205,6 +230,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 476,
     "fuel_gal": 9.5,
+    "mpg": 9,
+    "range_mi": 85,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -220,7 +247,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 9 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-ds.webp",
     "verified": "2026-12-01",
@@ -243,6 +273,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 460,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -258,7 +290,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-re.webp",
     "verified": "2026-12-01",
@@ -281,6 +316,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 465,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -296,7 +333,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-re.webp",
     "verified": "2026-12-01",
@@ -319,6 +359,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 474,
     "fuel_gal": 9.5,
+    "mpg": 10.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -334,7 +376,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-re.webp",
     "verified": "2026-12-01",
@@ -357,6 +402,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 485,
     "fuel_gal": 9.5,
+    "mpg": 10.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -372,7 +419,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-re.webp",
     "verified": "2026-12-01",
@@ -395,6 +445,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 584,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -410,7 +462,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/brutal.html",
     "image": "img/lynx-brutal-re.webp",
     "verified": "2026-12-01",
@@ -433,6 +488,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 571,
     "fuel_gal": 11.1,
+    "mpg": 13,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -448,7 +505,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/brutal.html",
     "image": "img/lynx-brutal-re-500-mm.webp",
     "verified": "2026-12-01",
@@ -471,6 +531,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 624,
     "fuel_gal": 11.1,
+    "mpg": 13,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -486,7 +548,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/brutal.html",
     "image": "img/lynx-brutal-re-500-mm.webp",
     "verified": "2026-12-01",
@@ -509,6 +574,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 650,
     "fuel_gal": 11.1,
+    "mpg": 13,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -524,7 +591,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/commander.html",
     "image": "img/lynx-commander-re.webp",
     "verified": "2026-12-01",
@@ -547,6 +617,8 @@
     "ski_stance_in": 42,
     "dry_weight_lb": 538,
     "fuel_gal": 9.5,
+    "mpg": 14,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -562,7 +634,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/xterrain.html",
     "image": "img/lynx-xterrain-re.webp",
     "verified": "2026-12-01",
@@ -585,6 +660,8 @@
     "ski_stance_in": 42,
     "dry_weight_lb": 558,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -600,7 +677,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/xterrain.html",
     "image": "img/lynx-xterrain-re.webp",
     "verified": "2026-12-01",
@@ -623,6 +703,8 @@
     "ski_stance_in": 42,
     "dry_weight_lb": 573,
     "fuel_gal": 9.5,
+    "mpg": 14,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -637,7 +719,10 @@
       "CA"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/xterrain.html",
     "image": "img/lynx-xterrain-re.webp",
     "verified": "2026-12-01",
@@ -660,6 +745,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 483,
     "fuel_gal": 9.8,
+    "mpg": 16.5,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -673,7 +760,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 16.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Rave-RE-SPEC-ENEMEA.pdf",
     "image": "img/lynx-rave-re.webp",
     "verified": "2026-12-01",
@@ -696,6 +786,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 505,
     "fuel_gal": 9.8,
+    "mpg": 16.5,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -709,7 +801,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 16.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Rave-RE-SPEC-ENEMEA.pdf",
     "image": "img/lynx-rave-re.webp",
     "verified": "2026-12-01",
@@ -732,6 +827,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 461,
     "fuel_gal": 9.8,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -745,7 +842,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Shredder-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-shredder-core.webp",
     "verified": "2026-12-01",
@@ -768,6 +868,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 465,
     "fuel_gal": 9.8,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -781,7 +883,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Shredder-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-shredder-core.webp",
     "verified": "2026-12-01",
@@ -804,6 +909,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 558,
     "fuel_gal": 9.8,
+    "mpg": 12,
+    "range_mi": 120,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -817,7 +924,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 12 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Brutal-RE-SPEC-ENEMEA.pdf",
     "image": "img/lynx-brutal-re.webp",
     "verified": "2026-12-01",
@@ -840,6 +950,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 584,
     "fuel_gal": 11.1,
+    "mpg": 15.5,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -853,7 +965,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-core.webp",
     "verified": "2026-12-01",
@@ -876,6 +991,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 611,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -889,7 +1006,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-core.webp",
     "verified": "2026-12-01",
@@ -912,6 +1032,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 633,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -925,7 +1047,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-limited.webp",
     "verified": "2026-12-01",
@@ -948,6 +1073,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 655,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -961,7 +1088,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-limited.webp",
     "verified": "2026-12-01",
@@ -984,6 +1114,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 659,
     "fuel_gal": 11.1,
+    "mpg": 14.5,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -997,7 +1129,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-limited.webp",
     "verified": "2026-12-01",
@@ -1020,6 +1155,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 681,
     "fuel_gal": 11.1,
+    "mpg": 14.5,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1033,7 +1170,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-limited.webp",
     "verified": "2026-12-01",
@@ -1056,6 +1196,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 664,
     "fuel_gal": 11.1,
+    "mpg": 13,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1069,7 +1211,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-limited.webp",
     "verified": "2026-12-01",
@@ -1092,6 +1237,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 686,
     "fuel_gal": 11.1,
+    "mpg": 13,
+    "range_mi": 145,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1105,7 +1252,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-limited.webp",
     "verified": "2026-12-01",
@@ -1128,6 +1278,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 573,
     "fuel_gal": 9.8,
+    "mpg": 14,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1141,7 +1293,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 14 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Xterrain-RE-SPEC-ENEMEA.pdf",
     "image": "img/lynx-xterrain-re.webp",
     "verified": "2026-12-01",
@@ -1164,6 +1319,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 494,
     "fuel_gal": 9.8,
+    "mpg": 16.5,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1177,7 +1334,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 16.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Xterrain-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-xterrain-limited.webp",
     "verified": "2026-12-01",
@@ -1200,6 +1360,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 558,
     "fuel_gal": 9.8,
+    "mpg": 15.5,
+    "range_mi": 150,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1213,7 +1375,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 15.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Xterrain-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-xterrain-limited.webp",
     "verified": "2026-12-01",
@@ -1236,6 +1401,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 485,
     "fuel_gal": 9.8,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1249,7 +1416,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Xterrain-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-xterrain-core.webp",
     "verified": "2026-12-01",
@@ -1272,6 +1442,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 503,
     "fuel_gal": 9.8,
+    "mpg": 21,
+    "range_mi": 205,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1285,7 +1457,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 21 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Xterrain-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-xterrain-core.webp",
     "verified": "2026-12-01",
@@ -1308,6 +1483,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 529,
     "fuel_gal": 9.8,
+    "mpg": 23,
+    "range_mi": 225,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1321,7 +1498,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html.",
+      "range_mi": "Full tank (9.8 gal) × estimated 23 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Adventure-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-adventure-core.webp",
     "verified": "2026-12-01",
@@ -1344,6 +1524,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 549,
     "fuel_gal": 9.8,
+    "mpg": 19,
+    "range_mi": 185,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1357,7 +1539,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO).",
+      "range_mi": "Full tank (9.8 gal) × estimated 19 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Adventure-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-adventure-limited.webp",
     "verified": "2026-12-01",
@@ -1380,6 +1565,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 540,
     "fuel_gal": null,
+    "mpg": null,
+    "range_mi": 31,
     "seats": 2,
     "reverse": null,
     "electric_start": true,
@@ -1416,6 +1603,8 @@
     "ski_stance_in": 43.2,
     "dry_weight_lb": 551,
     "fuel_gal": null,
+    "mpg": null,
+    "range_mi": 19,
     "seats": 2,
     "reverse": null,
     "electric_start": true,
@@ -1452,6 +1641,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 503,
     "fuel_gal": 9.8,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1465,7 +1656,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-49-Ranger-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-49-ranger-core.webp",
     "verified": "2026-12-01",
@@ -1488,6 +1682,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 522,
     "fuel_gal": 9.8,
+    "mpg": 21,
+    "range_mi": 205,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1501,7 +1697,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 21 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-49-Ranger-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-49-ranger-core.webp",
     "verified": "2026-12-01",
@@ -1524,6 +1723,8 @@
     "ski_stance_in": 36.3,
     "dry_weight_lb": 529,
     "fuel_gal": 9.8,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1537,7 +1738,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-49-Ranger-PRO-SPEC-ENEMEA.pdf",
     "image": "img/lynx-49-ranger-pro.webp",
     "verified": "2026-12-01",
@@ -1560,6 +1764,8 @@
     "ski_stance_in": 36.3,
     "dry_weight_lb": 549,
     "fuel_gal": 9.8,
+    "mpg": 12,
+    "range_mi": 120,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1573,7 +1779,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.8 gal) × estimated 12 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-49-Ranger-PRO-SPEC-ENEMEA.pdf",
     "image": "img/lynx-49-ranger-pro.webp",
     "verified": "2026-12-01",
@@ -1596,6 +1805,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 531,
     "fuel_gal": 11.1,
+    "mpg": 13.5,
+    "range_mi": 150,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1609,7 +1820,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-59-Ranger-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-59-ranger-core.webp",
     "verified": "2026-12-01",
@@ -1632,6 +1846,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 545,
     "fuel_gal": 11.1,
+    "mpg": 19.5,
+    "range_mi": 215,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1645,7 +1861,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 19.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-59-Ranger-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-59-ranger-core.webp",
     "verified": "2026-12-01",
@@ -1668,6 +1887,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 580,
     "fuel_gal": 11.1,
+    "mpg": 19.5,
+    "range_mi": 215,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1681,7 +1902,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 19.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-59-Ranger-PRO-SPEC-ENEMEA.pdf",
     "image": "img/lynx-59-ranger-pro.webp",
     "verified": "2026-12-01",
@@ -1704,6 +1928,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 642,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1717,7 +1943,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-59-Ranger-Alpine-SPEC-ENEMEA.pdf",
     "image": "img/lynx-59-ranger-alpine.webp",
     "verified": "2026-12-01",
@@ -1740,6 +1969,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 670,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1753,7 +1984,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 23.6\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-69-Ranger-PRO-SPEC-ENEMEA.pdf",
     "image": "img/lynx-69-ranger-pro.webp",
     "verified": "2026-12-01",
@@ -1776,6 +2010,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 681,
     "fuel_gal": 11.1,
+    "mpg": 14.5,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1789,7 +2025,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 23.6\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-69-Ranger-PRO-SPEC-ENEMEA.pdf",
     "image": "img/lynx-69-ranger-pro.webp",
     "verified": "2026-12-01",
@@ -1812,6 +2051,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 686,
     "fuel_gal": 11.1,
+    "mpg": 13,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1825,7 +2066,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 23.6\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-69-Ranger-PRO-SPEC-ENEMEA.pdf",
     "image": "img/lynx-69-ranger-pro.webp",
     "verified": "2026-12-01",
@@ -1848,6 +2092,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 697,
     "fuel_gal": 11.1,
+    "mpg": 14.5,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1861,7 +2107,10 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 23.6\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-69-Ranger-Alpine-SPEC-ENEMEA.pdf",
     "image": "img/lynx-69-ranger-alpine.webp",
     "verified": "2026-12-01",
@@ -1884,6 +2133,8 @@
     "ski_stance_in": 30.5,
     "dry_weight_lb": 216,
     "fuel_gal": 2.2,
+    "mpg": 25,
+    "range_mi": 55,
     "seats": 1,
     "reverse": null,
     "electric_start": true,
@@ -1898,7 +2149,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Sibling model, same air-cooled 192 cc Rotax 4-stroke (70x50 mm): BRP lists 9 hp for the 2027 Ski-Doo MXZ 200 (https://ski-doo.brp.com/us/en/models/youth/mxz-200.html)"
+      "hp": "Sibling model, same air-cooled 192 cc Rotax 4-stroke (70x50 mm): BRP lists 9 hp for the 2027 Ski-Doo MXZ 200 (https://ski-doo.brp.com/us/en/models/youth/mxz-200.html)",
+      "mpg": "No published figure for any youth sled. Derived: about 0.4–0.5 gal/hr at a ~12 mph average.",
+      "range_mi": "Full tank (2.2 gal) × estimated 25 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Rave-200-SPEC-ENEMEA.pdf",
     "image": "img/lynx-rave-200.webp",
