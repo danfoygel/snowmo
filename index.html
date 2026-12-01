@@ -1,0 +1,1355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sled School</title>
+<meta name="description" content="A visual, interactive guide to snowmobiles for first-time buyers: machine types, riding conditions, rider weight, engines, power, brands, reliability, maintenance, prices, and buying new vs. used.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a44'/%3E%3Cpath d='M32 10v44M13 21l38 22M13 43l38-22' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f3f6f9; --surface:#ffffff; --surface-2:#eaf0f6; --ink:#0f1b2a; --ink-2:#3f4f63; --muted:#66768a;
+  --line:#d8e1ea; --accent:#d9480f; --accent-soft:#fde8dc; --data:#2a6fb0; --data-soft:#dbe9f6; --data-2:#9cc3e6;
+  --good:#1f7a4d; --good-soft:#dcf1e6; --warn:#a15c00; --warn-soft:#fbeed6; --bad:#b42318; --bad-soft:#fde4e1;
+  --night1:#0d2238; --night2:#1d4e7a; --snow:#f7fbff;
+  --shadow:0 1px 2px rgba(15,27,42,.06),0 4px 16px rgba(15,27,42,.06);
+  --radius:14px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0a1119; --surface:#111b27; --surface-2:#172433; --ink:#e7eef6; --ink-2:#b2c0cf; --muted:#8597aa;
+    --line:#223245; --accent:#ff7b3a; --accent-soft:#3a2216; --data:#5ea8e6; --data-soft:#16304a; --data-2:#2f5f8c;
+    --good:#4cc38a; --good-soft:#12301f; --warn:#f0a948; --warn-soft:#33260f; --bad:#ff7a6e; --bad-soft:#3a1714;
+    --night1:#050c15; --night2:#123553; --snow:#dfe9f3;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0a1119; --surface:#111b27; --surface-2:#172433; --ink:#e7eef6; --ink-2:#b2c0cf; --muted:#8597aa;
+  --line:#223245; --accent:#ff7b3a; --accent-soft:#3a2216; --data:#5ea8e6; --data-soft:#16304a; --data-2:#2f5f8c;
+  --good:#4cc38a; --good-soft:#12301f; --warn:#f0a948; --warn-soft:#33260f; --bad:#ff7a6e; --bad-soft:#3a1714;
+  --night1:#050c15; --night2:#123553; --snow:#dfe9f3;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Barlow Condensed",Inter,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:.01em}
+h2{font-size:clamp(2rem,4.5vw,2.9rem);font-weight:700}
+h3{font-size:1.45rem;font-weight:600}
+h4{font-size:1.15rem;font-weight:600}
+p{margin:0 0 1em}
+a{color:var(--data)}
+small,.small{font-size:.86rem;color:var(--muted)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+@media (max-width:600px){.wrap{padding:0 16px}}
+
+/* nav */
+.topnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.topnav .wrap{display:flex;align-items:center;gap:14px;height:54px}
+.brand{font-family:"Barlow Condensed";font-weight:700;font-size:1.35rem;white-space:nowrap;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px}
+.brand svg{width:22px;height:22px}
+.navlinks{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.navlinks::-webkit-scrollbar{display:none}
+.navlinks a{white-space:nowrap;text-decoration:none;color:var(--ink-2);font-size:.86rem;font-weight:500;padding:6px 10px;border-radius:8px}
+.navlinks a:hover,.navlinks a.active{background:var(--surface-2);color:var(--ink)}
+.themebtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;width:34px;height:34px;display:grid;place-items:center;cursor:pointer;flex:none}
+
+/* hero */
+.hero{position:relative;color:#fff;background:linear-gradient(180deg,var(--night1),var(--night2));overflow:hidden}
+.hero .wrap{position:relative;z-index:2;padding-top:72px;padding-bottom:150px}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.hero .eyebrow{color:#ffb38a}
+.hero h1{font-size:clamp(3rem,9vw,6rem);font-weight:700;margin:0 0 .15em;line-height:.95}
+.hero p.lede{font-size:clamp(1.05rem,2.2vw,1.3rem);max-width:640px;color:#d6e4f2}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:34px;max-width:820px}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 14px}
+.hero-stats b{display:block;font-family:"Barlow Condensed";font-size:1.9rem;line-height:1}
+.hero-stats span{font-size:.8rem;color:#c3d4e6}
+@media (max-width:700px){.hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero-art{position:absolute;inset:auto 0 0 0;z-index:1;width:100%;height:260px}
+.flake{position:absolute;top:-10px;color:#fff;opacity:.7;animation:fall linear infinite;z-index:1;pointer-events:none}
+@keyframes fall{to{transform:translateY(560px) translateX(30px)}}
+@media (prefers-reduced-motion:reduce){.flake{display:none}}
+
+/* sections */
+section.chapter{padding:72px 0 24px}
+.chapter-head{max-width:760px;margin-bottom:28px}
+.chapter-head p{color:var(--ink-2);font-size:1.08rem}
+.num{font-family:"Barlow Condensed";color:var(--accent);font-weight:700;font-size:1rem;letter-spacing:.12em}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}}
+.callout{border-left:4px solid var(--accent);background:var(--accent-soft);padding:14px 18px;border-radius:0 12px 12px 0;margin:18px 0}
+.callout.info{border-color:var(--data);background:var(--data-soft)}
+.callout.good{border-color:var(--good);background:var(--good-soft)}
+.callout p:last-child{margin:0}
+.pill{display:inline-block;font-size:.74rem;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--surface-2);color:var(--ink-2);margin:0 4px 4px 0}
+.pill.o{background:var(--accent-soft);color:var(--accent)}
+.pill.b{background:var(--data-soft);color:var(--data)}
+.muted{color:var(--muted)}
+ul.tight{padding-left:1.1em;margin:0 0 1em}
+ul.tight li{margin:.2em 0}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:640px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--ink-2);background:var(--surface-2);font-size:.82rem;text-transform:uppercase;letter-spacing:.05em}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:600}
+
+/* five questions */
+.q5{counter-reset:q}
+.q5 .card{position:relative;padding-top:46px}
+.q5 .card::before{counter-increment:q;content:counter(q);position:absolute;top:14px;left:22px;font-family:"Barlow Condensed";font-weight:700;font-size:1.7rem;color:var(--accent)}
+
+/* anatomy */
+.anatomy{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;align-items:start}
+@media (max-width:900px){.anatomy{grid-template-columns:1fr}}
+.anatomy svg{width:100%;height:auto;display:block}
+.sled-body{fill:var(--accent)}
+.sled-dark{fill:#1d2733}
+:root[data-theme="dark"] .sled-dark{fill:#3a4a5c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sled-dark{fill:#3a4a5c}}
+.sled-line{stroke:var(--ink);fill:none}
+.hot{cursor:pointer}
+.hot circle{fill:var(--data);stroke:var(--surface);stroke-width:3}
+.hot text{fill:#fff;font:700 13px Inter;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.hot:hover circle,.hot.on circle{fill:var(--accent)}
+.hot.on circle{r:17}
+.partlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:14px}
+.partlist button{all:unset;cursor:pointer;font-size:.84rem;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);display:flex;gap:8px;align-items:center}
+.partlist button b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--data);color:#fff;font-size:.72rem;flex:none}
+.partlist button.on{border-color:var(--accent)}
+.partlist button.on b{background:var(--accent)}
+.partlist button:focus-visible{outline:2px solid var(--accent)}
+#partInfo h3{margin-top:4px}
+
+/* type cards */
+.typecard{display:flex;flex-direction:column}
+.typecard .tag{font-size:.78rem;color:var(--muted);margin-bottom:6px}
+.typecard dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:.88rem;margin:10px 0 12px}
+.typecard dt{color:var(--muted)}
+.typecard dd{margin:0;font-weight:500}
+.typecard .ex{margin-top:auto;font-size:.84rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:10px}
+.typeicon{height:56px;margin:-4px 0 6px}
+.typeicon svg{height:100%;width:auto}
+
+/* track profiles */
+.tracks{display:grid;gap:14px}
+.trow{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:center}
+@media (max-width:600px){.trow{grid-template-columns:1fr;gap:4px}}
+.trow .lab{font-size:.88rem;font-weight:600}
+.trow .lab small{display:block;font-weight:400}
+.tbar{position:relative;border-radius:999px;background:#202b38;--lug:8px;margin-bottom:var(--lug)}
+.tbar::after{content:"";position:absolute;left:12px;right:12px;bottom:calc(-1 * var(--lug));height:var(--lug);background:repeating-linear-gradient(90deg,#202b38 0 6px,transparent 6px 13px)}
+:root[data-theme="dark"] .tbar{background:#5b6d82}:root[data-theme="dark"] .tbar::after{background:repeating-linear-gradient(90deg,#5b6d82 0 6px,transparent 6px 13px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tbar{background:#5b6d82}:root:not([data-theme="light"]) .tbar::after{background:repeating-linear-gradient(90deg,#5b6d82 0 6px,transparent 6px 13px)}}
+.tbar span{position:absolute;inset:0;display:flex;align-items:center;padding-left:14px;color:#fff;font-size:.78rem;font-weight:600;white-space:nowrap}
+.tscale{display:flex;justify-content:space-between;font-size:.74rem;color:var(--muted);margin-left:164px}
+@media (max-width:600px){.tscale{margin-left:0}}
+
+/* conditions */
+.cond{display:flex;gap:14px}
+.cond .ic{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--data-soft);color:var(--data);font-size:1.4rem}
+.cond h4{margin-bottom:.3em}
+.cond p{font-size:.93rem;color:var(--ink-2);margin-bottom:.5em}
+.needs{font-size:.84rem}
+
+/* range charts */
+.rchart{display:grid;gap:10px;container-type:inline-size}
+.rrow{display:grid;grid-template-columns:200px 1fr 96px;gap:12px;align-items:center;font-size:.88rem}
+@container (max-width:560px){.rrow{grid-template-columns:1fr 92px}.rrow .rl{grid-column:1/-1;margin-bottom:-6px}}
+.rl{font-weight:500}
+.rl small{display:block;font-weight:400;font-size:.76rem}
+.rtrack{position:relative;height:18px;background:var(--surface-2);border-radius:4px;cursor:default}
+.rbar{position:absolute;top:2px;bottom:2px;border-radius:4px;background:var(--data);min-width:6px;transition:background .15s}
+.rrow:hover .rbar{background:var(--accent)}
+.rv{font-variant-numeric:tabular-nums;text-align:right;color:var(--ink-2);font-size:.82rem;white-space:nowrap}
+.raxis{display:grid;grid-template-columns:200px 1fr 96px;gap:12px;font-size:.72rem;color:var(--muted)}
+.raxis .ticks{position:relative;height:16px}
+.raxis .ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+@container (max-width:560px){.raxis{grid-template-columns:1fr 92px}.raxis>div:first-child{display:none}}
+.charthead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;margin-bottom:14px}
+.charthead h3{margin:0}
+.viewtoggle{font-size:.8rem;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);padding:4px 10px;border-radius:8px;cursor:pointer}
+.datatable{display:none;margin-top:14px}
+.datatable.show{display:block}
+.datatable table{min-width:0;font-size:.84rem}
+
+/* tooltip */
+#tip{position:fixed;z-index:100;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:10px;padding:8px 11px;font-size:.82rem;max-width:280px;opacity:0;transition:opacity .1s}
+#tip b{display:block}
+
+/* tools */
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.tool-head{padding:16px 22px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,var(--data-soft),transparent);display:flex;gap:10px;align-items:center}
+.tool-head h3{margin:0}
+.tool-head .badge{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--data);border:1px solid var(--data);border-radius:6px;padding:1px 6px}
+.tool-body{padding:22px;display:grid;grid-template-columns:1fr 1.1fr;gap:26px}
+@media (max-width:800px){.tool-body{grid-template-columns:1fr}}
+.field{margin-bottom:14px}
+.field label{display:flex;justify-content:space-between;font-size:.85rem;font-weight:600;margin-bottom:6px}
+.field label output{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--accent)}
+select,input[type=number]{width:100%;font:inherit;font-size:.92rem;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{font:inherit;font-size:.84rem;padding:7px 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.result{background:var(--surface-2);border-radius:12px;padding:18px}
+.result .big{font-family:"Barlow Condensed";font-weight:700;font-size:2.3rem;line-height:1;color:var(--ink)}
+.result .big small{font-family:Inter;font-size:.9rem;font-weight:500}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.9rem;margin-top:12px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;font-weight:600}
+.meter{height:10px;border-radius:999px;background:var(--line);overflow:hidden;margin:8px 0 4px}
+.meter i{display:block;height:100%;background:var(--data);border-radius:999px;transition:width .2s}
+
+/* finder */
+.finder-q{margin-bottom:16px}
+.finder-q h4{font-family:Inter;font-size:.88rem;font-weight:600;margin-bottom:8px}
+.reco h3{font-size:1.9rem;margin:2px 0 6px}
+.reco .why{font-size:.9rem;color:var(--ink-2)}
+
+/* cvt */
+.cvt svg{width:100%;height:auto;display:block}
+.pulley{fill:var(--surface-2);stroke:var(--ink-2);stroke-width:2}
+.belt{fill:none;stroke:var(--accent);stroke-width:7;stroke-linejoin:round}
+.belt.slack{stroke:var(--muted);stroke-dasharray:10 6}
+.axle{fill:var(--ink)}
+.cvt-lab{font:600 12px Inter;fill:var(--ink-2);text-anchor:middle}
+
+/* engine compare */
+.vs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+@media (max-width:900px){.vs{grid-template-columns:1fr}}
+.vs .card h3{display:flex;align-items:center;gap:8px}
+.pro,.con{list-style:none;padding:0;margin:0 0 10px;font-size:.9rem}
+.pro li,.con li{padding-left:22px;position:relative;margin:.35em 0}
+.pro li::before{content:"+";position:absolute;left:4px;font-weight:700;color:var(--good)}
+.con li::before{content:"–";position:absolute;left:5px;font-weight:700;color:var(--bad)}
+
+/* brands */
+.brand-card{position:relative;overflow:hidden}
+.brand-card .stripe{position:absolute;top:0;left:0;right:0;height:5px;background:var(--data)}
+.brand-card .status{font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.st-active{color:var(--good)} .st-changed{color:var(--warn)} .st-gone{color:var(--bad)}
+.brand-card h3{margin:6px 0 2px}
+.brand-card .hq{font-size:.82rem;color:var(--muted);margin-bottom:10px}
+.brand-card p{font-size:.92rem;color:var(--ink-2)}
+
+/* maintenance timeline */
+.timeline{position:relative;padding-left:28px}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl{position:relative;margin-bottom:18px}
+.tl::before{content:"";position:absolute;left:-25px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--surface);border:3px solid var(--data)}
+.tl h4{margin-bottom:.2em}
+.tl ul{margin:.2em 0 0;padding-left:1.1em;font-size:.92rem;color:var(--ink-2)}
+
+/* wear */
+.wear{display:grid;gap:10px}
+
+/* checklist */
+.checklist{columns:2;column-gap:28px}
+@media (max-width:700px){.checklist{columns:1}}
+.ckgroup{break-inside:avoid;margin-bottom:18px}
+.ckgroup h4{margin-bottom:6px}
+.ck{display:flex;gap:10px;align-items:flex-start;padding:6px 0;font-size:.9rem;cursor:pointer;border-bottom:1px dashed var(--line)}
+.ck input{margin-top:4px;accent-color:var(--good);width:16px;height:16px;flex:none}
+.ck span em{display:block;font-style:normal;color:var(--muted);font-size:.8rem}
+.ckbar{position:sticky;top:60px;z-index:5;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.ckbar .meter{flex:1;margin:0}
+.ckbar .meter i{background:var(--good)}
+
+/* mistakes */
+.mistake{display:flex;gap:14px;align-items:flex-start}
+.mistake .x{flex:none;width:30px;height:30px;border-radius:50%;background:var(--bad-soft);color:var(--bad);display:grid;place-items:center;font-weight:700}
+.mistake p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* glossary */
+.gloss-search{max-width:420px;margin-bottom:16px}
+.gloss{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}
+@media (max-width:700px){.gloss{grid-template-columns:1fr}}
+.gloss div{padding:10px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.gloss b{display:block;font-family:"Barlow Condensed";font-size:1.15rem}
+
+/* svg chart */
+.linechart svg{display:block;width:100%;height:auto;overflow:visible}
+.grid-line{stroke:var(--line);stroke-width:1}
+.axis-text{fill:var(--muted);font:12px Inter}
+.series{fill:none;stroke:var(--data);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.series-area{fill:var(--data);opacity:.12}
+.dot{fill:var(--data);stroke:var(--surface);stroke-width:2}
+.xhair{stroke:var(--ink-2);stroke-width:1;stroke-dasharray:3 3}
+
+footer{margin-top:80px;padding:40px 0 60px;border-top:1px solid var(--line);background:var(--surface);font-size:.88rem;color:var(--ink-2)}
+footer h4{color:var(--ink)}
+footer ul{padding-left:1.1em}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+
+<nav class="topnav" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2 2.5M12 2l2 2.5M12 22l-2-2.5M12 22l2-2.5"/></svg>Sled School</a>
+    <div class="navlinks" id="navlinks">
+      <a href="#start">Start</a><a href="#anatomy">Anatomy</a><a href="#types">Types</a><a href="#riding">Riding</a><a href="#weight">Weight</a><a href="#engines">Engines</a><a href="#power">Power</a><a href="#brands">Brands</a><a href="#reliability">Reliability</a><a href="#maintenance">Maintenance</a><a href="#prices">Prices</a><a href="#newused">New vs used</a><a href="#cost">True cost</a><a href="#gear">Gear &amp; safety</a><a href="#finder">Sled finder</a><a href="#glossary">Glossary</a>
+    </div>
+    <button class="themebtn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">A first-time buyer's field guide · Winter 2026–27</span>
+    <h1>Sled School</h1>
+    <p class="lede">Everything you need to know before buying your first snowmobile: the kinds of machines, where and how people ride, how rider weight and power fit together, engines, brands, upkeep, real costs, and how to pick a good used sled.</p>
+    <div class="hero-stats">
+      <div><b>6</b><span>main types of sled</span></div>
+      <div><b>4</b><span>major brands, plus electric newcomers</span></div>
+      <div><b>$6k–$26k</b><span>new price range in 2027 (USD MSRP)</span></div>
+      <div><b>~3%</b><span>power lost per 1,000 ft of elevation (no turbo)</span></div>
+    </div>
+  </div>
+  <svg class="hero-art" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 160 L140 80 L230 130 L360 40 L470 120 L560 70 L700 150 L820 60 L930 120 L1060 30 L1180 110 L1300 70 L1440 130 L1440 260 L0 260Z" fill="#ffffff" opacity=".09"/>
+    <path d="M0 200 L180 120 L300 170 L420 110 L560 180 L690 120 L840 190 L980 110 L1120 170 L1260 120 L1440 180 L1440 260 L0 260Z" fill="#ffffff" opacity=".16"/>
+    <path d="M0 230 C 300 200, 600 250, 900 220 S 1300 200, 1440 225 L1440 260 L0 260Z" fill="var(--bg)"/>
+  </svg>
+</header>
+
+<main>
+
+<!-- ============ START ============ -->
+<section class="chapter" id="start">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">01 · START HERE</span>
+      <h2>Answer five questions before you shop</h2>
+      <p>Most "which sled?" debates are settled by these five answers. The machine follows from how you'll use it, not from horsepower numbers or brand loyalty. Keep your answers in mind; the <a href="#finder">Sled Finder</a> at the end uses them.</p>
+    </div>
+    <div class="grid g3 q5">
+      <div class="card"><h4>Where will you ride, mostly?</h4><p class="small">Groomed trails in the Midwest, Northeast, or Canada? Open fields and lakes? Western mountains? Your own land? This one answer narrows the field more than anything else.</p></div>
+      <div class="card"><h4>How deep is the snow?</h4><p class="small">Packed trails need a short track with small lugs. Deep powder needs a long track with tall lugs. If you ride a mix, you want a crossover.</p></div>
+      <div class="card"><h4>Who's coming along?</h4><p class="small">Solo, a passenger sometimes, or kids? Most sport sleds are built for one person. Riding two-up regularly means a touring sled.</p></div>
+      <div class="card"><h4>How far, and how often?</h4><p class="small">Riders who cover 150-mile days care about comfort, range, and fuel use. Riders who play for a few hours care about weight and handling.</p></div>
+      <div class="card"><h4>What's the all-in budget?</h4><p class="small">The sled is only part of it. Add a trailer, gear, registration, trail permits, insurance, and upkeep. See <a href="#cost">True cost</a>.</p></div>
+      <div class="card" style="background:var(--accent-soft);border-color:transparent"><h4>Rule zero: try before you buy</h4><p class="small" style="color:var(--ink-2)">Rent a sled or go on a guided tour, ride a friend's machine, or go to a dealer demo day. One day of riding will teach you more than a week of reading forums.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ANATOMY ============ -->
+<section class="chapter" id="anatomy">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">02 · ANATOMY</span>
+      <h2>What's what on a snowmobile</h2>
+      <p>Click any numbered part. Every snowmobile has the same basic layout: <b>skis steer</b>, an <b>engine</b> sends power through a <b>belt-driven CVT</b> to a rubber <b>track</b>, and <b>suspension</b> at both ends soaks up the bumps.</p>
+    </div>
+    <div class="anatomy">
+      <div class="card" style="padding:12px">
+        <svg viewBox="0 0 800 340" role="img" aria-labelledby="anaT">
+          <title id="anaT">Side view of a snowmobile with numbered parts</title>
+          <!-- ground -->
+          <path d="M0 322 Q 400 312 800 322" stroke="var(--line)" stroke-width="3" fill="none"/>
+          <!-- track -->
+          <rect x="252" y="250" width="478" height="56" rx="28" class="sled-dark"/>
+          <g class="sled-dark">
+            <rect x="275" y="304" width="9" height="8" rx="1"/><rect x="300" y="304" width="9" height="8" rx="1"/><rect x="325" y="304" width="9" height="8" rx="1"/><rect x="350" y="304" width="9" height="8" rx="1"/><rect x="375" y="304" width="9" height="8" rx="1"/><rect x="400" y="304" width="9" height="8" rx="1"/><rect x="425" y="304" width="9" height="8" rx="1"/><rect x="450" y="304" width="9" height="8" rx="1"/><rect x="475" y="304" width="9" height="8" rx="1"/><rect x="500" y="304" width="9" height="8" rx="1"/><rect x="525" y="304" width="9" height="8" rx="1"/><rect x="550" y="304" width="9" height="8" rx="1"/><rect x="575" y="304" width="9" height="8" rx="1"/><rect x="600" y="304" width="9" height="8" rx="1"/><rect x="625" y="304" width="9" height="8" rx="1"/><rect x="650" y="304" width="9" height="8" rx="1"/><rect x="675" y="304" width="9" height="8" rx="1"/><rect x="700" y="304" width="9" height="8" rx="1"/>
+          </g>
+          <circle cx="282" cy="278" r="18" fill="#56677a"/><circle cx="700" cy="278" r="20" fill="#56677a"/><circle cx="480" cy="290" r="10" fill="#56677a"/>
+          <path d="M300 292 L690 292" stroke="#8a9bb0" stroke-width="4"/>
+          <path d="M360 290 L450 262" stroke="#e9b949" stroke-width="7" stroke-linecap="round"/>
+          <path d="M560 290 L650 262" stroke="#e9b949" stroke-width="7" stroke-linecap="round"/>
+          <!-- tunnel -->
+          <rect x="298" y="222" width="446" height="30" rx="4" fill="#2d3b4b"/>
+          <path d="M420 228 L730 228" stroke="#9fb3c8" stroke-width="3" stroke-dasharray="6 5"/>
+          <!-- snowflap -->
+          <path d="M738 238 L752 238 L756 302 L742 302 Z" class="sled-dark"/>
+          <path d="M650 214 L748 214 L748 224" stroke="#56677a" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <!-- running board -->
+          <rect x="330" y="244" width="270" height="7" rx="2" fill="#9fb3c8"/>
+          <!-- seat -->
+          <path d="M362 222 L362 204 Q364 188 384 188 L604 188 Q640 190 652 210 L652 222 Z" class="sled-dark"/>
+          <!-- body / hood -->
+          <path d="M88 252 L126 206 Q170 164 262 158 L342 162 L376 222 L300 254 L118 260 Z" class="sled-body"/>
+          <path d="M126 206 Q170 164 262 158 L342 162 L352 182 L150 200 Z" fill="#fff" opacity=".18"/>
+          <ellipse cx="124" cy="216" rx="12" ry="7" fill="#fff8d6"/>
+          <!-- engine & clutches (hidden, dashed) -->
+          <rect x="190" y="196" width="86" height="50" rx="6" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 4" opacity=".85"/>
+          <circle cx="292" cy="230" r="16" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4 3" opacity=".85"/>
+          <circle cx="330" cy="208" r="12" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4 3" opacity=".85"/>
+          <!-- windshield -->
+          <path d="M252 160 L296 116 L316 120 L304 164 Z" fill="var(--data-2)" opacity=".85"/>
+          <!-- handlebar -->
+          <path d="M326 166 L352 130" stroke="#56677a" stroke-width="6" stroke-linecap="round"/>
+          <path d="M338 128 L376 128" stroke="#1d2733" stroke-width="7" stroke-linecap="round"/>
+          <!-- front suspension -->
+          <path d="M196 252 L280 240 M196 266 L282 254" stroke="#8a9bb0" stroke-width="4" stroke-linecap="round"/>
+          <path d="M194 244 L194 300" stroke="#56677a" stroke-width="7" stroke-linecap="round"/>
+          <path d="M200 252 L262 202" stroke="#e9b949" stroke-width="7" stroke-linecap="round"/>
+          <!-- ski -->
+          <path d="M40 290 Q44 306 72 308 L330 308 L330 300 L76 300 Q58 298 52 286 Z" class="sled-dark"/>
+          <!-- hotspots -->
+          <g id="hots"></g>
+        </svg>
+        <div class="partlist" id="partList"></div>
+      </div>
+      <div class="card" id="partInfo" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TYPES ============ -->
+<section class="chapter" id="types">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">03 · TYPES OF MACHINES</span>
+      <h2>Six kinds of sled</h2>
+      <p>Every manufacturer sells the same basic segments under its own model names. Track length, lug height, ski stance, and seating are what separate them, so learn those and you can read any spec sheet.</p>
+    </div>
+    <div class="grid g3" id="typeCards"></div>
+
+    <div class="card" style="margin-top:22px">
+      <div class="charthead"><h3>Track profiles, drawn to scale</h3><span class="small">Bar length = track length · thickness = width · teeth = lug height</span></div>
+      <div class="tracks" id="trackProfiles"></div>
+      <div class="tscale" aria-hidden="true"><span>0"</span><span>45"</span><span>90"</span><span>135"</span><span>180"</span></div>
+      <div class="callout info" style="margin-bottom:0"><p><b>How to read "Renegade X 600R E-TEC 137 1.25"</b>: model name, trim, engine, then a <b>137-inch</b> track with <b>1.25-inch</b> lugs. A 15" track width is standard unless the spec sheet says otherwise. Longer tracks with taller lugs float better in deep snow. Shorter tracks with shorter lugs turn more easily, run cooler on hardpack, and cost less in fuel.</p></div>
+    </div>
+
+    <div class="table-wrap" style="margin-top:22px">
+      <table>
+        <thead><tr><th>Type</th><th>Track (length × lug)</th><th>Ski stance</th><th>Dry weight</th><th>Typical engine</th><th>Best at</th><th>Weak at</th></tr></thead>
+        <tbody>
+          <tr><td>Trail / performance</td><td>121–137" × 1.0–1.35"</td><td>~42–43.5" (wide)</td><td>460–540 lb</td><td>600–850 2-stroke, 4-stroke ACE</td><td>Groomed trails, cornering, high speed</td><td>Deep powder</td></tr>
+          <tr><td>Crossover</td><td>137–146" × 1.5–2.0"</td><td>~40–43" (adjustable)</td><td>470–560 lb</td><td>600–850 2-stroke</td><td>Trails plus off-trail play</td><td>Not the best at either extreme</td></tr>
+          <tr><td>Mountain / deep snow</td><td>146–175" × 2.5–3.25"</td><td>~36–40" (narrow)</td><td>410–480 lb</td><td>850 2-stroke, turbos</td><td>Steep, deep powder, sidehilling</td><td>Trails (tippy, wears slides, overheats)</td></tr>
+          <tr><td>Touring / 2-up</td><td>137–154" × 1.25–1.6"</td><td>~42–43"</td><td>580–720 lb</td><td>4-stroke ACE, 600 2-stroke, turbo 4-stroke</td><td>Passenger comfort, long days, storage</td><td>Agility, deep snow</td></tr>
+          <tr><td>Utility / work</td><td>146–156" × 1.5–2.0", 20–24" wide</td><td>~38–43"</td><td>580–760 lb</td><td>Fan-cooled, 4-stroke, 600–850</td><td>Towing, hauling, ice fishing, trapping</td><td>Speed, trail handling</td></tr>
+          <tr><td>Youth / entry</td><td>~95–137" × 0.75–1.25"</td><td>Narrow to standard</td><td>150–480 lb</td><td>120–200cc 4-stroke; 550/600 fan or EFI</td><td>Learning, kids, light trail use</td><td>Power, deep snow</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small" style="margin-top:10px">Ranges are typical for 2025–2027 models and vary by brand and trim. "Dry weight" doesn't include fuel (about 60–70 lb for a full tank), oil, or the rider.</p>
+  </div>
+</section>
+
+<!-- ============ RIDING ============ -->
+<section class="chapter" id="riding">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">04 · CONDITIONS &amp; KINDS OF RIDING</span>
+      <h2>Where people ride, and what each place asks of a sled</h2>
+      <p>The same sled can be great in one place and miserable in another. A 165" mountain sled on twisty Wisconsin trails feels like a boat. A 129" trail sled in Colorado powder will sink and get stuck within minutes.</p>
+    </div>
+    <div class="grid g2" id="condGrid"></div>
+
+    <h3 style="margin-top:40px">Snow types, decoded</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Snow</th><th>What it's like</th><th>Watch out for</th><th>Helpful setup</th></tr></thead>
+        <tbody>
+          <tr><td>Groomed trail</td><td>Packed corduroy from club groomers. Fast, predictable, gets bumpy ("moguls") with traffic later in the day.</td><td>Speed, oncoming sleds in blind corners, trail bumps</td><td>Short track, good shocks, carbides on skis</td></tr>
+          <tr><td>Hardpack / ice</td><td>Lakes, wind-scoured fields, early or late season. Little traction, and there's no loose snow to cool the engine or lube the slides.</td><td>Overheating, slide (hyfax) wear, poor braking and steering</td><td>Ice scratchers, studs (where legal) with matching carbides, slower speeds</td></tr>
+          <tr><td>Fresh powder</td><td>Light, deep, the reason mountain riders exist. It needs flotation and power.</td><td>Getting stuck, tree wells, avalanche terrain</td><td>Long track, tall lugs, narrow stance, light sled</td></tr>
+          <tr><td>Wind crust / sastrugi</td><td>Hard ridges on top of soft snow. Hard on the body and the suspension.</td><td>Breaking through, rough ride</td><td>Good shocks, moderate speed</td></tr>
+          <tr><td>Spring slush</td><td>Heavy, wet, sticky. Fun in sunshine, but it saps power.</td><td>Getting stuck, overheating on bare spots, thin ice</td><td>Lug height, extra cooling, avoid lakes</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WEIGHT ============ -->
+<section class="chapter" id="weight">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">05 · RIDER WEIGHT &amp; LOAD LIMITS</span>
+      <h2>Do snowmobiles have weight limits?</h2>
+      <p>Not really, at least not the way boats do. Sport sleds rarely have a published "maximum rider weight." The real limits are softer: <b>suspension springs</b> tuned for an average rider, <b>flotation</b> (how much track area spreads the load over the snow), and <b>power-to-weight</b>.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h4>1 · Suspension setup</h4><p class="small">Stock springs are usually tuned for a rider of roughly 170–200 lb with gear. Heavier riders bottom out and the front gets light. Lighter riders bounce around on a stiff, harsh ride. The fix is cheap: adjust preload and limiter straps, or buy heavier or lighter springs, often for $100–$400. Ask the dealer to set the sled up for your weight at delivery.</p></div>
+      <div class="card"><h4>2 · Flotation</h4><p class="small">In deep snow every pound has to be held up by track area. A 250 lb rider on a 146" track sinks more than a 160 lb rider on the same sled. Heavier riders who go off-trail should go one size up in track length, or pick a taller lug.</p></div>
+      <div class="card"><h4>3 · Power-to-weight</h4><p class="small">A 600-class sled with a 150 lb rider feels very different with a 260 lb rider. That matters most in powder and at altitude. On groomed trails, a 600 has plenty for nearly anyone.</p></div>
+    </div>
+    <div class="callout">
+      <p><b>Where real limits <em>do</em> exist:</b> two-up and touring sleds are rated for two riders. Utility sleds list <b>towing</b> limits for sleds and trailers (often in the high hundreds to over 1,000 lb on purpose-built work machines). Racks and tunnel bags have their own cargo limits. Youth sleds are sized for child riders and often have rider age and weight guidance. Your owner's manual and the decals on the sled are the authority, so check them.</p>
+    </div>
+
+    <div class="tool" style="margin-top:24px">
+      <div class="tool-head"><span class="badge">Tool</span><h3>Load &amp; flotation explorer</h3></div>
+      <div class="tool-body">
+        <div>
+          <div class="field"><label for="wRider">Rider weight (with gear) <output id="wRiderO"></output></label><input type="range" id="wRider" min="90" max="350" step="5" value="210"></div>
+          <div class="field"><label for="wPass">Passenger (with gear) <output id="wPassO"></output></label><input type="range" id="wPass" min="0" max="300" step="5" value="0"></div>
+          <div class="field"><label for="wCargo">Cargo &amp; fuel <output id="wCargoO"></output></label><input type="range" id="wCargo" min="0" max="200" step="5" value="75"></div>
+          <div class="field"><label>Sled type</label>
+            <div class="seg" id="wType">
+              <button data-v="trail" class="on">Trail</button><button data-v="cross">Crossover</button><button data-v="mtn">Mountain</button><button data-v="tour">Touring</button><button data-v="util">Utility</button>
+            </div>
+          </div>
+          <p class="small">Flotation index = total weight ÷ track footprint (length × width), in lb per square inch. Lower means the sled stays on top of the snow better. It's a simplification, but a useful one: real contact area changes with snow depth and suspension sag.</p>
+        </div>
+        <div>
+          <div class="result">
+            <div class="small">Total moving weight</div>
+            <div class="big" id="wTotal">—</div>
+            <dl class="kv" id="wKv"></dl>
+          </div>
+          <h4 style="margin:18px 0 8px">Flotation index by track size <span class="small">(lower = floats better)</span></h4>
+          <div class="rchart" id="floatChart"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:24px">
+      <div class="charthead"><h3>Typical dry weight by type</h3><button class="viewtoggle" data-table="tblWeight">Show table</button></div>
+      <div class="rchart" id="weightChart"></div>
+      <div class="datatable" id="tblWeight"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ENGINES ============ -->
+<section class="chapter" id="engines">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">06 · ENGINE TYPES</span>
+      <h2>Two-stroke, four-stroke, turbo, or electric</h2>
+      <p>This is the biggest technical choice you'll make. Modern direct-injection two-strokes are far cleaner and more efficient than the smoky sleds of the 1990s. Four-strokes have become lighter. Electric is real, but still for limited uses.</p>
+    </div>
+    <div class="vs">
+      <div class="card">
+        <h3>Two-stroke</h3>
+        <p class="small">The default on performance, crossover, and mountain sleds. It fires every revolution, so it makes a lot of power for its weight. It burns injection oil from a separate tank. You never mix fuel by hand on a modern sled.</p>
+        <ul class="pro"><li>Lightest and most powerful for its size</li><li>Simple, cheaper to rebuild</li><li>Snappy, fun throttle response</li><li>Best choice for mountain and deep snow</li></ul>
+        <ul class="con"><li>Uses oil (an ongoing cost)</li><li>Shorter engine life at high hp</li><li>Louder, some smell</li><li>Thirstier at high output</li></ul>
+        <div class="small"><b>Examples:</b> Rotax 600R / 850 E-TEC (Ski-Doo, Lynx), new Rotax 600RR E-TEC (Lynx 2027), Polaris Patriot 650 / 850 / 9R, Arctic Cat C-TEC2 600 / 800-class.</div>
+      </div>
+      <div class="card">
+        <h3>Four-stroke</h3>
+        <p class="small">Car-style engine with valves and an oil sump. It dominates touring and utility, and it's also a good choice for trail riders who put on a lot of miles.</p>
+        <ul class="pro"><li>Fuel efficient; long range</li><li>Very long engine life</li><li>Quiet, smooth, no oil to add</li><li>Strong low-end torque for towing</li></ul>
+        <ul class="con"><li>Heavier, especially up front</li><li>Higher purchase price</li><li>Less snappy in deep snow</li><li>Oil changes like a car</li></ul>
+        <div class="small"><b>Examples:</b> Rotax 600 ACE (~60 hp), 900 ACE (~90 hp), 900 ACE Turbo R (~180 hp); Polaris ProStar S4; Arctic Cat 998 turbo (Pantera 9000).</div>
+      </div>
+      <div class="card">
+        <h3>Electric</h3>
+        <p class="small">A battery and electric motor, so there's no fuel, oil, or belt to tune. Instant torque and near-silent. Best for short rides, resorts, outfitters, and noise-sensitive areas.</p>
+        <ul class="pro"><li>Almost no routine maintenance</li><li>Quiet, so you can actually talk</li><li>Instant, smooth power</li><li>Can power tools or a cabin (2027 Taiga)</li></ul>
+        <ul class="con"><li>Range shrinks in deep snow and cold</li><li>Charging needs planning</li><li>Heavy battery</li><li>Small dealer network; used values uncertain</li></ul>
+        <div class="small"><b>Examples:</b> Taiga Nomad Scout / Pro / Performance (2027, ~$19.5k–$22.3k); BRP has built limited-run Rotax E-Power models aimed at fleets.</div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:40px">The other engine specs on a spec sheet</h3>
+    <div class="grid g3">
+      <div class="card"><h4>Fan- vs. liquid-cooled</h4><p class="small"><b>Fan-cooled</b> engines (found on utility and entry sleds) cool themselves with air, so they never overheat on ice or bare ground, but they make less power. <b>Liquid-cooled</b> engines pump coolant through <b>heat exchangers</b> in the tunnel and need snow thrown onto them. On ice or hardpack, run <b>ice scratchers</b> or stop to let it cool.</p></div>
+      <div class="card"><h4>Carb vs. EFI vs. direct injection</h4><p class="small"><b>Carburetors</b> are found only on older or used sleds and need re-jetting for altitude and temperature. <b>EFI</b> adjusts automatically and starts easily. <b>Direct / semi-direct injection</b> (E-TEC, Patriot, C-TEC2) sprays fuel into the cylinder for the best fuel and oil economy on a two-stroke.</p></div>
+      <div class="card"><h4>Turbocharged</h4><p class="small">A turbo forces air in, so it makes big power from a smaller engine, and it <b>keeps that power at altitude</b> where non-turbo engines fade. You pay with a higher price, more heat and complexity, and a little lag. Turbos make the most sense for mountain riders above roughly 7,000 ft and for riders who want the fastest machines.</p></div>
+      <div class="card"><h4>Electric start &amp; reverse</h4><p class="small">Electric start is standard on most new sleds; some performance sleds offer lightweight systems or keep a pull rope. <b>Reverse</b> is mechanical (a gearbox lever) or electronic (two-strokes can run the engine backwards). Reverse is worth having for any beginner.</p></div>
+      <div class="card"><h4>Displacement ≠ power</h4><p class="small">A 900cc non-turbo four-stroke makes about 90 hp. An 850cc two-stroke makes about 165. Compare horsepower and weight, not cc. Manufacturers don't always publish hp, so numbers often come from magazine dyno tests.</p></div>
+      <div class="card"><h4>Fuel requirements</h4><p class="small">Many sleds run on 87 octane. High-output and turbo engines often want 91+ for full power, and some sense lower octane and pull timing. Ethanol-free fuel is preferred, especially for storage. Check the manual.</p></div>
+    </div>
+
+    <div class="tool cvt" style="margin-top:28px">
+      <div class="tool-head"><span class="badge">Interactive</span><h3>How the CVT clutch works</h3></div>
+      <div class="tool-body">
+        <div>
+          <svg viewBox="0 0 460 210" role="img" aria-label="Primary and secondary clutch with drive belt">
+            <g id="cvtDraw"></g>
+            <text x="120" y="200" class="cvt-lab">Primary (on crankshaft)</text>
+            <text x="340" y="200" class="cvt-lab">Secondary (drives track)</text>
+          </svg>
+          <div class="field" style="margin-top:10px"><label for="cvtS">Sled speed <output id="cvtSO"></output></label><input type="range" id="cvtS" min="0" max="100" value="0"></div>
+        </div>
+        <div>
+          <div class="result">
+            <dl class="kv" id="cvtKv"></dl>
+          </div>
+          <p class="small" style="margin-top:14px">There are no gears. The <b>primary clutch</b> on the engine squeezes the belt outward as rpm rises, while the <b>secondary</b> lets it slide inward. The belt climbs higher on one and lower on the other, smoothly changing the "gear." The trick: once engaged, the engine holds near its <b>peak-power rpm</b> while the ratio changes, like a scooter. Clutch weights and springs are tuned for altitude and riding style.</p>
+          <p class="small"><b>The belt is a wear item.</b> Carry a spare and the tool to change it on every ride. A broken belt is the most common reason sleds stop on the trail.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POWER ============ -->
+<section class="chapter" id="power">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">07 · POWER</span>
+      <h2>How much horsepower do you actually need?</h2>
+      <p>Less than you'd think on trails, and more than you'd think in the mountains. A modern 600-class sled already gets to highway speeds quickly. Most first-time trail riders are better served by a well-set-up 600 than by an 850 they can't use.</p>
+    </div>
+    <div class="card">
+      <div class="charthead"><h3>Approximate horsepower by engine class</h3><button class="viewtoggle" data-table="tblHp">Show table</button></div>
+      <div class="rchart" id="hpChart"></div>
+      <div class="datatable" id="tblHp"></div>
+      <p class="small" style="margin:12px 0 0">Claimed or commonly cited crankshaft figures. Some makers don't publish hp, and actual output varies with fuel, altitude, and temperature.</p>
+    </div>
+
+    <div class="tool" style="margin-top:24px">
+      <div class="tool-head"><span class="badge">Tool</span><h3>Altitude &amp; power-to-weight calculator</h3></div>
+      <div class="tool-body">
+        <div>
+          <div class="field"><label for="pHp">Rated horsepower (sea level) <output id="pHpO"></output></label><input type="range" id="pHp" min="40" max="200" step="5" value="125"></div>
+          <div class="field"><label>Induction</label>
+            <div class="seg" id="pInd"><button data-v="na" class="on">Non-turbo</button><button data-v="turbo">Turbo</button></div>
+          </div>
+          <div class="field"><label for="pAlt">Riding elevation <output id="pAltO"></output></label><input type="range" id="pAlt" min="0" max="12000" step="250" value="1000"></div>
+          <div class="field"><label for="pSled">Sled weight, wet <output id="pSledO"></output></label><input type="range" id="pSled" min="300" max="800" step="10" value="540"></div>
+          <div class="field"><label for="pRider">Rider + gear <output id="pRiderO"></output></label><input type="range" id="pRider" min="90" max="350" step="5" value="210"></div>
+        </div>
+        <div>
+          <div class="result">
+            <div class="small">Effective power at elevation</div>
+            <div class="big" id="pEff">—</div>
+            <div class="meter"><i id="pMeter"></i></div>
+            <dl class="kv" id="pKv"></dl>
+          </div>
+          <p class="small" style="margin-top:14px">Rule of thumb: a non-turbo engine loses about <b>3% of its power per 1,000 ft</b> as the air thins. At 9,000 ft, a 165 hp 850 makes roughly 120 hp. Turbos keep boosting to make up for it and hold most of their rated power up to around 8,000–10,000 ft. That's why mountain riders pay for turbos.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid g3" style="margin-top:24px">
+      <div class="card"><h4>New trail rider</h4><p class="small"><b>50–125 hp.</b> Fan-cooled 550, 600 EFI, 600/900 ACE, or a 600 two-stroke. You'll grow into a 600, not out of it.</p></div>
+      <div class="card"><h4>Experienced trail / crossover</h4><p class="small"><b>125–170 hp.</b> 600–850 class. An 850 adds acceleration from corners and an easier time off-trail, especially for heavier riders.</p></div>
+      <div class="card"><h4>Western mountains</h4><p class="small"><b>165+ hp at sea level</b>, which works out to roughly 110–125 hp at altitude for a non-turbo 850. Turbos are common. Light weight matters as much as power.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BRANDS ============ -->
+<section class="chapter" id="brands">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">08 · BRANDS</span>
+      <h2>Who makes snowmobiles in 2027</h2>
+      <p>The market has shifted a lot recently. <b>Yamaha left</b> after the 2025 model year, and <b>Arctic Cat is independent again</b> after Textron sold it in 2025. That leaves two giants and a revived Arctic Cat, plus electric newcomer Taiga. All the major brands build good sleds. The <b>dealer near you</b> often matters more than the logo.</p>
+    </div>
+    <div class="grid g3" id="brandCards"></div>
+    <div class="callout info"><p><b>Pick the dealer, then the brand.</b> Warranty work, parts availability, clutch tuning, and help in the middle of the season all go through your dealer. A great dealer 30 minutes away beats a slightly "better" sled from a dealer four hours away. Also check what your riding group runs: shared spare belts and shared know-how are worth a lot.</p></div>
+  </div>
+</section>
+
+<!-- ============ RELIABILITY ============ -->
+<section class="chapter" id="reliability">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">09 · RELIABILITY</span>
+      <h2>What wears out, what breaks, and how long things last</h2>
+      <p>Modern sleds are generally dependable <em>if maintained</em>. Most trailside breakdowns come from wear items, not engine failures. These lifespans are rules of thumb. Riding style, snow conditions, and upkeep can halve or double them.</p>
+    </div>
+    <div class="card">
+      <div class="charthead"><h3>Typical lifespan of major components (miles)</h3><button class="viewtoggle" data-table="tblLife">Show table</button></div>
+      <div class="rchart" id="lifeChart"></div>
+      <div class="datatable" id="tblLife"></div>
+    </div>
+
+    <div class="grid g2" style="margin-top:22px">
+      <div class="card">
+        <h4>What helps reliability</h4>
+        <ul class="tight small">
+          <li><b>Pick a platform in its 2nd year or later.</b> All-new engines and chassis sometimes have first-year bugs that get fixed by recalls or running changes.</li>
+          <li><b>Stock or lightly modified.</b> Aftermarket pipes, reflashes, and turbo kits trade engine life for power.</li>
+          <li><b>Follow the break-in procedure</b> (vary the throttle, avoid sustained wide-open throttle for the first few hundred miles or hours; see the manual).</li>
+          <li><b>Use the oil, fuel, and coolant the maker specifies.</b> Lean running on bad fuel kills two-strokes.</li>
+          <li><b>Store it properly over the summer.</b> Stale fuel and corrosion cause a lot of "it won't start in December" problems.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Miles vs. hours: reading a used sled's odometer</h4>
+        <ul class="tight small">
+          <li>A typical Midwest trail rider puts on <b>1,000–2,000 miles a season</b>.</li>
+          <li><b>Mountain sleds</b> work hard at low speed, so 2,000 mountain miles is far more wear than 2,000 trail miles. Ask about <b>engine hours</b>.</li>
+          <li>Two-stroke trail 600s often reach <b>10,000+ miles</b> before a top-end rebuild with good care. High-hp and mountain two-strokes need one sooner.</li>
+          <li>Four-strokes routinely pass <b>20,000–30,000 miles</b>.</li>
+          <li>Very low miles on an old sled isn't automatically good. Sleds that sit can end up with dried seals, varnished fuel systems, and mouse nests.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAINTENANCE ============ -->
+<section class="chapter" id="maintenance">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">10 · MAINTENANCE</span>
+      <h2>Keeping it running</h2>
+      <p>A handy owner can do most routine maintenance with basic tools, a stand to lift the track, and a service manual. Dealer service usually costs <b>$300–$800 a year</b> for a typical pre-season service, more if wear parts need replacing.</p>
+    </div>
+    <div class="grid g2">
+      <div class="card">
+        <div class="timeline">
+          <div class="tl"><h4>Before every ride</h4><ul><li>Fuel and injection oil level (two-stroke)</li><li>Throttle snaps back, brake is firm, kill switch and tether work</li><li>Lights, steering moves freely, nothing stuck in the track</li><li>Spare belt, tools, and tow strap on board</li></ul></div>
+          <div class="tl"><h4>Every few rides / ~500 miles</h4><ul><li>Track tension and alignment</li><li>Look over the belt for glazing, cracks, or missing cogs</li><li>Carbides and ski wear bars</li><li>Coolant level; four-stroke oil level</li></ul></div>
+          <div class="tl"><h4>Every ~1,000–2,000 miles</h4><ul><li>Grease the suspension pivots and fittings</li><li>Check slides (hyfax) and idler wheel bearings</li><li>Chaincase / gearcase oil</li><li>Clean the clutches; check the spark plugs</li><li>Four-stroke oil and filter (see the manual's interval)</li></ul></div>
+          <div class="tl"><h4>Every season</h4><ul><li>Full pre-season service: clutches, belt, track, suspension, brakes, fluids</li><li>Shock rebuilds every 1–3 seasons on performance sleds</li><li>Check for software updates and recalls at the dealer (bring your VIN)</li></ul></div>
+          <div class="tl"><h4>Summer storage</h4><ul><li>Stabilized or ethanol-free fuel, run it through the system, or follow the manual's procedure</li><li>Fog the engine (two-stroke), battery on a tender</li><li>Raise the track off the floor, loosen track tension, clean and cover</li><li>Mouse-proof it with traps or deterrents, and block the air intake and exhaust openings</li></ul></div>
+        </div>
+      </div>
+      <div>
+        <div class="card">
+          <h4>Typical yearly running costs</h4>
+          <div class="rchart" id="maintChart"></div>
+          <p class="small" style="margin:10px 0 0">For a recreational trail rider covering ~1,500 miles a year. Ranges, USD.</p>
+        </div>
+        <div class="callout good"><p><b>Beginner DIY starter kit:</b> a rear stand to lift the track, a belt-changing tool (often included), a clutch puller for your model, a grease gun, a spark plug socket, a torque wrench, a track tension gauge, and the official service manual. A few hundred dollars of tools pays for itself in one season.</p></div>
+        <div class="callout info"><p><b>First 100–500 miles:</b> follow the break-in procedure, then have the dealer do the first service. It's often required for warranty, and it catches loose bolts and belt or track settling.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICES ============ -->
+<section class="chapter" id="prices">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">11 · PRICES</span>
+      <h2>What sleds cost in 2027</h2>
+      <p>Prices climbed sharply after 2020 and have stayed high. Here are typical U.S. manufacturer suggested retail prices (MSRP) for the 2027 model year by segment. Canadian prices are higher in CAD. Dealers add <b>freight and setup</b> (often $600–$1,500), and then tax.</p>
+    </div>
+    <div class="card">
+      <div class="charthead"><h3>2027 new-sled MSRP ranges by type (USD)</h3><button class="viewtoggle" data-table="tblPrice">Show table</button></div>
+      <div class="rchart" id="priceChart"></div>
+      <div class="datatable" id="tblPrice"></div>
+      <p class="small" style="margin:12px 0 0">Built from published 2027 starting prices: e.g., Polaris INDY 200 $5,799 · Ski-Doo Summit NEO $8,249 · Ski-Doo MXZ from $10,199 · Polaris INDY SP $13,999 · Switchback Assault $18,899 · RMK SPS $18,599 · Voyageur Adventure $18,999 · TITAN Nordic Pro $22,399 · RMK Factory Edition $25,899 · Taiga Nomad $19,499–$22,249. Options, special editions, and spring-order-only models land at the top of each range.</p>
+    </div>
+
+    <div class="grid g2" style="margin-top:22px">
+      <div class="card linechart">
+        <div class="charthead"><h3>How fast sleds lose value</h3><button class="viewtoggle" data-table="tblDep">Show table</button></div>
+        <div id="depChart"></div>
+        <div class="datatable" id="tblDep"></div>
+        <p class="small" style="margin:8px 0 0">Illustrative curve: typical resale value as a share of original MSRP, assuming normal miles and condition. Popular models and brands hold value better. Heavily used mountain sleds lose value faster.</p>
+      </div>
+      <div class="card">
+        <h3>Used price bands (rough guide)</h3>
+        <div class="rchart" id="usedChart"></div>
+        <p class="small" style="margin:12px 0 0">Wide ranges because condition, miles, segment, and region matter a lot. Check J.D. Power (NADA) values and local listings for the model you're looking at. Prices peak when the first snow falls and soften in spring and summer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEW VS USED ============ -->
+<section class="chapter" id="newused">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">12 · BUYING NEW VS. USED</span>
+      <h2>New or used for your first sled?</h2>
+      <p>Both are reasonable. A <b>2–5-year-old used sled</b> is often the best value for a first-timer. The first owner has taken the biggest depreciation hit, the tech is still modern, and if the sled turns out to be the wrong type you lose less when you sell it.</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th></th><th>New</th><th>Used (2–5 yrs)</th><th>Older used (8+ yrs)</th></tr></thead>
+        <tbody>
+          <tr><td>Price</td><td>Highest; $12k–$22k for most adult sleds</td><td>Often 35–55% below MSRP</td><td>$1.5k–$7k</td></tr>
+          <tr><td>Warranty</td><td>Factory warranty (commonly 1 year), often extended to 2–3+ years during spring promotions</td><td>Possibly a remaining or transferable warranty or extended plan</td><td>None; budget for repairs</td></tr>
+          <tr><td>Known history</td><td>You're the history</td><td>Varies; ask for records</td><td>Often unknown</td></tr>
+          <tr><td>Technology</td><td>Latest suspension, efficiency, EPS, displays</td><td>Close to current</td><td>Carburetors, older chassis, more fuel and oil use</td></tr>
+          <tr><td>Financing</td><td>Promo rates are common</td><td>Bank / credit-union loans</td><td>Usually cash</td></tr>
+          <tr><td>Depreciation</td><td>Steepest in years 1–3</td><td>Flattening</td><td>Mostly done</td></tr>
+          <tr><td>Best for</td><td>You know exactly what you want, or want a warranty</td><td>Most first-time buyers</td><td>Tight budget, handy owners, learning machines</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top:36px">When to buy</h3>
+    <div class="grid g4">
+      <div class="card"><span class="pill o">Feb – mid-Mar</span><h4>Spring pre-order</h4><p class="small">Brands reveal next year's models in February. Spring pre-order programs (such as Polaris SnowCheck, which ran through March 13 for 2027) offer the best incentives and extended warranties. Some top trims and colors are pre-order only. Delivery comes in the fall.</p></div>
+      <div class="card"><span class="pill">Apr – Sep</span><h4>Off-season used</h4><p class="small">Private sellers are motivated and nobody's thinking about snow. Good time to buy used, though you can't test ride on snow. Do the compression and visual checks below.</p></div>
+      <div class="card"><span class="pill b">Oct – Dec</span><h4>Peak demand</h4><p class="small">First snow drives up used prices and shrinks dealer stock. (Yes, that's right now.) Fine for in-stock new sleds, the worst time to bargain on used ones.</p></div>
+      <div class="card"><span class="pill">Jan – Mar</span><h4>Late season</h4><p class="small">Dealers clear leftover and "non-current" models with rebates. You'll get a full warranty and a lower price, with less selection.</p></div>
+    </div>
+
+    <h3 style="margin-top:40px" id="checklist">Used sled inspection checklist</h3>
+    <p class="muted" style="max-width:760px">Take this to every showing. Check items off as you go; your progress is saved in this browser. Bring a flashlight, a compression tester, and if you can, an experienced friend.</p>
+    <div class="ckbar"><b id="ckCount">0 / 0</b><div class="meter"><i id="ckMeter" style="width:0"></i></div><button class="viewtoggle" id="ckReset">Reset</button></div>
+    <div class="card"><div class="checklist" id="checklistBody"></div></div>
+    <div class="callout"><p><b>Walk away if:</b> the VIN is missing or doesn't match the title or registration; there's a cracked bulkhead or tunnel; compression varies more than ~10% between cylinders; it has heavy mods with no records; there's milky oil or coolant; or the seller won't let it run cold. Before you pay, ask a dealer to run the VIN for open recalls, warranty status, and service history.</p></div>
+  </div>
+</section>
+
+<!-- ============ COST ============ -->
+<section class="chapter" id="cost">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">13 · TRUE COST OF OWNERSHIP</span>
+      <h2>What a season really costs</h2>
+      <p>The sticker price is the start. Here's everything else, with sensible defaults. Change the numbers to match your plans.</p>
+    </div>
+    <div class="tool">
+      <div class="tool-head"><span class="badge">Tool</span><h3>Ownership cost calculator</h3></div>
+      <div class="tool-body">
+        <div>
+          <div class="grid g2" style="gap:10px 14px">
+            <div class="field"><label for="cPrice">Purchase price ($)</label><input type="number" id="cPrice" value="15500" step="500" min="0"></div>
+            <div class="field"><label for="cYears">Years you'll own it</label><input type="number" id="cYears" value="4" min="1" max="20"></div>
+            <div class="field"><label for="cResale">Resale value at the end (%)</label><input type="number" id="cResale" value="52" min="0" max="100"></div>
+            <div class="field"><label for="cMiles">Miles per season</label><input type="number" id="cMiles" value="1500" step="100" min="0"></div>
+            <div class="field"><label for="cMpg">Fuel economy (mpg)</label><input type="number" id="cMpg" value="16" min="3" max="40"></div>
+            <div class="field"><label for="cFuel">Fuel price ($/gal)</label><input type="number" id="cFuel" value="3.60" step="0.1" min="0"></div>
+            <div class="field"><label for="cOil">Two-stroke?</label><select id="cOil"><option value="1">Yes (injection oil)</option><option value="0">No (4-stroke / electric)</option></select></div>
+            <div class="field"><label for="cMaint">Maintenance &amp; parts / yr ($)</label><input type="number" id="cMaint" value="600" step="50" min="0"></div>
+            <div class="field"><label for="cIns">Insurance / yr ($)</label><input type="number" id="cIns" value="250" step="25" min="0"></div>
+            <div class="field"><label for="cReg">Registration + trail permits / yr ($)</label><input type="number" id="cReg" value="150" step="10" min="0"></div>
+            <div class="field"><label for="cGear">Gear, one-time ($)</label><input type="number" id="cGear" value="1500" step="100" min="0"></div>
+            <div class="field"><label for="cTrailer">Trailer, one-time ($)</label><input type="number" id="cTrailer" value="2500" step="100" min="0"></div>
+          </div>
+          <p class="small">One-time costs are spread over the years you own the sled (the gear and trailer keep some resale value, which this ignores for simplicity). Oil is estimated at roughly 1 gallon per 60 gallons of fuel at $40/gal.</p>
+        </div>
+        <div>
+          <div class="result">
+            <div class="small">Cost per season</div>
+            <div class="big" id="cPerYr">—</div>
+            <dl class="kv" id="cKv"></dl>
+          </div>
+          <h4 style="margin:18px 0 8px">Where the money goes (per season)</h4>
+          <div class="rchart" id="costChart"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GEAR & SAFETY ============ -->
+<section class="chapter" id="gear">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">14 · GEAR, LEGAL &amp; SAFETY</span>
+      <h2>Everything else you'll need</h2>
+      <p>New buyers often underestimate this part. Good gear is what turns a cold, miserable day into a great one.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h4>🪖 Riding gear <span class="pill">$800–$2,500</span></h4><ul class="tight small"><li><b>Helmet:</b> DOT/ECE certified. A modular helmet with a heated (electric) shield for trail riding, or an MX-style helmet with goggles for mountain riding.</li><li><b>Jacket and bibs:</b> insulated for trail riding, a waterproof shell plus layers for mountain riding.</li><li><b>Base and mid layers:</b> synthetic or wool. No cotton.</li><li><b>Boots</b> rated for the cold, <b>gloves and mitts</b> (bring two pairs), a <b>balaclava</b>.</li></ul></div>
+      <div class="card"><h4>🧰 Trail kit</h4><ul class="tight small"><li>Spare belt and belt tool, spark plugs and a plug wrench</li><li>Tow strap, multi-tool, zip ties, tape</li><li>Headlamp, first aid kit, fire starter, emergency blanket</li><li>Phone in a warm pocket, plus a <b>satellite messenger</b> where there's no cell coverage</li><li>Snacks, water, hand warmers</li></ul></div>
+      <div class="card"><h4>🚚 Hauling <span class="pill">$1.5k–$20k</span></h4><ul class="tight small"><li><b>Open tilt trailer</b>, 1- or 2-place: the cheapest option</li><li><b>Enclosed inline trailer</b>: protects the sleds and doubles as a warming room, but costs much more</li><li><b>Truck deck</b>: an alternative for pickup owners</li><li>Some riders skip the trailer and ride from home on trail systems</li></ul></div>
+      <div class="card"><h4>📋 Registration &amp; permits</h4><p class="small">Most snowbelt states and provinces require <b>registration</b>, and riding on club trails needs a <b>trail permit/pass</b>. Costs run from about $30 to $300+ a season depending on where you ride, and Canadian permits are at the higher end. Those fees pay the volunteer clubs that groom trails, so join one.</p></div>
+      <div class="card"><h4>🎓 Safety training</h4><p class="small">Many states and provinces <b>require a safety course</b> for youth riders or for adults born after a certain year. Even where it's optional, take one, since many are online. Learn the hand signals and trail etiquette: stay right, slow in corners, stay on marked trails, respect landowners.</p></div>
+      <div class="card"><h4>🛡️ Insurance</h4><p class="small">Liability coverage is <b>required</b> in many places. Comprehensive and collision protect a financed sled. Expect very roughly <b>$100–$500 a year</b> depending on the sled, your age, and your driving record.</p></div>
+    </div>
+
+    <div class="grid g2" style="margin-top:20px">
+      <div class="callout" style="margin:0"><p><b>⚠️ Avalanche terrain:</b> if you ride in the mountains, every rider needs a <b>beacon, shovel, and probe</b>, plus training (an AIARE or Avalanche Canada AST course) and a habit of checking the daily forecast (avalanche.org in the U.S., avalanche.ca in Canada). An avalanche airbag pack is strongly recommended. Never ride alone, and don't go into slopes you can't read.</p></div>
+      <div class="callout info" style="margin:0"><p><b>🧊 Ice safety:</b> crossing lakes and rivers is a leading cause of snowmobile deaths. A common guideline is at least <b>5–7 inches of new, clear ice</b> for a snowmobile, more for slushy or white ice. Avoid inlets, outlets, current, and pressure ridges, and check with local authorities. Night riding, speed, and alcohol are the other major factors in fatal crashes.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINDER ============ -->
+<section class="chapter" id="finder">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">15 · PUT IT TOGETHER</span>
+      <h2>Sled Finder</h2>
+      <p>Answer the questions from Chapter 1 and get a starting-point recommendation for type, track, engine class, and example models. Use it as a shortlist to take to a dealer and a test ride.</p>
+    </div>
+    <div class="tool">
+      <div class="tool-head"><span class="badge">Quiz</span><h3>What should my first sled be?</h3></div>
+      <div class="tool-body">
+        <div id="finderQs"></div>
+        <div class="result reco" id="finderOut"></div>
+      </div>
+    </div>
+
+    <h3 style="margin-top:40px">Classic first-buyer mistakes</h3>
+    <div class="grid g2" id="mistakes"></div>
+  </div>
+</section>
+
+<!-- ============ GLOSSARY ============ -->
+<section class="chapter" id="glossary">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">16 · GLOSSARY</span>
+      <h2>Talk like a sledder</h2>
+    </div>
+    <input type="search" class="gloss-search" id="glossQ" placeholder="Search terms (e.g. hyfax, boondocking)…" aria-label="Search glossary" style="width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink)">
+    <div class="gloss" id="glossList"></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap grid g2">
+    <div>
+      <h4>About this guide</h4>
+      <p>An educational overview written in December 2026 for people shopping for a first snowmobile. Specs, horsepower figures, and prices are typical ranges and published starting prices for the 2027 model year. They change often and vary by region and dealer. Always confirm with manufacturers and your local dealer, and follow your owner's manual. Nothing here replaces formal safety or avalanche training.</p>
+    </div>
+    <div>
+      <h4>Selected sources</h4>
+      <ul class="small">
+        <li><a href="https://global.yamaha-motor.com/news/2023/0628/corporate.html">Yamaha: withdrawal from the snowmobile business</a> · <a href="https://www.yamaha-motor.ca/en/snowmobile-faq">Yamaha Canada snowmobile FAQ</a></li>
+        <li><a href="https://powersportsbusiness.com/news/snowmobile/2025/05/01/newly-acquired-arctic-cat-releases-complete-2026-snowmobile-lineup/">Powersports Business: newly acquired Arctic Cat</a> · <a href="https://www.arcticcat.com/2027">Arctic Cat 2027 lineup</a></li>
+        <li><a href="https://www.polaris.com/en-us/news/product/polaris-unveils-2027-snowmobile-lineup-built-for-confidence-capability-and-rider-first-performance/">Polaris 2027 lineup</a> · <a href="https://ski-doo.brp.com/us/en/models.html">Ski-Doo 2027 models</a> · <a href="https://www.brplynx.com/ca/en">Lynx 2027</a></li>
+        <li><a href="https://electrek.co/2026/03/12/taiga-launches-120-kw-electric-snowmobiles-ccs-fast-charging/">Electrek: Taiga 2027 lineup</a></li>
+        <li><a href="https://avalanche.org">avalanche.org</a> · <a href="https://avalanche.ca">avalanche.ca</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<div id="tip" role="tooltip"></div>
+
+<script>
+(function(){
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const fmt$ = n => '$' + Math.round(n).toLocaleString('en-US');
+const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+/* ---------- theme ---------- */
+const savedTheme = store.get('sled-theme');
+if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+$('#themeBtn').addEventListener('click', () => {
+  const cur = document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next; store.set('sled-theme', next);
+  renderDep();
+});
+
+/* ---------- snowflakes ---------- */
+const hero = $('.hero');
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  for (let i = 0; i < 28; i++) {
+    const f = document.createElement('span'); f.className = 'flake'; f.textContent = '•';
+    f.style.left = Math.random()*100 + '%'; f.style.fontSize = (6 + Math.random()*10) + 'px';
+    f.style.animationDuration = (7 + Math.random()*9) + 's'; f.style.animationDelay = (-Math.random()*14) + 's';
+    hero.appendChild(f);
+  }
+}
+
+/* ---------- active nav ---------- */
+const links = $$('#navlinks a');
+const obs = new IntersectionObserver(es => {
+  es.forEach(e => { if (e.isIntersecting) {
+    links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+    const act = links.find(a => a.classList.contains('active'));
+    if (act) { const nl = $('#navlinks'); nl.scrollTo({left: act.offsetLeft - nl.clientWidth/2 + act.clientWidth/2, behavior:'smooth'}); }
+  }});
+}, {rootMargin: '-40% 0px -55% 0px'});
+$$('section.chapter').forEach(s => obs.observe(s));
+
+/* ---------- tooltip ---------- */
+const tip = $('#tip');
+function showTip(html, ev){ tip.innerHTML = html; tip.style.opacity = 1; moveTip(ev); }
+function moveTip(ev){ const pad=14; let x = ev.clientX + pad, y = ev.clientY + pad; const r = tip.getBoundingClientRect(); if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - pad; if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - pad; tip.style.left = x + 'px'; tip.style.top = y + 'px'; }
+function hideTip(){ tip.style.opacity = 0; }
+
+/* ---------- range chart (HTML) ---------- */
+function rng(f, lo, hi){ let a = String(f(lo)); const b = String(f(hi)); const m = a.match(/ \S+$/); if (m && b.endsWith(m[0])) a = a.slice(0, -m[0].length); return a + '–' + b; }
+function rangeChart(el, rows, opt){
+  const max = opt.max, ticks = opt.ticks || [];
+  const f = opt.fmt || (v => v);
+  let html = '';
+  rows.forEach((r,i) => {
+    const lo = r.lo, hi = (r.hi == null ? r.lo : r.hi);
+    const left = (lo/max*100), width = Math.max((hi-lo)/max*100, 0.8);
+    const label = r.hi == null || r.hi === r.lo ? f(lo) : rng(f, lo, hi);
+    html += `<div class="rrow" data-i="${i}"><div class="rl">${r.label}${r.sub ? `<small class="muted">${r.sub}</small>` : ''}</div>
+      <div class="rtrack"><div class="rbar" style="left:${left}%;width:${width}%${r.color?';background:'+r.color:''}"></div></div><div class="rv">${label}</div></div>`;
+  });
+  if (ticks.length) {
+    html += `<div class="raxis"><div></div><div class="ticks">${ticks.map(t => `<span style="left:${t/max*100}%">${f(t)}</span>`).join('')}</div><div></div></div>`;
+  }
+  el.innerHTML = html;
+  el.querySelectorAll('.rrow').forEach(row => {
+    const r = rows[+row.dataset.i];
+    if (!r.note) return;
+    row.addEventListener('mousemove', ev => showTip(`<b>${r.label}</b>${r.note}`, ev));
+    row.addEventListener('mouseleave', hideTip);
+  });
+  if (opt.table) {
+    const t = document.getElementById(opt.table);
+    t.innerHTML = `<table><thead><tr><th>${opt.tableHead[0]}</th><th>${opt.tableHead[1]}</th></tr></thead><tbody>${rows.map(r => `<tr><td>${r.label}</td><td>${r.hi==null||r.hi===r.lo ? f(r.lo) : rng(f, r.lo, r.hi)}</td></tr>`).join('')}</tbody></table>`;
+  }
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('.viewtoggle[data-table]'); if (!b) return;
+  const t = document.getElementById(b.dataset.table); const on = t.classList.toggle('show');
+  b.textContent = on ? 'Hide table' : 'Show table';
+});
+
+/* ---------- anatomy ---------- */
+const parts = [
+  {x:150,y:322,t:'Skis & carbides', d:'Skis steer the sled. A hardened steel <b>carbide runner</b> on the bottom of each ski bites into packed snow so the sled turns instead of sliding straight. Carbides wear out; longer or "dual" carbides give more bite on trails (and may need to be balanced with track studs). Mountain skis are often wider for float; trail skis have a deeper keel.', tip:'Check ski alignment ("toe-out") and carbide wear every few rides.'},
+  {x:236,y:226,t:'Front suspension', d:'Double A-arms (wishbones) with a shock and spring on each side let each ski move independently. <b>Ski stance</b> (center-to-center distance between skis) matters a lot: wide (~42–43.5") is stable on trails, narrow (~36–40") rolls easily onto its side for mountain riding.', tip:'Adjustable preload and clicker shocks let you tune for weight and conditions.'},
+  {x:212,y:184,t:'Engine & exhaust', d:'Hidden under the hood, usually with the exhaust ("pipe") tucked alongside. Two-stroke, four-stroke, turbo, or electric. See <a href="#engines">Engines</a>. Modern sleds use oil injection, EFI or direct injection, and electronic engine management.', tip:'Most performance sleds have a quick-release side panel for checks.'},
+  {x:296,y:262,t:'CVT clutches & drive belt', d:'A <b>primary clutch</b> on the crankshaft and a <b>secondary clutch</b> on the jackshaft connected by a rubber drive belt. Together they act as an automatic, gearless transmission. A chaincase or gearcase then turns the drive axle and track.', tip:'Carry a spare belt. Clean clutches and check belt deflection seasonally.'},
+  {x:360,y:110,t:'Handlebars, riser & controls', d:'Throttle lever (thumb), brake lever (left hand), kill switch, tether/key, heated grips and thumb warmer, reverse button or lever. The <b>riser</b> sets bar height: tall risers suit standing riders and mountain riding; low bars suit seated trail riders.', tip:'Sit and stand on a sled before buying. Ergonomics matter for all-day comfort.'},
+  {x:300,y:96,t:'Windshield', d:'Trail and touring sleds use taller windshields to deflect wind and cold. Mountain sleds use tiny "spoilers" so the rider can move freely. Many are swappable accessories.', tip:'A taller windshield is one of the cheapest comfort upgrades for trail riders.'},
+  {x:500,y:168,t:'Seat & fuel tank', d:'The fuel tank (~9–11.5 gallons) sits under or in front of the seat. Trail seats are wide and padded. Mountain seats are narrow and tall so you can move side to side. Touring sleds have a raised rear passenger seat with backrest and handholds.', tip:'Full fuel adds 60–70 lb, which matters on light mountain sleds.'},
+  {x:430,y:262,t:'Running boards', d:'Where your feet go. Mountain sleds use open, aggressive boards that shed snow and give grip for standing and sidehilling. Trail sleds have toe holds and comfortable seated positions.', tip:'Stepped or angled boards help you hold on when leaning into turns.'},
+  {x:640,y:240,t:'Tunnel & heat exchangers', d:'The aluminum tunnel covers the track and carries the <b>heat exchangers</b> (coolers) that cool a liquid-cooled engine. The track throws snow onto them, which is why liquid-cooled sleds overheat on ice or bare ground.', tip:'Fold-down ice scratchers throw snow up when the trail is hard.'},
+  {x:505,y:272,t:'Rear suspension (skid)', d:'Two shocks and rails inside the track (the "skid") control how the track follows bumps and how weight transfers on acceleration. <b>Coupled</b> skids keep front and rear in sync for trail predictability; <b>uncoupled</b> or long-travel designs suit moguls and deep snow. Plastic <b>slides (hyfax)</b> on the rails glide on the track and need snow for lubrication.', tip:'Idler wheels and their bearings are common wear items.'},
+  {x:620,y:284,t:'Track: length, width & lugs', d:'The rubber/Kevlar belt that propels the sled. Three numbers matter: <b>length</b> (121–175"), <b>width</b> (15–16" sport, 20–24" utility), and <b>lug height</b> (1"–3.25"). Longer, wider and taller means more flotation and traction in deep snow. Shorter and lower means agility, efficiency, and smoother trail riding.', tip:'Check for torn or missing lugs, damaged clips, and exposed rods.'},
+  {x:770,y:262,t:'Snow flap & rear bumper', d:'The flap keeps the track from throwing snow and ice at riders behind you. The bumper is your grab handle for lifting the rear and pulling a stuck sled, and on utility sleds it carries a hitch.', tip:'Snow flaps are required by law in some places.'}
+];
+const hots = $('#hots'), plist = $('#partList'), pinfo = $('#partInfo');
+parts.forEach((p,i) => {
+  const g = document.createElementNS('http://www.w3.org/2000/svg','g'); g.setAttribute('class','hot'); g.setAttribute('tabindex','0'); g.setAttribute('role','button'); g.setAttribute('aria-label', p.t);
+  g.innerHTML = `<circle cx="${p.x}" cy="${p.y}" r="14"></circle><text x="${p.x}" y="${p.y}">${i+1}</text>`;
+  g.addEventListener('click', () => selPart(i)); g.addEventListener('keydown', e => { if (e.key==='Enter'||e.key===' ') { e.preventDefault(); selPart(i);} });
+  hots.appendChild(g);
+  const b = document.createElement('button'); b.innerHTML = `<b>${i+1}</b>${p.t}`; b.addEventListener('click', () => selPart(i)); plist.appendChild(b);
+});
+function selPart(i){
+  $$('#hots .hot').forEach((g,j) => g.classList.toggle('on', j===i));
+  $$('#partList button').forEach((g,j) => g.classList.toggle('on', j===i));
+  const p = parts[i];
+  pinfo.innerHTML = `<span class="num">PART ${i+1} OF ${parts.length}</span><h3>${p.t}</h3><p>${p.d}</p><div class="callout info" style="margin:10px 0 0"><p><b>Tip:</b> ${p.tip}</p></div>`;
+}
+selPart(10);
+
+/* ---------- types ---------- */
+const icon = (len, lug, two) => `<svg viewBox="0 0 200 60" aria-hidden="true"><rect x="${200-len}" y="30" width="${len-8}" height="16" rx="8" fill="var(--ink-2)"/><g fill="var(--ink-2)">${Array.from({length:Math.floor((len-24)/10)},(_,k)=>`<rect x="${200-len+10+k*10}" y="44" width="4" height="${lug}"/>`).join('')}</g><path d="M${200-len-36} 50 L${200-len+40} 50 L${200-len+40} 46 L${200-len-26} 46 Q${200-len-34} 44 ${200-len-36} 50Z" fill="var(--ink-2)"/><path d="M${200-len-20} 34 Q${200-len} 14 ${200-len+40} 14 L${200-len+56} 30 L${200-len-14} 34Z" fill="var(--accent)"/><rect x="${200-len+50}" y="${two?18:22}" width="${two?100:60}" height="8" rx="4" fill="var(--ink)"/>${two?'<rect x="182" y="8" width="5" height="16" rx="2" fill="var(--ink)"/>':''}</svg>`;
+const types = [
+  {n:'Trail / Performance', tag:'Groomed trails · sit-down riding', ic:icon(120,3), track:'121–137" × 1–1.35"', stance:'Wide, ~42–43.5"', eng:'600–850 2-stroke; 600/900 ACE', who:'Midwest, Northeast and Canadian trail riders who mostly stay on groomed trails.', ex:'Ski-Doo MXZ, Renegade · Polaris INDY · Arctic Cat ZR · Lynx Rave'},
+  {n:'Crossover', tag:'Trail + off-trail · "do-it-all"', ic:icon(140,6), track:'137–146" × 1.5–2"', stance:'~40–43"', eng:'600–850 2-stroke', who:'Riders who mix trails with fields, ditches, and powder days. The most popular choice for an undecided first buyer.', ex:'Ski-Doo Backcountry · Polaris Switchback · Arctic Cat Riot · Lynx Commander / Xterrain'},
+  {n:'Mountain / Deep snow', tag:'Steep & deep · stand-up riding', ic:icon(165,12), track:'146–175" × 2.5–3.25"', stance:'Narrow, ~36–40"', eng:'850 2-stroke; turbo', who:'Western mountain and backcountry riders. Light, tippy on purpose, and tiring on trails.', ex:'Ski-Doo Summit · Polaris RMK / PRO RMK · Arctic Cat M series · Lynx Shredder'},
+  {n:'Touring / 2-up', tag:'Passenger · long distance', ic:icon(140,4,true), track:'137–154" × 1.25–1.6"', stance:'~42–43"', eng:'4-stroke ACE / turbo; 600 2-stroke', who:'Couples, families, and riders doing big miles who value heated everything, storage, and comfort.', ex:'Ski-Doo Grand Touring, Expedition · Polaris Voyageur · Arctic Cat Pantera'},
+  {n:'Utility / Work', tag:'Towing · hauling · wide track', ic:icon(150,6), track:'146–156" × 20–24" wide', stance:'~38–43"', eng:'Fan-cooled, 4-stroke, 600–850', who:'Cabin owners, ice fishers, trappers, ranchers, and anyone who pulls a sled or a trailer. Low gearing, reverse, hitch, racks.', ex:'Ski-Doo Skandic, Tundra · Polaris TITAN · Arctic Cat Bearcat · Lynx Ranger / Pro Utility'},
+  {n:'Youth / Entry', tag:'Kids · beginners · light use', ic:icon(95,2), track:'~95–137" × 0.75–1.25"', stance:'Narrow to standard', eng:'120–200cc 4-stroke; 550/600 fan or EFI', who:'Kids (120s for ages ~6–10, 200s for older kids) and adults who want an affordable, gentle machine.', ex:'Polaris INDY 120 / 200 · Ski-Doo NEO models · Arctic Cat ZR 120/200'}
+];
+$('#typeCards').innerHTML = types.map(t => `<div class="card typecard"><div class="typeicon">${t.ic}</div><h3>${t.n}</h3><div class="tag">${t.tag}</div><p class="small" style="margin:0">${t.who}</p><dl><dt>Track</dt><dd>${t.track}</dd><dt>Stance</dt><dd>${t.stance}</dd><dt>Engines</dt><dd>${t.eng}</dd></dl><div class="ex"><b>Examples:</b> ${t.ex}</div></div>`).join('');
+
+const tracks = [
+  {l:'Youth 120', s:'~95" × 1"', len:95, w:12, lug:0.9},
+  {l:'Trail', s:'129" × 1.25"', len:129, w:15, lug:1.25},
+  {l:'Crossover', s:'146" × 1.75"', len:146, w:15, lug:1.75},
+  {l:'Touring', s:'146" × 1.35"', len:146, w:15, lug:1.35},
+  {l:'Mountain', s:'165" × 3"', len:165, w:15, lug:3},
+  {l:'Utility', s:'154" × 20" × 1.6"', len:154, w:20, lug:1.6}
+];
+$('#trackProfiles').innerHTML = tracks.map(t => `<div class="trow"><div class="lab">${t.l}<small class="muted">${t.s}</small></div><div><div class="tbar" style="width:${t.len/180*100}%;height:${t.w*1.6}px;--lug:${Math.round(t.lug*5)}px"><span>${t.len}"</span></div></div></div>`).join('');
+
+/* ---------- conditions ---------- */
+const conds = [
+  {ic:'🛤️', t:'Groomed trail riding', d:'The most common kind of snowmobiling: club-maintained trail networks connecting towns, lodges, and gas stops. Big in Michigan, Wisconsin, Minnesota, New York, New England, Quebec, and Ontario. Days of 100–250 miles are common.', n:['Trail or crossover','129–137" track','Comfort: windshield, heated grips, good shocks']},
+  {ic:'🏔️', t:'Mountain & backcountry', d:'Steep, deep powder in the Rockies, Cascades, Sierra, and BC. Riders stand, lean, and "sidehill" across slopes. Very physical and very rewarding, and it requires avalanche training and gear.', n:['Mountain sled','154–165" × 2.5–3" track','850 or turbo; avalanche kit']},
+  {ic:'🌾', t:'Off-trail, fields & ditches', d:'Playing in fresh snow on fields and along roadside ditches where legal ("ditch-banging"), plus woods trails and lakes. Variable snow, often a mix with groomed trails.', n:['Crossover','137–146" × 1.6–2" track','Good suspension for rough terrain']},
+  {ic:'🧊', t:'Lakes & ice', d:'Frozen lakes are flat and wide open, but they come with hardpack and ice, no cooling snow, slush pockets, and the real danger of thin ice.', n:['Ice scratchers, studs (where legal)','Fan-cooled or good cooling','Ice-safety knowledge']},
+  {ic:'👫', t:'Touring & two-up', d:'Multi-day trips, inn-to-inn rides, riding with a partner. Comfort, range, storage, and smooth power matter more than lap times.', n:['Touring sled','4-stroke is popular','Heated passenger grips, backrest, storage']},
+  {ic:'🎣', t:'Work & utility', d:'Hauling gear to ice-fishing spots, a hunting camp, or a remote cabin; grooming small trails; ranch and farm chores. Pulling power and durability come first.', n:['Utility sled with wide track','Low-range gearing, reverse, hitch','Fan-cooled or 4-stroke']},
+  {ic:'🏁', t:'Racing', d:'Snocross (motocross on snow), cross-country, hillclimb, oval, and drag racing. Mostly done on purpose-built race sleds. Not a first-purchase concern, but race tech eventually reaches consumer sleds.', n:['Race sleds (e.g. Ski-Doo MXZ X-RS, Polaris INDY race models)']},
+  {ic:'🏍️', t:'Snow bikes', d:'A dirt bike with a ski-and-track kit (e.g. Polaris-owned Timbersled). Very agile in tight trees and mountains. A separate world from snowmobiles, but worth knowing about if you already ride dirt bikes.', n:['Kit on a dirt bike','Mountain and tree riding']}
+];
+$('#condGrid').innerHTML = conds.map(c => `<div class="card cond"><div class="ic" aria-hidden="true">${c.ic}</div><div><h4>${c.t}</h4><p>${c.d}</p><div class="needs">${c.n.map(x=>`<span class="pill b">${x}</span>`).join('')}</div></div></div>`).join('');
+
+/* ---------- weight tool ---------- */
+const wTypes = {
+  trail:{name:'Trail', sled:520, sizes:[[121,15],[129,15],[137,15]]},
+  cross:{name:'Crossover', sled:540, sizes:[[137,15],[146,15],[154,15]]},
+  mtn:{name:'Mountain', sled:460, sizes:[[146,15],[154,15],[165,15],[175,15]]},
+  tour:{name:'Touring', sled:650, sizes:[[137,15],[146,15],[154,15]]},
+  util:{name:'Utility', sled:680, sizes:[[146,20],[154,20],[154,24]]}
+};
+let wType = 'trail';
+segBind('#wType', v => { wType = v; calcW(); });
+['wRider','wPass','wCargo'].forEach(id => $('#'+id).addEventListener('input', calcW));
+function segBind(sel, cb){ $$(sel+' button').forEach(b => b.addEventListener('click', () => { $$(sel+' button').forEach(x=>x.classList.remove('on')); b.classList.add('on'); cb(b.dataset.v); })); }
+function calcW(){
+  const r=+$('#wRider').value, p=+$('#wPass').value, c=+$('#wCargo').value;
+  $('#wRiderO').textContent = r+' lb'; $('#wPassO').textContent = p ? p+' lb' : 'none'; $('#wCargoO').textContent = c+' lb';
+  const t = wTypes[wType]; const total = t.sled + r + p + c; const load = r+p+c;
+  $('#wTotal').innerHTML = total.toLocaleString() + ' <small>lb</small>';
+  let notes = [];
+  if (r > 230) notes.push('Ask for heavier springs or more preload; consider one track size up for powder.');
+  if (r < 140) notes.push('Ask for lighter springs; stock setups may feel harsh.');
+  if (p > 0 && wType !== 'tour' && wType !== 'util') notes.push('Most sport sleds are 1-up. Carrying a passenger needs a 2-up/touring seat and rating.');
+  if (wType==='mtn' && load > 300) notes.push('Heavy load for a mountain sled; longest track and most power you can get.');
+  if (!notes.length) notes.push('Load is within the typical range this sled type is set up for.');
+  $('#wKv').innerHTML = `<dt>Sled (wet, typical)</dt><dd>${t.sled} lb</dd><dt>Payload</dt><dd>${load} lb (${Math.round(load/total*100)}% of total)</dd><dt>Setup note</dt><dd style="font-weight:500">${notes.join(' ')}</dd>`;
+  const all = [[121,15],[129,15],[137,15],[146,15],[154,15],[165,15],[175,15],[154,20]];
+  const rows = all.map(([L,W]) => { const idx = total/(L*W); const rec = t.sizes.some(s=>s[0]===L&&s[1]===W); return {label:`${L}" × ${W}"`, sub: rec ? 'typical for '+t.name : '', lo:0, hi:idx, color: rec ? 'var(--accent)' : 'var(--data-2)', note:`<br>${total} lb ÷ ${(L*W).toLocaleString()} sq in = <b>${idx.toFixed(2)} lb/sq in</b>`}; });
+  rangeChart($('#floatChart'), rows, {max:0.5, fmt:v=>v.toFixed(2)});
+  $$('#floatChart .rv').forEach((el,i)=> el.textContent = rows[i].hi.toFixed(2));
+}
+calcW();
+
+rangeChart($('#weightChart'), [
+  {label:'Mountain', lo:410, hi:480, note:'Lightest full-size sleds. Every pound matters in powder.'},
+  {label:'Trail / performance', lo:460, hi:540, note:'Four-stroke trail sleds sit at the heavy end.'},
+  {label:'Crossover', lo:470, hi:560},
+  {label:'Touring / 2-up', lo:580, hi:720, note:'Passenger seat, racks and 4-stroke engines add weight.'},
+  {label:'Utility', lo:580, hi:760, note:'Wide tracks, heavy-duty chassis, gearboxes.'},
+  {label:'Electric', lo:600, hi:720, note:'Battery packs are heavy; approximate.'}
+], {max:800, ticks:[0,200,400,600,800], fmt:v=>v+' lb', table:'tblWeight', tableHead:['Type','Dry weight']});
+
+/* ---------- CVT ---------- */
+function cvt(){
+  const s = +$('#cvtS').value;
+  let rpm, ratio, speed, engaged = s > 0;
+  if (s === 0) { rpm = 1800; ratio = 3.2; speed = 0; }
+  else if (s <= 8) { rpm = Math.round(4200 + (s/8)*3800); ratio = 3.2; speed = Math.round(s/8*8); }
+  else { rpm = 8000; ratio = 3.2 - (s-8)/92*(3.2-0.85); speed = Math.round(8 + (s-8)/92*82); }
+  const d = 220, c1 = [120,95], c2 = [340,95];
+  // keep belt length roughly constant: r1 + r2 ~ 88
+  const r1 = 88/(1+ratio), r2 = 88 - r1;
+  const a = Math.acos((r1-r2)/d);
+  const P = (c,r,ang) => [c[0]+r*Math.cos(ang), c[1]+r*Math.sin(ang)];
+  const p1t = P(c1,r1,-a), p2t = P(c2,r2,-a), p2b = P(c2,r2,a), p1b = P(c1,r1,a);
+  const large2 = (2*a > Math.PI) ? 1 : 0, large1 = (2*Math.PI-2*a > Math.PI) ? 1 : 0;
+  const path = `M${p1t} L${p2t} A${r2} ${r2} 0 ${large2} 1 ${p2b} L${p1b} A${r1} ${r1} 0 ${large1} 1 ${p1t}`.replace(/,/g,' ');
+  const draw = (c,R,lab) => `<circle class="pulley" cx="${c[0]}" cy="${c[1]}" r="${R}"/><circle class="axle" cx="${c[0]}" cy="${c[1]}" r="6"/>`;
+  $('#cvtDraw').innerHTML = draw(c1,70) + draw(c2,72) +
+    `<circle cx="${c1[0]}" cy="${c1[1]}" r="${r1}" fill="none" stroke="var(--line)" stroke-width="1"/><circle cx="${c2[0]}" cy="${c2[1]}" r="${r2}" fill="none" stroke="var(--line)" stroke-width="1"/>` +
+    `<path class="belt ${engaged?'':'slack'}" d="${path}"/>`;
+  $('#cvtSO').textContent = speed + ' mph';
+  const stage = s===0 ? 'Idle: primary is open, belt isn\'t gripped, sled stays put' : s<=8 ? 'Engagement: primary closes on the belt, sled starts moving' : (s<85 ? 'Upshifting: rpm holds near peak power while the ratio drops' : 'Near full shift: belt at the top of the primary, bottom of the secondary');
+  $('#cvtKv').innerHTML = `<dt>Engine rpm</dt><dd>${rpm.toLocaleString()}</dd><dt>Drive ratio</dt><dd>${ratio.toFixed(2)} : 1</dd><dt>What's happening</dt><dd style="font-weight:500">${stage}</dd>`;
+}
+$('#cvtS').addEventListener('input', cvt); cvt();
+
+/* ---------- HP chart ---------- */
+rangeChart($('#hpChart'), [
+  {label:'Youth 120cc 4-stroke', lo:4, hi:6, note:'Often with a speed limiter parents can adjust.'},
+  {label:'200cc youth / entry', lo:8, hi:12},
+  {label:'Fan-cooled 550 2-stroke', lo:45, hi:55, note:'Simple, light, never overheats. Classic beginner / utility engine.'},
+  {label:'600 ACE 4-stroke', lo:55, hi:60},
+  {label:'900 ACE 4-stroke', lo:85, hi:95},
+  {label:'600–650 2-stroke (DI)', lo:120, hi:140, note:'Rotax 600R E-TEC, Arctic Cat C-TEC2 600, Polaris Patriot 650. The sweet spot for trail riders.'},
+  {label:'850-class 2-stroke', lo:155, hi:175, note:'Rotax 850 E-TEC, Polaris Patriot 850 / 9R, Arctic Cat 800-class.'},
+  {label:'Turbo 4-stroke', lo:150, hi:200, note:'Rotax 900 ACE Turbo R (~180), Arctic Cat 998 turbo.'},
+  {label:'Turbo 2-stroke', lo:165, hi:185, note:'Rotax 850 E-TEC Turbo R (~180), Polaris Patriot Boost.'},
+  {label:'Electric (Taiga 2027)', lo:80, hi:160, note:'Up to 120 kW peak (~160 hp) on the top model.'}
+], {max:200, ticks:[0,50,100,150,200], fmt:v=>v+' hp', table:'tblHp', tableHead:['Engine class','Approx. hp']});
+
+/* ---------- altitude calc ---------- */
+let pInd = 'na';
+segBind('#pInd', v => { pInd = v; calcP(); });
+['pHp','pAlt','pSled','pRider'].forEach(id => $('#'+id).addEventListener('input', calcP));
+function calcP(){
+  const hp=+$('#pHp').value, alt=+$('#pAlt').value, sled=+$('#pSled').value, rider=+$('#pRider').value;
+  $('#pHpO').textContent = hp+' hp'; $('#pAltO').textContent = alt.toLocaleString()+' ft'; $('#pSledO').textContent = sled+' lb'; $('#pRiderO').textContent = rider+' lb';
+  let loss = alt/1000*0.03;
+  if (pInd === 'turbo') loss = alt <= 9000 ? alt/1000*0.004 : 0.036 + (alt-9000)/1000*0.025;
+  loss = Math.min(loss, 0.6);
+  const eff = hp*(1-loss), total = sled+rider, ptw = eff/total*100;
+  $('#pEff').innerHTML = Math.round(eff) + ' <small>hp (−' + Math.round(loss*100) + '%)</small>';
+  $('#pMeter').style.width = Math.min(eff/200*100,100) + '%';
+  const feel = ptw < 10 ? 'Gentle: fine for learning and utility' : ptw < 16 ? 'Lively: plenty for trail riding' : ptw < 22 ? 'Strong: fast trail / good in powder' : 'Very strong: expert territory';
+  $('#pKv').innerHTML = `<dt>Total weight</dt><dd>${total} lb</dd><dt>Power-to-weight</dt><dd>${ptw.toFixed(1)} hp per 100 lb</dd><dt>Feel</dt><dd style="font-weight:500">${feel}</dd>`;
+}
+calcP();
+
+/* ---------- brands ---------- */
+const brands = [
+  {n:'Ski-Doo', hq:'BRP · Valcourt, Québec, Canada', st:['active','Market leader'], p:'The largest snowmobile maker. Known for Rotax engines (E-TEC two-strokes, ACE four-strokes and the 900 ACE Turbo R), the REV/Radien² chassis, and the broadest lineup: MXZ, Renegade, Backcountry, Summit, Grand Touring, Expedition, Skandic, Tundra, and NEO beginner models. Large dealer network.', c:'#d9a400'},
+  {n:'Polaris', hq:'Medina / Roseau, Minnesota, USA', st:['active','Major brand'], p:'The other giant. Patriot two-strokes (650, 850, 9R, Patriot Boost turbo) and the ProStar S4 four-stroke. Model families include INDY (trail), Switchback (crossover), RMK / PRO RMK (mountain), Voyageur (touring/utility) and TITAN (utility). Also owns Timbersled snow-bike kits. Known for its SnowCheck pre-order program.', c:'#2a6fb0'},
+  {n:'Arctic Cat', hq:'Thief River Falls, Minnesota, USA', st:['changed','Independent again (2025)'], p:'Owned by Textron from 2017, it paused production in 2025 and was then bought back by a management-led group. The 2027 lineup revives classic names like El Tigré, Jag, Bearcat and XF, expands electric power steering (EPS), and keeps the ZR (trail), Riot (crossover), M (mountain) and Pantera (touring, including the turbo Pantera 9000). Check that a dealer near you is still active.', c:'#2f8f4e'},
+  {n:'Lynx', hq:'BRP · Rovaniemi, Finland', st:['active','BRP sister brand'], p:'BRP\'s Scandinavian brand, built for rough, deep, and utility-heavy riding, now sold in North America in growing numbers. Shares Rotax engines with Ski-Doo. For 2027 there\'s a new 600RR E-TEC engine, a 20th-anniversary Rave RE, an updated Shredder (deep snow), plus Commander/Xterrain crossovers and Pro Utility models.', c:'#c0392b'},
+  {n:'Yamaha', hq:'Japan', st:['gone','Exited after MY2025'], p:'Yamaha announced in 2023 that it would leave snowmobiles. Its last North American model year was 2025. It made famously durable four-strokes (Genesis 998 turbo, Sidewinder, Transporter, VK). Yamaha says dealers still support existing owners with parts, service, and warranty. A used Yamaha can still be a solid buy, but long-term parts supply is the question to ask.', c:'#6b7a8d'},
+  {n:'Taiga', hq:'Montréal, Québec, Canada', st:['changed','Electric · relaunched'], p:'An electric snowmobile pioneer that went through insolvency in 2024 and was acquired out of bankruptcy. Its 2027 Nomad Scout, Pro and Performance offer up to a 120 kW motor, CCS fast charging, and the ability to power tools or a cabin. Strongest with commercial fleets and tour operators. A niche, but an interesting one.', c:'#1aa3a3'}
+];
+$('#brandCards').innerHTML = brands.map(b => `<div class="card brand-card"><div class="stripe" style="background:${b.c}"></div><span class="status st-${b.st[0]}">● ${b.st[1]}</span><h3>${b.n}</h3><div class="hq">${b.hq}</div><p>${b.p}</p></div>`).join('');
+
+/* ---------- life chart ---------- */
+rangeChart($('#lifeChart'), [
+  {label:'Drive belt', lo:1500, hi:4000, note:'Shorter with aggressive riding or poor clutch alignment. Always carry a spare.'},
+  {label:'Carbides (ski runners)', lo:1000, hi:3000, note:'Wear quickly on bare roads and gravel crossings.'},
+  {label:'Slides / hyfax', lo:1000, hi:4000, note:'Wear very fast on ice and hardpack without snow to lubricate them.'},
+  {label:'Idler wheel bearings', lo:2000, hi:5000},
+  {label:'Track', lo:4000, hi:10000, note:'Studs, lug damage and ice riding shorten track life.'},
+  {label:'Shocks (before rebuild)', lo:2000, hi:6000, note:'Many performance shocks are rebuildable. Plan on it every 1–3 seasons.'},
+  {label:'2-stroke top end (trail 600)', lo:8000, hi:15000, note:'High-hp and mountain two-strokes are often measured in hours and need rebuilds sooner.'},
+  {label:'4-stroke engine', lo:20000, hi:30000, note:'Many go further with regular oil changes.'}
+], {max:30000, ticks:[0,10000,20000,30000], fmt:v=>v>=1000 ? (v/1000)+'k' : v, table:'tblLife', tableHead:['Component','Typical miles']});
+
+/* ---------- maintenance cost chart ---------- */
+rangeChart($('#maintChart'), [
+  {label:'Pre-season dealer service', lo:300, hi:800},
+  {label:'Injection oil (2-stroke)', lo:100, hi:250},
+  {label:'Belt (replacement or spare)', lo:120, hi:250},
+  {label:'Carbides / slides as needed', lo:100, hi:400},
+  {label:'Storage supplies & misc.', lo:50, hi:150}
+], {max:1000, ticks:[0,250,500,750,1000], fmt:v=>'$'+v});
+
+/* ---------- price charts ---------- */
+rangeChart($('#priceChart'), [
+  {label:'Youth', sub:'120–200cc', lo:4000, hi:7500, note:'e.g. Polaris INDY 200 from $5,799.'},
+  {label:'Entry / beginner', sub:'fan-cooled, NEO, base trail', lo:8000, hi:11500, note:'e.g. Ski-Doo Summit NEO $8,249, MXZ from $10,199.'},
+  {label:'Trail, 600-class', lo:11500, hi:16000, note:'e.g. Polaris INDY SP from $13,999.'},
+  {label:'Performance trail', sub:'850 / turbo', lo:16000, hi:22000, note:'e.g. Polaris INDY VR1 from ~$17.7k, INDY XCR $19,199.'},
+  {label:'Crossover', lo:14000, hi:21000, note:'e.g. Switchback SP $13,999 → Switchback Assault $18,899.'},
+  {label:'Mountain', lo:16000, hi:26000, note:'e.g. Polaris RMK SPS $18,599 → RMK Factory Edition $25,899.'},
+  {label:'Touring / 2-up', lo:14000, hi:22000, note:'e.g. Voyageur Adventure 155 $18,999; Ultimate $20,999.'},
+  {label:'Utility', lo:11000, hi:23000, note:'e.g. Voyageur Nordic Pro $17,799; TITAN Nordic Pro $22,399.'},
+  {label:'Electric', lo:19500, hi:22300, note:'Taiga Nomad 2027: Pro $19,499, Performance $21,999, Scout $22,249.'}
+], {max:28000, ticks:[0,7000,14000,21000,28000], fmt:v=>'$'+(v/1000).toFixed(v%1000?1:0)+'k', table:'tblPrice', tableHead:['Segment','2027 MSRP range (USD)']});
+
+rangeChart($('#usedChart'), [
+  {label:'1–3 years old', lo:9000, hi:18000},
+  {label:'4–7 years old', lo:6000, hi:12000},
+  {label:'8–14 years old', lo:3000, hi:7500},
+  {label:'15+ yrs / carbureted', lo:1000, hi:3500}
+], {max:20000, ticks:[0,5000,10000,15000,20000], fmt:v=>'$'+(v/1000).toFixed(v%1000?1:0)+'k'});
+
+/* ---------- depreciation line chart ---------- */
+const dep = [[0,100],[1,80],[2,70],[3,62],[4,55],[5,49],[6,44],[7,40],[8,36],[10,29],[12,22],[15,15]];
+$('#tblDep').innerHTML = `<table><thead><tr><th>Age (years)</th><th>Value vs MSRP</th></tr></thead><tbody>${dep.map(d=>`<tr><td>${d[0]}</td><td>${d[1]}%</td></tr>`).join('')}</tbody></table>`;
+function renderDep(){
+  const el = $('#depChart'); const W = Math.max(el.clientWidth, 280), H = 230, m = {l:40,r:14,t:12,b:30};
+  const x = a => m.l + a/15*(W-m.l-m.r), y = v => m.t + (1-v/100)*(H-m.t-m.b);
+  let g = '';
+  [0,25,50,75,100].forEach(v => g += `<line class="grid-line" x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}"/><text class="axis-text" x="${m.l-6}" y="${y(v)+4}" text-anchor="end">${v}%</text>`);
+  [0,3,6,9,12,15].forEach(a => g += `<text class="axis-text" x="${x(a)}" y="${H-8}" text-anchor="middle">${a}${a===15?' yrs':''}</text>`);
+  const line = dep.map((d,i)=>(i?'L':'M')+x(d[0])+' '+y(d[1])).join(' ');
+  const area = line + ` L${x(15)} ${y(0)} L${x(0)} ${y(0)} Z`;
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Line chart of resale value falling from 100% at year 0 to about 15% at year 15">${g}<path class="series-area" d="${area}"/><path class="series" d="${line}"/><line class="xhair" id="depX" y1="${m.t}" y2="${H-m.b}" style="opacity:0"/><circle class="dot" id="depDot" r="5" style="opacity:0"/><rect id="depHit" x="${m.l}" y="0" width="${W-m.l-m.r}" height="${H}" fill="transparent"/></svg>`;
+  const hit = el.querySelector('#depHit'), xh = el.querySelector('#depX'), dot = el.querySelector('#depDot');
+  hit.addEventListener('mousemove', ev => {
+    const r = hit.getBoundingClientRect(); const age = Math.max(0, Math.min(15, (ev.clientX - r.left)/r.width*15));
+    let best = dep[0]; dep.forEach(d => { if (Math.abs(d[0]-age) < Math.abs(best[0]-age)) best = d; });
+    xh.setAttribute('x1', x(best[0])); xh.setAttribute('x2', x(best[0])); xh.style.opacity = 1;
+    dot.setAttribute('cx', x(best[0])); dot.setAttribute('cy', y(best[1])); dot.style.opacity = 1;
+    showTip(`<b>Year ${best[0]}</b>~${best[1]}% of MSRP · a $16k sled ≈ ${fmt$(16000*best[1]/100)}`, ev);
+  });
+  hit.addEventListener('mouseleave', () => { xh.style.opacity = 0; dot.style.opacity = 0; hideTip(); });
+}
+renderDep();
+let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(renderDep, 150); });
+
+/* ---------- checklist ---------- */
+const ck = {
+  'Paperwork & history': [['VIN on tunnel matches title / registration','Run it with a dealer: recalls, warranty, service history'],['Service records & receipts','Belt, clutch, shock, and top-end work'],['Seller\'s riding style & where it was ridden','Trail commuter vs. mountain / race use'],['List of modifications','Pipes, reflash, turbo kit, clutching. Ask for the stock parts'],['Mileage and engine hours make sense for the age','~1,000–2,000 mi/season is typical for trail sleds']],
+  'Engine': [['Cold start (engine not warmed before you arrive)','Hard starting, knocking, or rough idle are red flags'],['Compression test on two-strokes','All cylinders within ~10% of each other'],['Exhaust smoke','A little blue smoke at a cold start is normal on a two-stroke; heavy smoke or white steam is not'],['Coolant clean, no oil in it; no leaks','Check the bottle and heat exchangers for leaks or dents'],['Four-stroke oil clean, not milky','Milky oil suggests coolant contamination']],
+  'Drivetrain': [['Belt condition','Glazed, cracked, frayed, or burnt smell'],['Clutches clean, sheaves not grooved','Rev it on a stand: smooth engagement, no shudder'],['Chaincase / gearcase oil','Metal flakes or burnt smell = wear'],['Reverse works (if equipped)']],
+  'Chassis & suspension': [['Tunnel & bulkhead free of cracks','Look closely near the front of the tunnel and steering'],['Skis, spindles & A-arms straight','Bent parts suggest hard hits'],['Steering has no slop','Grab a ski and wiggle it; listen for clunks'],['Shocks not leaking, rebound OK','Oily shock bodies need a rebuild'],['Suspension pivots greased, no play']],
+  'Track & skid': [['Track: no missing or torn lugs, no exposed rods','Spin it on a stand and inspect all the way around'],['Track clips intact; studs secure (if studded)'],['Slides (hyfax) have life left','Check thickness against the wear line'],['Idler wheels spin freely, quietly','Gritty bearings or chunked wheels'],['Carbides not worn flat']],
+  'Electrical & controls': [['Lights, gauges, heated grips, thumb warmer'],['Kill switch & tether stop the engine'],['Throttle snaps back crisply'],['Brake is firm; no leaks'],['Electric start & battery (if equipped)']]
+};
+const ckBody = $('#checklistBody'); let idx = 0; const saved = JSON.parse(store.get('sled-ck') || '{}');
+ckBody.innerHTML = Object.entries(ck).map(([grp, items]) => `<div class="ckgroup"><h4>${grp}</h4>${items.map(it => { const id = 'ck'+(idx++); return `<label class="ck"><input type="checkbox" data-id="${id}" ${saved[id]?'checked':''}><span>${it[0]}${it[1]?`<em>${it[1]}</em>`:''}</span></label>`; }).join('')}</div>`).join('');
+function ckUpdate(){ const all = $$('#checklistBody input'), done = all.filter(i=>i.checked); $('#ckCount').textContent = `${done.length} / ${all.length} checked`; $('#ckMeter').style.width = (done.length/all.length*100)+'%'; const s = {}; done.forEach(i=>s[i.dataset.id]=1); store.set('sled-ck', JSON.stringify(s)); }
+ckBody.addEventListener('change', ckUpdate); $('#ckReset').addEventListener('click', () => { $$('#checklistBody input').forEach(i=>i.checked=false); ckUpdate(); }); ckUpdate();
+
+/* ---------- cost calculator ---------- */
+const cIds = ['cPrice','cYears','cResale','cMiles','cMpg','cFuel','cOil','cMaint','cIns','cReg','cGear','cTrailer'];
+cIds.forEach(id => $('#'+id).addEventListener('input', calcC));
+function calcC(){
+  const v = Object.fromEntries(cIds.map(id => [id, parseFloat($('#'+id).value) || 0]));
+  const yrs = Math.max(1, v.cYears);
+  const dep = (v.cPrice * (1 - v.cResale/100)) / yrs;
+  const gal = v.cMpg ? v.cMiles / v.cMpg : 0;
+  const fuel = gal * v.cFuel, oil = v.cOil ? gal/60*40 : 0;
+  const oneTime = (v.cGear + v.cTrailer) / yrs;
+  const items = [['Depreciation', dep],['Fuel', fuel],['Injection oil', oil],['Maintenance & parts', v.cMaint],['Insurance', v.cIns],['Registration & permits', v.cReg],['Gear + trailer (spread)', oneTime]];
+  const total = items.reduce((a,b)=>a+b[1],0);
+  $('#cPerYr').innerHTML = fmt$(total) + ' <small>/ season</small>';
+  $('#cKv').innerHTML = `<dt>Per month (12 mo)</dt><dd>${fmt$(total/12)}</dd><dt>Per mile</dt><dd>${v.cMiles ? '$'+(total/v.cMiles).toFixed(2) : '—'}</dd><dt>Total over ${yrs} yr${yrs>1?'s':''}</dt><dd>${fmt$(total*yrs)}</dd><dt>Fuel used / season</dt><dd>${Math.round(gal)} gal</dd>`;
+  const mx = Math.max(...items.map(i=>i[1]), 1);
+  rangeChart($('#costChart'), items.map(i => ({label:i[0], lo:0, hi:i[1], note:`<br>${fmt$(i[1])} per season · ${total? Math.round(i[1]/total*100):0}% of total`})), {max: mx*1.05, fmt: n => fmt$(n)});
+  $$('#costChart .rv').forEach((el,i)=> el.textContent = fmt$(items[i][1]));
+}
+calcC();
+
+/* ---------- finder ---------- */
+const fq = [
+  {k:'where', q:'Where will you ride most?', o:[['trails','Groomed trails'],['mixed','Trails + fields/powder'],['mtn','Western mountains'],['work','Property / work / ice fishing']]},
+  {k:'snow', q:'Typical snow?', o:[['packed','Mostly packed'],['mix','A mix'],['deep','Deep powder']]},
+  {k:'pass', q:'Passengers?', o:[['solo','Just me'],['some','Sometimes'],['often','Often / family']]},
+  {k:'exp', q:'Your experience?', o:[['new','Brand new'],['some','Ridden a few times'],['lots','Experienced']]},
+  {k:'wt', q:'Your weight with gear?', o:[['light','Under 170 lb'],['mid','170–230 lb'],['heavy','Over 230 lb']]},
+  {k:'budget', q:'Budget for the sled?', o:[['low','Under $8k'],['mid','$8k–$15k'],['high','$15k+']]}
+];
+const fa = {where:'trails', snow:'packed', pass:'solo', exp:'new', wt:'mid', budget:'mid'};
+$('#finderQs').innerHTML = fq.map(q => `<div class="finder-q"><h4>${q.q}</h4><div class="seg" data-k="${q.k}">${q.o.map(o=>`<button data-v="${o[0]}" class="${fa[q.k]===o[0]?'on':''}">${o[1]}</button>`).join('')}</div></div>`).join('');
+$$('#finderQs .seg').forEach(s => s.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; s.querySelectorAll('button').forEach(x=>x.classList.remove('on')); b.classList.add('on'); fa[s.dataset.k] = b.dataset.v; finder(); }));
+function finder(){
+  let type, track, eng, ex, why = [];
+  if (fa.where === 'work') { type='Utility'; track='146–154" × 20" wide, 1.5–1.75" lugs'; eng = fa.wt==='heavy'||fa.pass==='often' ? '4-stroke (e.g. 900 ACE) or 600–850 2-stroke' : 'Fan-cooled 550/600 or 600 ACE 4-stroke'; ex='Ski-Doo Skandic / Tundra / Expedition · Polaris TITAN / Voyageur · Arctic Cat Bearcat · Lynx Pro Utility'; why.push('Work and property use rewards low gearing, reverse, a hitch, and a wide track that floats with a load.'); }
+  else if (fa.pass === 'often') { type='Touring / 2-up'; track='146–154" × 1.25–1.6"'; eng='4-stroke (600/900 ACE, ProStar S4, turbo 4-stroke) or 600 2-stroke'; ex='Ski-Doo Grand Touring / Expedition · Polaris Voyageur Adventure · Arctic Cat Pantera'; why.push('Carrying a passenger regularly needs a sled built and rated for two, with a backrest, passenger grips and smooth power.'); }
+  else if (fa.where === 'mtn' || (fa.snow === 'deep' && fa.where !== 'trails')) { type='Mountain / Deep snow'; const long = fa.wt==='heavy' || fa.exp==='new'; track = long ? '154–165" × 2.5–3"' : '146–154" × 2.5–3"'; eng = fa.budget==='high' ? '850 2-stroke, or a turbo if you ride above ~7,000 ft' : '800/850 2-stroke (a 3–6 year old used one stretches the budget)'; ex='Ski-Doo Summit · Polaris RMK / PRO RMK · Arctic Cat M series · Lynx Shredder'; why.push('Steep, deep snow needs a long track, tall lugs, a narrow stance and a light chassis.'); if (fa.exp==='new') why.push('Mountain riding has a steep learning curve. A longer track forgives mistakes, and an avalanche course is essential before riding avalanche terrain.'); }
+  else if (fa.where === 'mixed' || fa.snow === 'mix' || fa.snow === 'deep') { type='Crossover'; track = fa.wt==='heavy'||fa.snow==='deep' ? '146" × 1.75–2"' : '137–146" × 1.5–1.75"'; eng = fa.exp==='new' ? '600-class 2-stroke (or 850 if heavier / mostly off-trail)' : '600–850 2-stroke'; ex='Ski-Doo Backcountry · Polaris Switchback · Arctic Cat Riot · Lynx Commander / Xterrain'; why.push('Riding a mix of trails and off-trail snow is exactly what crossovers are for. They\'re also the most forgiving choice if you\'re unsure.'); }
+  else { type='Trail / Performance'; track='129–137" × 1–1.35"'; eng = fa.exp==='new' ? '600-class 2-stroke or 600/900 ACE 4-stroke' : (fa.wt==='heavy' ? '600 or 850 2-stroke' : '600–850 2-stroke or 900 ACE'); ex='Ski-Doo MXZ / Renegade · Polaris INDY · Arctic Cat ZR · Lynx Rave'; why.push('Groomed trails reward a short track, wide stance and good suspension: agile, efficient, comfortable.'); }
+  if (fa.pass === 'some' && type !== 'Touring / 2-up' && type !== 'Utility') { why.push('For an occasional passenger, look for models with an accessory 2-up seat (common on trail and crossover sleds), or rent a touring sled for those trips.'); }
+  if (fa.wt === 'heavy') why.push('At over 230 lb, have the dealer fit heavier springs, and favor the longer track and more power within the segment.');
+  if (fa.wt === 'light') why.push('Lighter riders can step down a track size and engine class without losing much, and should ask for lighter springs.');
+  if (fa.exp === 'new' && type !== 'Mountain / Deep snow') why.push('As a new rider, skip the biggest engine. A 600 is plenty, cheaper to run, and easier to learn on.');
+  let price, buy;
+  const ranges = {'Trail / Performance':[11500,22000],'Crossover':[14000,21000],'Mountain / Deep snow':[16000,26000],'Touring / 2-up':[14000,22000],'Utility':[11000,23000]};
+  const r = ranges[type];
+  if (fa.budget === 'low') { buy = 'Used: look at 6–12 year-old ' + type.toLowerCase().split(' /')[0] + ' sleds, or a fan-cooled/entry model. Use the checklist above.'; price = 'Used: ~$3k–$8k'; }
+  else if (fa.budget === 'mid') { buy = 'A 2–5 year-old used sled, or a new base/entry trim (watch for leftover and spring deals).'; price = `Used ~$8k–$15k · new from ~${fmt$(r[0])}`; }
+  else { buy = 'New with a spring pre-order warranty extension, or a nearly-new used sled.'; price = `New: ~${fmt$(r[0])}–${fmt$(r[1])} + freight/setup`; }
+  $('#finderOut').innerHTML = `<span class="num">YOUR STARTING POINT</span><h3>${type}</h3>
+    <dl class="kv"><dt>Track</dt><dd>${track}</dd><dt>Engine</dt><dd>${eng}</dd><dt>Price</dt><dd>${price}</dd><dt>Look at</dt><dd style="font-weight:500">${ex}</dd><dt>How to buy</dt><dd style="font-weight:500">${buy}</dd></dl>
+    <ul class="tight why" style="margin-top:14px">${why.map(w=>`<li>${w}</li>`).join('')}</ul>
+    <p class="small" style="margin:0">Next step: sit on two or three of these at a dealer, then rent or demo one before you buy.</p>`;
+}
+finder();
+
+/* ---------- mistakes ---------- */
+const mistakes = [
+  ['Buying too much sled','An 850 turbo mountain sled for twisty Midwest trails is expensive, tiring, and slower in practice than a 600 trail sled.'],
+  ['The wrong track for your snow','A long track with tall lugs on hardpack wears out slides, overheats, and pushes in corners. A short track in powder gets stuck.'],
+  ['Forgetting the all-in cost','A trailer, gear, permits, insurance, and maintenance can easily add $4k–$6k in year one.'],
+  ['Ignoring fit and ergonomics','Bar height, seat shape, and standing room decide whether you ache after 50 miles. Sit and stand on it before you buy.'],
+  ['No dealer nearby','Warranty work and parts go through a dealer. A brand without a nearby dealer becomes painful the first time something breaks.'],
+  ['Buying a heavily modded used sled','Big-bore kits, turbo kits, and reflashes without records often mean a hard life and a short engine life.'],
+  ['Skipping avalanche training','Mountain riding without a beacon, shovel, probe, training, and a partner is the most dangerous mistake on this list.'],
+  ['Not riding first','Rent, demo, or borrow. A single day will tell you whether you want a trail, crossover, or mountain sled.']
+];
+$('#mistakes').innerHTML = mistakes.map(m => `<div class="card mistake"><div class="x">✕</div><div><h4>${m[0]}</h4><p>${m[1]}</p></div></div>`).join('');
+
+/* ---------- glossary ---------- */
+const gloss = [
+  ['2-up','A sled with seating and a rating for two riders.'],
+  ['ACE','Rotax four-stroke engine family used by Ski-Doo and Lynx (600, 900, 900 Turbo R).'],
+  ['Boondocking','Riding off-trail in deep snow and trees, usually in the mountains.'],
+  ['Bulkhead','The front structural part of the chassis where the suspension and steering mount. Cracks here are serious.'],
+  ['Carbides','Hardened steel runners under the skis that bite into packed snow for steering.'],
+  ['Chaincase','The enclosed chain or gear drive that connects the secondary clutch to the track drive axle.'],
+  ['Clicker','A shock with an adjustable knob for compression or rebound damping.'],
+  ['Coupled / uncoupled','Whether the front and rear arms of the rear suspension move together (coupled) or independently.'],
+  ['CVT','Continuously variable transmission: the primary and secondary clutches and the belt.'],
+  ['Ditch-banging','Riding the snow-filled ditches along roads, where legal.'],
+  ['E-TEC','Rotax direct-injection two-stroke engine technology (600R, 850, 850 Turbo R).'],
+  ['EPS','Electric power steering, which reduces steering effort. Increasingly common.'],
+  ['Groomer','The machine (often run by volunteer clubs) that flattens trails into smooth corduroy.'],
+  ['Heat exchanger','Aluminum coolers in the tunnel that cool liquid-cooled engines using snow thrown up by the track.'],
+  ['Hyfax / slides','Plastic wear strips on the rear suspension rails that the track slides on. They need snow for lubrication.'],
+  ['Ice scratchers','Spring-loaded picks that dig into hard snow to throw it up for cooling and lubrication.'],
+  ['Idler wheels','The wheels inside the track that guide it. Their bearings are a common wear item.'],
+  ['Lug height','How tall the paddles on the track are (1"–3.25"). Taller lugs give more traction in deep snow.'],
+  ['Moguls','Bumps that form on groomed trails as they get traffic.'],
+  ['MSRP','Manufacturer\'s suggested retail price, before freight, setup, taxes, and fees.'],
+  ['Non-current','A brand-new, unsold sled from a previous model year. Often discounted.'],
+  ['PDI / setup','Pre-delivery inspection and assembly, charged by the dealer.'],
+  ['Pipe','The tuned exhaust on a two-stroke, which is critical to its power.'],
+  ['Preload','Spring tension setting that adjusts ride height and sag for rider weight.'],
+  ['Riser','The handlebar mount. Taller risers suit standing riders.'],
+  ['Sidehilling','Riding across a slope with the sled on its side edge. A core mountain skill.'],
+  ['Skid / rear suspension','The rail, arm, and shock assembly inside the track.'],
+  ['Ski stance','Center-to-center distance between the skis. Wide is stable, narrow is nimble.'],
+  ['SnowCheck / spring order','Pre-order programs in spring with incentives, exclusive models, and extended warranty.'],
+  ['Snocross','Motocross-style racing on snow tracks with jumps.'],
+  ['Studs','Metal spikes added to the track for grip on ice. Must be balanced with stronger carbides, and they\'re restricted in some areas.'],
+  ['Top end','The pistons, rings, and cylinders of a two-stroke engine. A "top-end rebuild" replaces them.'],
+  ['Tunnel','The aluminum body section covering the track. The seat and running boards mount on it.'],
+  ['Turbo','An exhaust-driven compressor that adds power and keeps it at altitude.']
+];
+function renderGloss(q=''){ q=q.toLowerCase(); const f = gloss.filter(g => (g[0]+' '+g[1]).toLowerCase().includes(q)); $('#glossList').innerHTML = f.length ? f.map(g=>`<div><b>${g[0]}</b>${g[1]}</div>`).join('') : '<p class="muted">No matching terms.</p>'; }
+$('#glossQ').addEventListener('input', e => renderGloss(e.target.value)); renderGloss();
+})();
+</script>
+</body>
+</html>
