@@ -241,6 +241,7 @@ select,input[type=number]{width:100%;font:inherit;font-size:.92rem;padding:8px 1
 .brand-card{position:relative;overflow:hidden}
 .brand-card .stripe{position:absolute;top:0;left:0;right:0;height:5px;background:var(--data)}
 .brand-card .status{font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.brand-compare td:first-child{white-space:nowrap}
 .st-active{color:var(--good)} .st-changed{color:var(--warn)} .st-gone{color:var(--bad)}
 .brand-card h3{margin:6px 0 2px}
 .brand-card .hq{font-size:.82rem;color:var(--muted);margin-bottom:10px}
@@ -724,6 +725,65 @@ footer ul{padding-left:1.1em}
       <p>The market has shifted a lot recently. <b>Yamaha left</b> after the 2025 model year, and <b>Arctic Cat is independent again</b> after Textron sold it in 2025. That leaves two giants and a revived Arctic Cat, plus electric newcomer Taiga. All the major brands build good sleds. The <b>dealer near you</b> often matters more than the logo.</p>
     </div>
     <div class="grid g3" id="brandCards"></div>
+
+    <h3 style="margin-top:40px">How the four main brands compare</h3>
+    <p>Nobody publishes independent reliability rankings for snowmobiles the way they do for cars. This is the consensus you'll hear from dealers, magazines, and owner forums. Treat it as reputation, not survey data. Ski-Doo and Lynx are both BRP, so there are really three makers.</p>
+    <div class="table-wrap">
+      <table class="brand-compare">
+        <thead><tr><th>Brand</th><th>Known for</th><th>Reliability reputation</th><th>Value</th><th>Watch out for</th></tr></thead>
+        <tbody>
+          <tr><td>Ski-Doo</td><td>Refinement, fit and finish, the broadest lineup, the biggest dealer network. The "safe pick."</td><td>Strong. Rotax E-TEC two-strokes are well regarded, and ACE four-strokes are frugal and very durable.</td><td>Usually priced highest, but holds resale value best.</td><td>First-year bugs on all-new platforms, as on the early 850 E-TEC sleds.</td></tr>
+          <tr><td>Polaris</td><td>Light, aggressive sleds. The RMK/Matryx is a mountain benchmark, and the INDY 650 is a well-liked trail sled.</td><td>Good now. Early Patriot 850 engine problems (around 2018–19) dented it, and some riders still remember.</td><td>Often the most sled for the money, especially with SnowCheck pre-orders and incentives.</td><td>Fit and finish that many feel is a notch below Ski-Doo's.</td></tr>
+          <tr><td>Arctic Cat</td><td>Handling and ride quality (the Alpha One mountain rear suspension), plus a fiercely loyal following.</td><td>Historically more mixed. Its Yamaha-built four-strokes have an excellent reputation.</td><td>Discounted leftover sleds from earlier model years are often the biggest bargains. Resale is weaker.</td><td>Ownership turmoil since 2024 and a thinner dealer network. Check that your local dealer is healthy.</td></tr>
+          <tr><td>Lynx</td><td>Rough trails, deep snow, and utility work. Scandinavian styling and setup.</td><td>Same engines and much of the same hardware as Ski-Doo, so essentially Ski-Doo's reliability.</td><td>Priced like Ski-Doo.</td><td>Still few dealers in North America.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid g3" style="margin-top:22px">
+      <div class="card">
+        <h4>Most reliable</h4>
+        <ul class="tight small">
+          <li><b>Engine type matters more than brand.</b> Four-strokes are the most durable: Ski-Doo/Lynx ACE engines, the Yamaha-built engines in Arctic Cat's 9000 models, and used Yamahas.</li>
+          <li>Among two-strokes, Rotax E-TEC usually gets a slight edge in owner opinion, but current 600s and 650s from all three makers are solid.</li>
+          <li>Whatever the brand, a platform in its <b>2nd year or later</b> is the safest bet.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Best value</h4>
+        <ul class="tight small">
+          <li><b>New, at list price:</b> Polaris, especially through SnowCheck or with incentives.</li>
+          <li><b>New, on discount:</b> leftover Arctic Cats from an earlier model year, if you're comfortable with the brand's uncertainty.</li>
+          <li><b>Total cost of ownership:</b> Ski-Doo costs more up front, but stronger resale closes much of the gap.</li>
+          <li><b>Used:</b> Yamaha four-strokes sell cheap and run forever. Ask how long parts will stay easy to get.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Who sells the most</h4>
+        <ul class="tight small">
+          <li><b>BRP</b> (Ski-Doo plus Lynx) is clearly the biggest.</li>
+          <li><b>Polaris</b> is a strong second.</li>
+          <li><b>Arctic Cat</b> is a distant third.</li>
+          <li>The companies don't publish exact brand-by-brand shares, so be wary of precise percentages you see online.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="margin-top:40px">Where each brand is strongest</h3>
+    <p>Brand loyalty is regional, and it follows the factories. What's popular where you ride decides which dealers are close, which parts are on the shelf, and what your friends can help you fix.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Region</th><th>Who dominates</th></tr></thead>
+        <tbody>
+          <tr><td>Québec, Ontario, Atlantic Canada, New England</td><td>Ski-Doo, on its home turf.</td></tr>
+          <tr><td>Upper Midwest (MN, WI, MI, ND)</td><td>Home of Polaris and Arctic Cat, and all three brands are common. Cat is strongest in northwest Minnesota and North Dakota.</td></tr>
+          <tr><td>Mountain West (ID, MT, WY, CO, UT, BC, AB)</td><td>A two-way fight between the Polaris RMK and the Ski-Doo Summit. The Arctic Cat M is a smaller player, and the Lynx Shredder is a niche pick.</td></tr>
+          <tr><td>Alaska and the far North (utility)</td><td>Ski-Doo Skandic and Tundra, Polaris Titan, Arctic Cat utility sleds, and plenty of used Yamaha VKs.</td></tr>
+          <tr><td>Finland, Sweden, Norway</td><td>Lynx leads, followed by Ski-Doo.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
     <div class="callout info"><p><b>Pick the dealer, then the brand.</b> Warranty work, parts availability, clutch tuning, and help in the middle of the season all go through your dealer. A great dealer 30 minutes away beats a slightly "better" sled from a dealer four hours away. Also check what your riding group runs: shared spare belts and shared know-how are worth a lot.</p></div>
     <p style="margin-top:14px"><a href="models/"><b>Browse every 2027 model in the catalog →</b></a> Sort and filter all brands by engine, horsepower, track, weight and price.</p>
   </div>
