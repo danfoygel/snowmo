@@ -36,6 +36,7 @@
       "ski_stance_in": "GearJunkie Nomad review spec, May 2022: ski stance 1,072 mm / 42.3 in (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review); The Drive lists the same 42.3 in front track. Earlier wide-stance Nomad on the same 154x15x1.6 track; MY27 Pro/Performance expand the existing Nomad platform"
     },
     "source_url": "https://www.taigamotors.com/en/products/nomad-pro/",
+    "image": "img/taiga-nomad-pro.webp",
     "verified": "2026-12-01",
     "notes": "Fleet/commercial model (ski resorts, tour operators); Range and Sport modes only. hp converted from Taiga's 67 kW. Taiga's March 2026 press release said 60 kW; the current product page says 67 kW. Weight 355 kg / 783 lb; tows 1,125 lb. Taiga uses model years (MY27). Range est. 100 km / 62 mi (Taiga). Battery kWh not published by Taiga (Electric Autonomy press report says 24 kWh, unofficial). Taiga lists weight without saying dry or wet. Taiga went through CCAA restructuring in 2024 and was bought by Stewart Wilkinson; now sells through dealers. Seat count, reverse and display not published; 1 seat assumed from single-rider seat with rear rack."
   },
@@ -76,6 +77,7 @@
       "ski_stance_in": "GearJunkie Nomad review spec, May 2022: ski stance 1,072 mm / 42.3 in (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review); The Drive lists the same 42.3 in front track. Earlier wide-stance Nomad on the same 154x15x1.6 track; MY27 Pro/Performance expand the existing Nomad platform"
     },
     "source_url": "https://www.taigamotors.com/en/products/nomad-performance/",
+    "image": "img/taiga-nomad-performance.webp",
     "verified": "2026-12-01",
     "notes": "Full 120 kW in Wild mode. hp converted from Taiga's 120 kW. Optional performance suspension upgrade. Weight 355 kg / 783 lb; tows 1,125 lb. Taiga uses model years (MY27). Range est. 100 km / 62 mi (Taiga). Battery kWh not published by Taiga (Electric Autonomy press report says 24 kWh, unofficial). Taiga lists weight without saying dry or wet. Taiga went through CCAA restructuring in 2024 and was bought by Stewart Wilkinson; now sells through dealers. Seat count, reverse and display not published; 1 seat assumed from single-rider seat with rear rack."
   },
@@ -115,6 +117,7 @@
       "dry_weight_lb": "Taiga's listed weight (344 kg / 758 lb, not labelled dry or wet) used as dry weight: electric sled carries no fuel or oil (only a sealed coolant loop), so dry and wet are nearly the same; The Drive reported the earlier Nomad's Taiga figures as 'curb weight' (https://www.thedrive.com/new-cars/44588/driving-an-electric-snowmobile-is-a-blast-but-range-could-be-a-dealbreaker) and GearJunkie lists an unlabelled 341 kg (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review)"
     },
     "source_url": "https://www.taigamotors.com/en/products/nomad-scout/",
+    "image": "img/taiga-nomad-scout.webp",
     "verified": "2026-12-01",
     "notes": "Backcountry model: narrower stance (not measured), ski/snowboard mounts, gear rack, Alpine rear suspension. Full 120 kW in Wild mode. hp converted from Taiga's 120 kW. Optional Elka Stage 3 shocks. Weight 344 kg / 758 lb; tows 1,125 lb. Taiga uses model years (MY27). Range est. 100 km / 62 mi (Taiga). Battery kWh not published by Taiga (Electric Autonomy press report says 24 kWh, unofficial). Taiga lists weight without saying dry or wet. Taiga went through CCAA restructuring in 2024 and was bought by Stewart Wilkinson; now sells through dealers. Seat count, reverse and display not published; 1 seat assumed from single-rider seat with rear rack."
   }

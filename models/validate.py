@@ -50,6 +50,7 @@ FIELDS = {
     "markets": (list, False),
     "model_year": (int, False),
     "source_url": (str, False),
+    "image": (str, True),
     "verified": (str, False),
     "notes": (str, True),
     "estimated": (dict, False),
@@ -123,6 +124,14 @@ def check_row(row, where, errors, warnings):
     m = g("markets")
     if isinstance(m, list) and (not m or any(x not in MARKETS for x in m)):
         errors.append(f"{where}: markets must be a non-empty list of {sorted(MARKETS)}")
+    img = g("image")
+    if isinstance(img, str):
+        if not re.fullmatch(r"img/[a-z0-9-]+\.webp", img):
+            errors.append(f"{where}: image '{img}' must look like img/<slug>.webp")
+        elif not (DATA.parent / img).is_file():
+            errors.append(f"{where}: image file models/{img} not found")
+    elif img is None:
+        warnings.append(f"{where}: no image")
     if isinstance(g("source_url"), str) and not g("source_url").startswith("https://"):
         errors.append(f"{where}: source_url must start with https://")
     try:

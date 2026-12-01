@@ -17,6 +17,10 @@ The page's sorts and filters need numbers, so when a manufacturer doesn't publis
 
 The page marks every estimated value with "est." and shows the source on hover and in the row details. Electric sleds have no displacement or fuel: leave those null, don't estimate them.
 
+## Photos
+
+Each model has one studio photo in `models/img/`, taken from the manufacturer's own site: a front three-quarter view on a transparent background (Ski-Doo and Lynx "34F" studio shots, Polaris vehicle-card renders, Arctic Cat "3-4" shots, Taiga's 315° render). Every file is normalized to the same 640×400 transparent WebP: trimmed to the sled, scaled to fit with a 16 px margin, centered, and standing on a common ground line. Where a brand doesn't publish a three-quarter view the closest studio angle is used (Arctic Cat ZR 200: side profile). Arctic Cat's three-quarter shots face front-left while the other brands face front-right; they are left as published rather than mirrored, so decals read correctly. `models/img/sources.json` records the official URL each file came from.
+
 ## Fields
 
 | Field | Type | Required | Notes |
@@ -49,6 +53,7 @@ The page marks every estimated value with "est." and shows the source on hover a
 | `markets` | array of strings | yes | Where it's sold new: any of `US`, `CA`, `EU`. |
 | `model_year` | integer | yes | `2027`. |
 | `source_url` | string | yes | The official page the row was checked against (https). |
+| `image` | string or null | yes | Studio photo of this model, relative to `models/`: `img/<brand>-<model>.webp`. All rows of the same model share one image. See "Photos" below. |
 | `verified` | string | yes | Date checked, `YYYY-MM-DD`. |
 | `notes` | string or null | yes | Anything a buyer should know that doesn't fit a field. Keep it short. |
 | `estimated` | object | yes | Which values are estimates rather than manufacturer figures. Keys are field names, values say where the estimate came from, e.g. `{"hp": "SnowGoer dyno test, Oct 2026: https://…", "dry_weight_lb": "2026 official spec (unchanged chassis)"}`. Use `{}` when everything is official. Estimable fields: `hp`, `dry_weight_lb`, `displacement_cc`, `track_width_in`, `lug_height_in`, `ski_stance_in`, `fuel_gal`. Never estimate prices. |

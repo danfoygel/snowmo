@@ -16,6 +16,7 @@
   --good:#1f7a4d; --good-soft:#dcf1e6; --warn:#a15c00; --warn-soft:#fbeed6;
   --night1:#0d2238; --night2:#1d4e7a;
   --row-hover:#f6f9fc;
+  --photo-bg:radial-gradient(ellipse 70% 60% at 50% 62%,#ffffff 0%,#eef3f8 70%,#e3eaf2 100%);
   --shadow:0 1px 2px rgba(15,27,42,.06),0 4px 16px rgba(15,27,42,.06);
   --radius:14px;
   color-scheme:light;
@@ -27,6 +28,7 @@
     --good:#4cc38a; --good-soft:#12301f; --warn:#f0a948; --warn-soft:#33260f;
     --night1:#050c15; --night2:#123553;
     --row-hover:#142130;
+  --photo-bg:radial-gradient(ellipse 70% 60% at 50% 62%,#e9eff5 0%,#cfd9e4 75%,#bfcbd8 100%);
     --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
     color-scheme:dark;
   }
@@ -37,6 +39,7 @@
   --good:#4cc38a; --good-soft:#12301f; --warn:#f0a948; --warn-soft:#33260f;
   --night1:#050c15; --night2:#123553;
   --row-hover:#142130;
+  --photo-bg:radial-gradient(ellipse 70% 60% at 50% 62%,#e9eff5 0%,#cfd9e4 75%,#bfcbd8 100%);
   --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
   color-scheme:dark;
 }
@@ -150,7 +153,7 @@ select.sort{border:1px solid var(--line);background:var(--surface);border-radius
 .table-wrap{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow);overflow:auto;max-height:calc(100vh - 150px)}
 table{border-collapse:separate;border-spacing:0;width:100%;font-size:.88rem}
 th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap}
-td.wrap-ok{white-space:normal;min-width:180px}
+td.wrap-ok{white-space:normal;min-width:270px}
 thead th{position:sticky;top:0;z-index:2;background:var(--surface-2);font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2);padding:0}
 thead th button{all:unset;display:flex;align-items:center;gap:4px;padding:10px 12px;cursor:pointer;width:100%;box-sizing:border-box}
 thead th button:focus-visible{outline:2px solid var(--data);outline-offset:-2px}
@@ -164,9 +167,15 @@ th.sticky-col,td.sticky-col{position:sticky;left:0;z-index:1;background:var(--su
 thead th.sticky-col{z-index:3;background:var(--surface-2)}
 tbody tr:hover td{background:var(--row-hover)}
 tbody tr.open td{background:var(--row-hover);border-bottom-color:transparent}
-.mname{all:unset;cursor:pointer;display:block;max-width:300px;white-space:normal}
+.mname{all:unset;cursor:pointer;display:flex;align-items:center;gap:12px;max-width:340px;white-space:normal}
+.mname .mtext{display:block;min-width:0}
+.mname .mtext>span{display:block}
+.photo{display:block;background:var(--photo-bg);border-radius:8px;object-fit:contain;flex:none}
+.mthumb{width:80px;height:50px}
+.mname:hover .mthumb{outline:1px solid var(--line)}
 .mname:focus-visible{outline:2px solid var(--data);outline-offset:2px;border-radius:4px}
 .mname b{display:block;font-weight:600}
+.mname .sub.tags{margin-top:1px}
 .bdot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
 .sub{font-size:.76rem;color:var(--muted)}
 .tag{display:inline-block;font-size:.7rem;font-weight:600;padding:1px 7px;border-radius:999px;background:var(--surface-2);color:var(--ink-2);margin:2px 4px 0 0}
@@ -182,6 +191,10 @@ td.cmp input,th.cmp input{accent-color:var(--accent);width:16px;height:16px;curs
 tr.detail td{background:var(--row-hover);white-space:normal;padding:4px 16px 16px}
 .dwrap{position:sticky;left:16px;max-width:min(900px,calc(100vw - 380px))}
 @media (max-width:960px){.dwrap{max-width:calc(100vw - 80px)}}
+.dhead{display:flex;gap:18px;align-items:flex-start}
+.dhead .dgrid{flex:1;min-width:0}
+.dphoto{width:256px;height:160px;border-radius:12px}
+@media (max-width:760px){.dhead{flex-direction:column}.dphoto{width:100%;height:auto;aspect-ratio:8/5}}
 .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px 18px;font-size:.84rem}
 .dgrid div span{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
 .dnotes{margin:12px 0 0;font-size:.86rem;max-width:860px}
@@ -198,6 +211,7 @@ table.mini tbody tr:last-child td{border-bottom:0}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px}
 .card-top{display:flex;gap:10px;align-items:flex-start}
 .card-top .mname{max-width:none;flex:1}
+.card .mthumb{width:112px;height:70px}
 .card .price{font-family:"Barlow Condensed";font-weight:700;font-size:1.3rem;white-space:nowrap;text-align:right;line-height:1.1}
 .card .price small{display:block;font-family:Inter;font-weight:500;font-size:.72rem;color:var(--muted)}
 .specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;font-size:.84rem}
@@ -223,6 +237,7 @@ dialog::backdrop{background:rgba(5,12,21,.55)}
 .cmp-table th{position:sticky;left:0;background:var(--surface-2);font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2);z-index:1}
 .cmp-table td,.cmp-table th{white-space:normal;min-width:150px}
 .cmp-table thead td{font-weight:600;vertical-align:bottom}
+.cphoto{width:100%;max-width:220px;height:auto;aspect-ratio:8/5;margin-bottom:8px}
 .cmp-table td.best{color:var(--good);font-weight:700}
 
 footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.84rem}
@@ -617,6 +632,12 @@ function updateCounts() {
 
 /* ---------- rendering ---------- */
 const mq = matchMedia('(max-width: 760px)');
+// decorative = the name is already next to it, so screen readers skip the image
+function photo(r, cls, w, h, { lazy = true, decorative = false } = {}) {
+  if (!r.image) return '';
+  const alt = decorative ? '' : `${r.brand} ${r.model}`;
+  return `<img class="photo ${cls}" src="${esc(r.image)}" alt="${esc(alt)}" width="${w}" height="${h}"${lazy ? ' loading="lazy"' : ''} decoding="async">`;
+}
 function groupModelCell(g) {
   const rows = g.rows, tags = [];
   const nTrims = uniq(rows.map(r => r.model)).length, nCfg = rows.length;
@@ -627,9 +648,11 @@ function groupModelCell(g) {
   if (rows.every(r => r.spring_only)) tags.push('<span class="tag w" title="Only orderable during the spring pre-order window">Spring only</span>');
   else if (rows.some(r => r.spring_only)) tags.push(`<span class="tag w" title="${rows.filter(r => r.spring_only).length} of ${nCfg} configurations are only orderable during the spring pre-order window">Some spring only</span>`);
   if (rows.some(r => r.engine_type === 'electric')) tags.push('<span class="tag g">Electric</span>');
-  return `<button class="mname" type="button" data-open="${esc(g.id)}" aria-expanded="${state.open.has(g.id)}">
+  // a group shows its first row's photo (in Model view, the first matching trim's)
+  const img = rows.find(r => r.image);
+  return `<button class="mname" type="button" data-open="${esc(g.id)}" aria-expanded="${state.open.has(g.id)}">${img ? photo(img, 'mthumb', 80, 50, { decorative: true }) : ''}<span class="mtext">
     <span class="sub"><span class="bdot" style="background:${BRAND_COLOR[g.brand] || 'var(--muted)'}"></span>${esc(g.brand)}</span>
-    <b>${esc(g.name)}</b><span class="sub">${parts.join(' · ')}</span>${tags.length ? `<div>${tags.join('')}</div>` : ''}</button>`;
+    <b>${esc(g.name)}</b><span class="sub">${parts.join(' · ')}</span>${tags.length ? `<span class="tags">${tags.join('')}</span>` : ''}</span></button>`;
 }
 // Expanded group: its matching configurations, each with a compare box
 function groupDetailHTML(g) {
@@ -649,9 +672,9 @@ function modelCell(r) {
   if (r.seats === 2) tags.push('<span class="tag">2-up</span>');
   if (r.spring_only) tags.push('<span class="tag w" title="Only orderable during the spring pre-order window">Spring only</span>');
   if (r.engine_type === 'electric') tags.push('<span class="tag g">Electric</span>');
-  return `<button class="mname" type="button" data-open="${esc(r.id)}" aria-expanded="${state.open.has(r.id)}">
+  return `<button class="mname" type="button" data-open="${esc(r.id)}" aria-expanded="${state.open.has(r.id)}">${photo(r, 'mthumb', 80, 50, { decorative: true })}<span class="mtext">
     <span class="sub"><span class="bdot" style="background:${BRAND_COLOR[r.brand] || 'var(--muted)'}"></span>${esc(r.brand)}</span>
-    <b>${esc(r.model)}</b><span class="sub">${esc(r.engine)} · ${fmtIn(r.track_length_in)}</span>${tags.length ? `<div>${tags.join('')}</div>` : ''}</button>`;
+    <b>${esc(r.model)}</b><span class="sub">${esc(r.engine)} · ${fmtIn(r.track_length_in)}</span>${tags.length ? `<span class="tags">${tags.join('')}</span>` : ''}</span></button>`;
 }
 function detailHTML(r) {
   const items = [
@@ -665,10 +688,10 @@ function detailHTML(r) {
     ['Sold new in', r.markets.map(m => REGIONS[m]?.label || m).join(', ')], ['Ordering', r.spring_only ? 'Spring pre-order only' : 'In season'],
   ];
   const ests = Object.keys(r.estimated || {}).filter(k => isEst(r, k));
-  return `<div class="dgrid">${items.map(([k, v, ek]) => `<div><span>${k}</span>${v == null || v === '' ? na : esc(v) + (ek ? estMark(r, ...ek) : '')}</div>`).join('')}</div>
+  return `<div class="dhead">${photo(r, 'dphoto', 256, 160, { lazy: false })}<div class="dgrid">${items.map(([k, v, ek]) => `<div><span>${k}</span>${v == null || v === '' ? na : esc(v) + (ek ? estMark(r, ...ek) : '')}</div>`).join('')}</div></div>
     ${r.notes ? `<p class="dnotes">${esc(r.notes)}</p>` : ''}
     ${ests.length ? `<div class="dnotes small"><b>Estimated values</b> (not published by ${esc(r.brand)}):<ul class="estlist">${ests.map(k => `<li>${EST_LABEL[k]}: ${linkify(r.estimated[k])}</li>`).join('')}</ul></div>` : ''}
-    <p class="dnotes small muted">Source: <a href="${esc(r.source_url)}" target="_blank" rel="noopener">${esc(new URL(r.source_url).hostname.replace(/^www\./, ''))}</a> · checked ${esc(r.verified)}</p>`;
+    <p class="dnotes small muted">Source: <a href="${esc(r.source_url)}" target="_blank" rel="noopener">${esc(new URL(r.source_url).hostname.replace(/^www\./, ''))}</a> · checked ${esc(r.verified)}${r.image ? ` · photo © ${esc(r.brand === 'Ski-Doo' || r.brand === 'Lynx' ? 'BRP' : r.brand === 'Arctic Cat' ? 'Arctic Cat' : r.brand === 'Polaris' ? 'Polaris' : 'Taiga Motors')}, shows one color/configuration` : ''}</p>`;
 }
 function renderTable(rows) {
   const cols = visibleCols();
@@ -825,7 +848,7 @@ function openCompare() {
       return `<td class="${target != null && vals[i] === target ? 'best' : ''}">${shown == null || shown === '' ? na : esc(shown) + (ek ? estMark(r, ...ek) : '')}</td>`;
     }).join('')}</tr>`;
   }).join('');
-  $('#cmpBody').innerHTML = `<table class="cmp-table"><thead><tr><th></th>${items.map(r => `<td>${esc(r.model)}<div class="sub">${esc(r.engine)} · ${fmtIn(r.track_length_in)}</div><a class="small" href="${esc(r.source_url)}" target="_blank" rel="noopener">Official page ↗</a></td>`).join('')}</tr></thead><tbody>${body}</tbody></table>
+  $('#cmpBody').innerHTML = `<table class="cmp-table"><thead><tr><th></th>${items.map(r => `<td>${photo(r, 'cphoto', 220, 138, { lazy: false, decorative: true })}${esc(r.model)}<div class="sub">${esc(r.engine)} · ${fmtIn(r.track_length_in)}</div><a class="small" href="${esc(r.source_url)}" target="_blank" rel="noopener">Official page ↗</a></td>`).join('')}</tr></thead><tbody>${body}</tbody></table>
     <p class="small muted" style="padding:0 18px 14px">Green marks the best value in rows where higher or lower is clearly better. <span class="est">est.</span> marks an estimate rather than a manufacturer figure; hover it for the source.</p>`;
   $('#cmpDlg').showModal();
 }
