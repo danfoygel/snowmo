@@ -1,0 +1,54 @@
+# Model catalog data format
+
+Each brand has one file in `models/data/`: `ski-doo.json`, `lynx.json`, `polaris.json`, `arctic-cat.json`, `taiga.json`. Each file is a JSON array of rows. The page loads every file listed in `models/data/index.json`.
+
+**One row = one configuration a buyer can order**: model + trim/package + engine + track length. If a trim is offered with two engines and three track lengths, that's up to six rows (only the combinations the brand actually sells). Color-only differences are not separate rows. Option packages that change the price but not the engine/track (e.g. a "Competition Package") get their own row only when the brand prices and names them as a separate model; otherwise use the base price and mention the package in `notes`.
+
+Run `python3 models/validate.py` after every data change.
+
+## Estimates
+
+The page's sorts and filters need numbers, so when a manufacturer doesn't publish a value it is estimated and listed in `estimated`. In order of preference:
+
+1. An independent published figure for this model: a magazine or site test, dyno run, or review (SnowGoer, Snowmobile.com, SnowTech, American Snowmobiler, Supertrax, Snow Goer's buyers' guides, Dyno-tested shop results).
+2. The manufacturer's own figure from a previous model year when the chassis/engine is unchanged.
+3. A widely reported figure for the same engine or chassis in a sibling model.
+4. A derivation from a closely related official figure (e.g. same chassis with a longer track), with the method stated.
+
+The page marks every estimated value with "est." and shows the source on hover and in the row details. Electric sleds have no displacement or fuel: leave those null, don't estimate them.
+
+## Fields
+
+| Field | Type | Required | Notes |
+|---|---|---|---|
+| `id` | string | yes | Unique, lowercase slug: `brand-family-trim-engine-track`, e.g. `skidoo-mxz-xrs-850-137`. |
+| `brand` | string | yes | One of `Ski-Doo`, `Lynx`, `Polaris`, `Arctic Cat`, `Taiga`. |
+| `family` | string | yes | Model line as the brand names it: `MXZ`, `Summit`, `INDY`, `RMK`, `Riot`, `Rave`, `Nomad`… |
+| `model` | string | yes | Full model/trim name as the brand writes it, without the engine and track, e.g. `MXZ X-RS`, `Switchback Assault`, `Catalyst ZR 9000 RR`. |
+| `segment` | string | yes | One of `trail`, `crossover`, `mountain`, `utility`, `touring`, `youth`, `stand-up`. Use the brand's own category where it maps; `utility` covers work/wide-track/sport-utility sleds; `touring` is two-up comfort trail sleds; `stand-up` is for sleds ridden standing (no seat; set `seats` to 1). |
+| `engine` | string | yes | Engine name as marketed: `Rotax 850 E-TEC Turbo R`, `Patriot 9R`, `C-TEC4 600`, `Electric 150 kW`. |
+| `engine_type` | string | yes | `2-stroke`, `4-stroke`, or `electric`. |
+| `turbo` | boolean | yes | `true` for turbocharged engines. |
+| `displacement_cc` | integer or null | yes | null for electric. |
+| `hp` | integer or null | yes | Horsepower. Use the manufacturer's figure if published, otherwise an estimate (see `estimated`). |
+| `track_length_in` | number | yes | Inches, e.g. `137`, `146`, `154`, `165`. |
+| `track_width_in` | number or null | yes | Inches, e.g. `15`, `16`, `20`, `24`. |
+| `lug_height_in` | number or null | yes | Inches, e.g. `1.25`, `1.6`, `2.6`, `3`. |
+| `ski_stance_in` | number or null | yes | Inches, center to center. If adjustable, the narrowest setting. |
+| `dry_weight_lb` | number or null | yes | Pounds, dry. Null if the brand only publishes wet weight (put it in `notes`). |
+| `fuel_gal` | number or null | yes | US gallons. Convert litres (÷ 3.785) and round to 0.1. |
+| `seats` | integer | yes | `1` or `2`. |
+| `reverse` | string or null | yes | `electronic`, `mechanical`, `none`, or null if unknown. Standard equipment only. |
+| `electric_start` | boolean or null | yes | Standard equipment only (`false` if optional). |
+| `display` | string or null | yes | Short description: `10.25" touchscreen`, `4.5" digital`, `analog`. |
+| `msrp_usd` | integer or null | yes | US starting MSRP for this configuration, model year 2027. Null if not sold in the US or no US price published. |
+| `msrp_cad` | integer or null | yes | Canadian starting MSRP, if published. |
+| `msrp_eur` | integer or null | yes | European price in EUR, from the brand's Finnish site (Finland is the largest EU snowmobile market), including VAT. Prices vary by country. Null if not sold in Europe or not published. |
+| `eur_from` | boolean | yes | `true` when `msrp_eur` is a "from" price shared by several configurations of a package rather than this exact configuration's price. `false` when `msrp_eur` is null. |
+| `spring_only` | boolean | yes | `true` if this configuration can only be ordered during the spring pre-order window. |
+| `markets` | array of strings | yes | Where it's sold new: any of `US`, `CA`, `EU`. |
+| `model_year` | integer | yes | `2027`. |
+| `source_url` | string | yes | The official page the row was checked against (https). |
+| `verified` | string | yes | Date checked, `YYYY-MM-DD`. |
+| `notes` | string or null | yes | Anything a buyer should know that doesn't fit a field. Keep it short. |
+| `estimated` | object | yes | Which values are estimates rather than manufacturer figures. Keys are field names, values say where the estimate came from, e.g. `{"hp": "SnowGoer dyno test, Oct 2026: https://…", "dry_weight_lb": "2026 official spec (unchanged chassis)"}`. Use `{}` when everything is official. Estimable fields: `hp`, `dry_weight_lb`, `displacement_cc`, `track_width_in`, `lug_height_in`, `ski_stance_in`, `fuel_gal`. Never estimate prices. |

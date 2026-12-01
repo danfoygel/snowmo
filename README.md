@@ -11,3 +11,15 @@ python3 -m http.server 8765
 ```
 
 Prices and specs are typical ranges and published 2027 starting prices as of December 2026. Confirm them with manufacturers and dealers.
+
+## Model catalog
+
+**Live:** https://danfoygel.github.io/snowmo/models/
+
+`models/index.html` is a sortable, filterable table of every 2027 model-year configuration from Ski-Doo, Lynx, Polaris, Arctic Cat and Taiga. The globe button switches between the US (default), Canada and Europe; it shows only sleds sold there, priced in USD, CAD or EUR. Filters, sort, region and the compare list are stored in the URL, so a filtered view can be shared as a link. Locally it's at http://localhost:8765/models/. It has to be served over HTTP, because the page fetches its data files.
+
+The data lives in `models/data/`, one JSON file per brand, listed in `models/data/index.json`. The fields are documented in [`models/SCHEMA.md`](models/SCHEMA.md). Every row links to the official page it was checked against. Where a brand doesn't publish a value (often horsepower or dry weight), it's estimated from independent tests, reviews or the previous year's official spec, the source is recorded in the row's `estimated` field, and the page marks it "est." After editing data, run:
+
+```bash
+python3 models/validate.py
+```
