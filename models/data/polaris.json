@@ -16,6 +16,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 429,
     "fuel_gal": 11,
+    "mpg": 11,
+    "range_mi": 120,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -31,7 +33,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace. Trail figure 14 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-factory-edition/patriot-9r-rmk-factory-edition-155-gloss-black-275-specs/",
     "verified": "2026-12-01",
@@ -54,6 +58,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 435,
     "fuel_gal": 11,
+    "mpg": 11,
+    "range_mi": 120,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -69,7 +75,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace. Trail figure 14 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-factory-edition/patriot-9r-rmk-factory-edition-155-gloss-black-325-specs/",
     "verified": "2026-12-01",
@@ -92,6 +100,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 452,
     "fuel_gal": 11,
+    "mpg": 9,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -107,7 +117,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "Sled Magazine 2024 Patriot Boost Indy VR1: ~11.8 mpg, spirited riding: https://sledmagazine.com/polaris-2024-patriot-boost-indy-vr1-performance-compromise/. Trail figure 11.5 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 9 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-factory-edition/patriot-boost-rmk-factory-edition-155-gloss-black-275-specs/",
     "verified": "2026-12-01",
@@ -130,6 +142,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 458,
     "fuel_gal": 11,
+    "mpg": 9,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -145,7 +159,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "Sled Magazine 2024 Patriot Boost Indy VR1: ~11.8 mpg, spirited riding: https://sledmagazine.com/polaris-2024-patriot-boost-indy-vr1-performance-compromise/. Trail figure 11.5 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 9 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-factory-edition/patriot-boost-rmk-factory-edition-155-gloss-black-325-specs/",
     "verified": "2026-12-01",
@@ -168,6 +184,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 414,
     "fuel_gal": 11,
+    "mpg": 11,
+    "range_mi": 120,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -183,7 +201,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace. Trail figure 14 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/pro-rmk/patriot-9r-pro-rmk-155-specs/",
     "verified": "2026-12-01",
@@ -206,6 +226,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 419,
     "fuel_gal": 11,
+    "mpg": 10,
+    "range_mi": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -221,7 +243,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace. Trail figure 14 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 10 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/pro-rmk/patriot-9r-pro-rmk-165-specs/",
     "verified": "2026-12-01",
@@ -244,6 +268,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 437,
     "fuel_gal": 11,
+    "mpg": 9,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -259,7 +285,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "Sled Magazine 2024 Patriot Boost Indy VR1: ~11.8 mpg, spirited riding: https://sledmagazine.com/polaris-2024-patriot-boost-indy-vr1-performance-compromise/. Trail figure 11.5 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 9 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/pro-rmk/patriot-boost-pro-rmk-155-specs/",
     "verified": "2026-12-01",
@@ -282,6 +310,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 442,
     "fuel_gal": 11,
+    "mpg": 8,
+    "range_mi": 90,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -297,7 +327,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "Sled Magazine 2024 Patriot Boost Indy VR1: ~11.8 mpg, spirited riding: https://sledmagazine.com/polaris-2024-patriot-boost-indy-vr1-performance-compromise/. Trail figure 11.5 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 8 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/pro-rmk/patriot-boost-pro-rmk-165-specs/",
     "verified": "2026-12-01",
@@ -320,6 +352,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 424.5,
     "fuel_gal": 11,
+    "mpg": 11,
+    "range_mi": 120,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -335,7 +369,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace. Trail figure 14 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-khaos/patriot-9r-rmk-khaos-146-specs/",
     "verified": "2026-12-01",
@@ -358,6 +394,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 419,
     "fuel_gal": 11,
+    "mpg": 11,
+    "range_mi": 120,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -373,7 +411,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace. Trail figure 14 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-khaos/patriot-9r-rmk-khaos-155-specs/",
     "verified": "2026-12-01",
@@ -396,6 +436,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 424,
     "fuel_gal": 11,
+    "mpg": 10,
+    "range_mi": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -411,7 +453,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace. Trail figure 14 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 10 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-khaos/patriot-9r-rmk-khaos-165-specs/",
     "verified": "2026-12-01",
@@ -434,6 +478,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 442,
     "fuel_gal": 11,
+    "mpg": 9,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -449,7 +495,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "Sled Magazine 2024 Patriot Boost Indy VR1: ~11.8 mpg, spirited riding: https://sledmagazine.com/polaris-2024-patriot-boost-indy-vr1-performance-compromise/. Trail figure 11.5 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 9 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-khaos/patriot-boost-rmk-khaos-155-specs/",
     "verified": "2026-12-01",
@@ -472,6 +520,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 447,
     "fuel_gal": 11,
+    "mpg": 8,
+    "range_mi": 90,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -487,7 +537,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "Sled Magazine 2024 Patriot Boost Indy VR1: ~11.8 mpg, spirited riding: https://sledmagazine.com/polaris-2024-patriot-boost-indy-vr1-performance-compromise/. Trail figure 11.5 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 8 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-khaos/patriot-boost-rmk-khaos-165-specs/",
     "verified": "2026-12-01",
@@ -510,6 +562,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 423,
     "fuel_gal": 11,
+    "mpg": 9.5,
+    "range_mi": 105,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -525,7 +579,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 9.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sps/850-rmk-sps-146-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -548,6 +604,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 447,
     "fuel_gal": 11,
+    "mpg": 9.5,
+    "range_mi": 105,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -563,7 +621,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 9.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sps/850-rmk-sps-146-es-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -586,6 +646,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 423,
     "fuel_gal": 11,
+    "mpg": 9.5,
+    "range_mi": 105,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -601,7 +663,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 9.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sps/850-rmk-sps-155-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -624,6 +688,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 446,
     "fuel_gal": 11,
+    "mpg": 9.5,
+    "range_mi": 105,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -639,7 +705,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 9.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sps/850-rmk-sps-155-es-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -662,6 +730,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 428,
     "fuel_gal": 11,
+    "mpg": 8.5,
+    "range_mi": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -677,7 +747,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 8.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sps/850-rmk-sps-165-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -700,6 +772,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 452,
     "fuel_gal": 11,
+    "mpg": 8.5,
+    "range_mi": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -715,7 +789,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 8.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sps/850-rmk-sps-165-es-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -738,6 +814,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 421,
     "fuel_gal": 11,
+    "mpg": 11,
+    "range_mi": 120,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -753,7 +831,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace. Trail figure 14 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sps/patriot-9r-rmk-sps-155-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -776,6 +856,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 445,
     "fuel_gal": 11,
+    "mpg": 11,
+    "range_mi": 120,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -791,7 +873,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace. Trail figure 14 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sps/patriot-9r-rmk-sps-155-es-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -814,6 +898,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 426,
     "fuel_gal": 11,
+    "mpg": 10,
+    "range_mi": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -829,7 +915,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace. Trail figure 14 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 10 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sps/patriot-9r-rmk-sps-165-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -852,6 +940,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 450,
     "fuel_gal": 11,
+    "mpg": 10,
+    "range_mi": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -867,7 +957,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace. Trail figure 14 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 10 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sps/patriot-9r-rmk-sps-165-es-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -890,6 +982,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 432,
     "fuel_gal": 11,
+    "mpg": 12,
+    "range_mi": 130,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -905,7 +999,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 12 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sp/650-rmk-sp-155-specs/",
     "verified": "2026-12-01",
@@ -928,6 +1024,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 446,
     "fuel_gal": 11,
+    "mpg": 12,
+    "range_mi": 130,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -943,7 +1041,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 12 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sp/650-rmk-sp-155-es-specs/",
     "verified": "2026-12-01",
@@ -966,6 +1066,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 432,
     "fuel_gal": 11,
+    "mpg": 9.5,
+    "range_mi": 105,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -981,7 +1083,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 9.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sp/850-rmk-sp-155-specs/",
     "verified": "2026-12-01",
@@ -1004,6 +1108,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 446,
     "fuel_gal": 11,
+    "mpg": 9.5,
+    "range_mi": 105,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1019,7 +1125,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (11 gal) × estimated 9.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/rmk/rmk-sp/850-rmk-sp-155-es-specs/",
     "verified": "2026-12-01",
@@ -1042,6 +1150,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 502,
     "fuel_gal": 11.5,
+    "mpg": 11,
+    "range_mi": 125,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1057,7 +1167,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/switchback/switchback-assault/850-switchback-assault-146-race-ifs-specs/",
     "verified": "2026-12-01",
@@ -1080,6 +1192,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 499,
     "fuel_gal": 11.5,
+    "mpg": 13,
+    "range_mi": 150,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1095,7 +1209,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace. Trail figure 14 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 13 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/switchback/switchback-assault/patriot-9r-switchback-assault-146-race-ifs-specs/",
     "verified": "2026-12-01",
@@ -1118,6 +1234,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 531,
     "fuel_gal": 11.5,
+    "mpg": 10.5,
+    "range_mi": 120,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1133,7 +1251,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "Sled Magazine 2024 Patriot Boost Indy VR1: ~11.8 mpg, spirited riding: https://sledmagazine.com/polaris-2024-patriot-boost-indy-vr1-performance-compromise/. Trail figure 11.5 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/switchback/switchback-assault/patriot-boost-switchback-assault-146-race-ifs-specs/",
     "verified": "2026-12-01",
@@ -1156,6 +1276,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 497,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1171,7 +1293,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/switchback/switchback-xc/650-switchback-xc-146-gloss-black-135-specs/",
     "verified": "2026-12-01",
@@ -1194,6 +1318,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 497,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1209,7 +1335,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/switchback/switchback-xc/650-switchback-xc-146-gloss-black-16-specs/",
     "verified": "2026-12-01",
@@ -1232,6 +1360,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 497,
     "fuel_gal": 11.5,
+    "mpg": 11,
+    "range_mi": 125,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1247,7 +1377,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/switchback/switchback-xc/850-switchback-xc-146-gloss-black-135-specs/",
     "verified": "2026-12-01",
@@ -1270,6 +1402,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 497,
     "fuel_gal": 11.5,
+    "mpg": 11,
+    "range_mi": 125,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1285,7 +1419,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/switchback/switchback-xc/850-switchback-xc-146-gloss-black-16-specs/",
     "verified": "2026-12-01",
@@ -1308,6 +1444,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 508,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1323,7 +1461,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/switchback/switchback-sp/650-switchback-sp-146-specs/",
     "verified": "2026-12-01",
@@ -1346,6 +1486,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 495,
     "fuel_gal": 11.5,
+    "mpg": 15,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1361,7 +1503,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg.",
+      "range_mi": "Full tank (11.5 gal) × estimated 15 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-xcr/650-indy-xcr-129-specs/",
     "verified": "2026-12-01",
@@ -1384,6 +1528,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 498,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1399,7 +1545,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-xcr/patriot-9r-indy-xcr-129-specs/",
     "verified": "2026-12-01",
@@ -1422,6 +1570,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 498,
     "fuel_gal": 11.5,
+    "mpg": 15,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1437,7 +1587,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg.",
+      "range_mi": "Full tank (11.5 gal) × estimated 15 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-xcr/650-indy-xcr-137-specs/",
     "verified": "2026-12-01",
@@ -1460,6 +1612,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 500,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1475,7 +1629,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-xcr/patriot-9r-indy-xcr-137-specs/",
     "verified": "2026-12-01",
@@ -1498,6 +1654,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 497,
     "fuel_gal": 11.5,
+    "mpg": 15,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1513,7 +1671,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg.",
+      "range_mi": "Full tank (11.5 gal) × estimated 15 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-vr1/650-indy-vr1-137-specs/",
     "verified": "2026-12-01",
@@ -1536,6 +1696,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 501,
     "fuel_gal": 11.5,
+    "mpg": 12,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1551,7 +1713,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/.",
+      "range_mi": "Full tank (11.5 gal) × estimated 12 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-vr1/850-indy-vr1-137-specs/",
     "verified": "2026-12-01",
@@ -1574,6 +1738,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 504,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1589,7 +1755,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-vr1/patriot-9r-indy-vr1-137-specs/",
     "verified": "2026-12-01",
@@ -1612,6 +1780,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 521,
     "fuel_gal": 11.5,
+    "mpg": 11.5,
+    "range_mi": 130,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1627,7 +1797,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "Sled Magazine 2024 Patriot Boost Indy VR1: ~11.8 mpg, spirited riding: https://sledmagazine.com/polaris-2024-patriot-boost-indy-vr1-performance-compromise/.",
+      "range_mi": "Full tank (11.5 gal) × estimated 11.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-vr1/patriot-boost-indy-vr1-137-specs/",
     "verified": "2026-12-01",
@@ -1650,6 +1822,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 510,
     "fuel_gal": 11.5,
+    "mpg": 15,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1665,7 +1839,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg.",
+      "range_mi": "Full tank (11.5 gal) × estimated 15 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-vr1/650-indy-vr1-137-dynamix-specs/",
     "verified": "2026-12-01",
@@ -1688,6 +1864,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 510,
     "fuel_gal": 11.5,
+    "mpg": 12,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1703,7 +1881,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/.",
+      "range_mi": "Full tank (11.5 gal) × estimated 12 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-vr1/850-indy-vr1-137-dynamix-specs/",
     "verified": "2026-12-01",
@@ -1726,6 +1906,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 507,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1741,7 +1923,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mark Lester, Mar 2024) puts it at approx. 175 hp from Polaris's claim of +7%/9 hp over the 850 Patriot; SledMagazine (Feb 2025) estimates 170-180 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "4Riders 2025 Indy XCR 9R long-term test: 12.8 mpg riding hard: https://4ridersmag.com/2025-polaris-indy-xcr-9r-review; Sled Magazine 9R Switchback Assault: 16+ mpg at a moderate pace.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-vr1/patriot-9r-indy-vr1-137-dynamix-specs/",
     "verified": "2026-12-01",
@@ -1764,6 +1948,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 531,
     "fuel_gal": 11.5,
+    "mpg": 11.5,
+    "range_mi": 130,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1779,7 +1965,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/"
+      "hp": "Supertrax (Mar 2024) 'just shy of 180 hp' and SnowGoer (Feb 2022) ~181 hp, both from Polaris's claim of +10% over the 165 hp 850 Patriot at sea level: https://www.supertraxmag.com/features/polaris-9r-changes-the-rules/",
+      "mpg": "Sled Magazine 2024 Patriot Boost Indy VR1: ~11.8 mpg, spirited riding: https://sledmagazine.com/polaris-2024-patriot-boost-indy-vr1-performance-compromise/.",
+      "range_mi": "Full tank (11.5 gal) × estimated 11.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-vr1/patriot-boost-indy-vr1-137-dynamix-specs/",
     "verified": "2026-12-01",
@@ -1802,6 +1990,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 636,
     "fuel_gal": 11.5,
+    "mpg": 15,
+    "range_mi": 170,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1817,7 +2007,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "No measured magazine figure. Sled Magazine calls it 'not the most fuel-efficient in its class': https://sledmagazine.com/prostar-s4-indy-adventure-2024-comfort-reliability/; owner reports 19–20 mpg in Eco mode and ~30% more fuel than a 900 ACE.",
+      "range_mi": "Full tank (11.5 gal) × estimated 15 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-adventure/prostar-s4-indy-adventure-137-gloss-black-135-specs/",
     "verified": "2026-12-01",
@@ -1840,6 +2032,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 539,
     "fuel_gal": 11.5,
+    "mpg": 15,
+    "range_mi": 170,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -1855,7 +2049,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg.",
+      "range_mi": "Full tank (11.5 gal) × estimated 15 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-adventure/650-indy-adventure-137-gloss-black-135-specs/",
     "verified": "2026-12-01",
@@ -1878,6 +2074,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 539,
     "fuel_gal": 11.5,
+    "mpg": 15,
+    "range_mi": 170,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -1893,7 +2091,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg.",
+      "range_mi": "Full tank (11.5 gal) × estimated 15 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-adventure/650-indy-adventure-137-gloss-black-125-ir-specs/",
     "verified": "2026-12-01",
@@ -1916,6 +2116,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 594,
     "fuel_gal": 11.5,
+    "mpg": 15,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1931,7 +2133,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "No measured magazine figure. Sled Magazine calls it 'not the most fuel-efficient in its class': https://sledmagazine.com/prostar-s4-indy-adventure-2024-comfort-reliability/; owner reports 19–20 mpg in Eco mode and ~30% more fuel than a 900 ACE.",
+      "range_mi": "Full tank (11.5 gal) × estimated 15 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-xc/prostar-s4-indy-xc-137-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -1954,6 +2158,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 495,
     "fuel_gal": 11.5,
+    "mpg": 15,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1969,7 +2175,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg.",
+      "range_mi": "Full tank (11.5 gal) × estimated 15 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-xc/650-indy-xc-137-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -1992,6 +2200,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 497,
     "fuel_gal": 11.5,
+    "mpg": 12,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2007,7 +2217,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/.",
+      "range_mi": "Full tank (11.5 gal) × estimated 12 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-xc/850-indy-xc-137-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -2030,6 +2242,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 592,
     "fuel_gal": 11.5,
+    "mpg": 15,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2045,7 +2259,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "No measured magazine figure. Sled Magazine calls it 'not the most fuel-efficient in its class': https://sledmagazine.com/prostar-s4-indy-adventure-2024-comfort-reliability/; owner reports 19–20 mpg in Eco mode and ~30% more fuel than a 900 ACE.",
+      "range_mi": "Full tank (11.5 gal) × estimated 15 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-sp/prostar-s4-indy-sp-137-specs/",
     "verified": "2026-12-01",
@@ -2068,6 +2284,8 @@
     "ski_stance_in": 42.5,
     "dry_weight_lb": 502,
     "fuel_gal": 11.5,
+    "mpg": 15,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2083,7 +2301,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg.",
+      "range_mi": "Full tank (11.5 gal) × estimated 15 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-sp/650-indy-sp-137-specs/",
     "verified": "2026-12-01",
@@ -2106,6 +2326,8 @@
     "ski_stance_in": 29.5,
     "dry_weight_lb": 214,
     "fuel_gal": 2.2,
+    "mpg": 25,
+    "range_mi": 55,
     "seats": 1,
     "reverse": null,
     "electric_start": true,
@@ -2121,7 +2343,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Class estimate, not a published figure: 200cc governed youth sleds are rated about 9–10 hp (Ski-Doo's 192cc MXZ 200 is officially 9 hp)"
+      "hp": "Class estimate, not a published figure: 200cc governed youth sleds are rated about 9–10 hp (Ski-Doo's 192cc MXZ 200 is officially 9 hp)",
+      "mpg": "No published figure for any youth sled. Derived: about 0.4–0.5 gal/hr at a ~12 mph average.",
+      "range_mi": "Full tank (2.2 gal) × estimated 25 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/indy/indy-200/indy-200-specs/",
     "verified": "2026-12-01",
@@ -2144,6 +2368,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 656,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2159,7 +2385,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "No measured magazine figure. Sled Magazine calls it 'not the most fuel-efficient in its class': https://sledmagazine.com/prostar-s4-indy-adventure-2024-comfort-reliability/; owner reports 19–20 mpg in Eco mode and ~30% more fuel than a 900 ACE. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/voyageur/voyageur-nordic-pro/prostar-s4-voyageur-nordic-pro-155-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -2182,6 +2410,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 563,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2197,7 +2427,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/voyageur/voyageur-nordic-pro/650-voyageur-nordic-pro-155-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -2220,6 +2452,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 670,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2235,7 +2469,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "No measured magazine figure. Sled Magazine calls it 'not the most fuel-efficient in its class': https://sledmagazine.com/prostar-s4-indy-adventure-2024-comfort-reliability/; owner reports 19–20 mpg in Eco mode and ~30% more fuel than a 900 ACE. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/voyageur/voyageur-adventure-ultimate/prostar-s4-voyageur-adventure-ultimate-155-16-glosss-black-specs/",
     "verified": "2026-12-01",
@@ -2258,6 +2494,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 673,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2273,7 +2511,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "No measured magazine figure. Sled Magazine calls it 'not the most fuel-efficient in its class': https://sledmagazine.com/prostar-s4-indy-adventure-2024-comfort-reliability/; owner reports 19–20 mpg in Eco mode and ~30% more fuel than a 900 ACE. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/voyageur/voyageur-adventure-ultimate/prostar-s4-voyageur-adventure-ultimate-155-2-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -2296,6 +2536,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 573,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -2311,7 +2553,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/voyageur/voyageur-adventure-ultimate/650-voyageur-adventure-ultimate-155-16-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -2334,6 +2578,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 577,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -2349,7 +2595,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/voyageur/voyageur-adventure-ultimate/650-voyageur-adventure-ultimate-155-2-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -2372,6 +2620,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 667,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2387,7 +2637,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "No measured magazine figure. Sled Magazine calls it 'not the most fuel-efficient in its class': https://sledmagazine.com/prostar-s4-indy-adventure-2024-comfort-reliability/; owner reports 19–20 mpg in Eco mode and ~30% more fuel than a 900 ACE. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/voyageur/voyageur-adventure/prostar-s4-voyageur-adventure-155-specs/",
     "verified": "2026-12-01",
@@ -2410,6 +2662,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 570,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -2425,7 +2679,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/voyageur/voyageur-adventure/650-voyageur-adventure-155-specs/",
     "verified": "2026-12-01",
@@ -2448,6 +2704,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 652,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2463,7 +2721,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "No measured magazine figure. Sled Magazine calls it 'not the most fuel-efficient in its class': https://sledmagazine.com/prostar-s4-indy-adventure-2024-comfort-reliability/; owner reports 19–20 mpg in Eco mode and ~30% more fuel than a 900 ACE. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/voyageur/voyageur-sp-155/prostar-s4-voyageur-sp-155-specs/",
     "verified": "2026-12-01",
@@ -2486,6 +2746,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 555,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2501,7 +2763,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/voyageur/voyageur-sp-155/650-voyageur-sp-155-specs/",
     "verified": "2026-12-01",
@@ -2524,6 +2788,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 472,
     "fuel_gal": 11.5,
+    "mpg": 14,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2539,7 +2805,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.5 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/voyageur/voyageur-sp-146/650-voyageur-sp-146-specs/",
     "verified": "2026-12-01",
@@ -2562,6 +2830,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 750,
     "fuel_gal": 12.6,
+    "mpg": 13,
+    "range_mi": 165,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2577,7 +2847,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "No measured magazine figure. Sled Magazine calls it 'not the most fuel-efficient in its class': https://sledmagazine.com/prostar-s4-indy-adventure-2024-comfort-reliability/; owner reports 19–20 mpg in Eco mode and ~30% more fuel than a 900 ACE. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (12.6 gal) × estimated 13 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/titan/titan-nordic-pro/prostar-s4-titan-nordic-pro-155-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -2600,6 +2872,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 653,
     "fuel_gal": 12.6,
+    "mpg": 10,
+    "range_mi": 125,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2615,7 +2889,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (12.6 gal) × estimated 10 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/titan/titan-nordic-pro/850-titan-nordic-pro-155-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -2638,6 +2914,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 774,
     "fuel_gal": 12.6,
+    "mpg": 13,
+    "range_mi": 165,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2653,7 +2931,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "No measured magazine figure. Sled Magazine calls it 'not the most fuel-efficient in its class': https://sledmagazine.com/prostar-s4-indy-adventure-2024-comfort-reliability/; owner reports 19–20 mpg in Eco mode and ~30% more fuel than a 900 ACE. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (12.6 gal) × estimated 13 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/titan/titan-adventure-ultimate/prostar-s4-titan-adventure-ultimate-155-15-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -2676,6 +2956,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 777,
     "fuel_gal": 12.6,
+    "mpg": 13,
+    "range_mi": 165,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2691,7 +2973,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "No measured magazine figure. Sled Magazine calls it 'not the most fuel-efficient in its class': https://sledmagazine.com/prostar-s4-indy-adventure-2024-comfort-reliability/; owner reports 19–20 mpg in Eco mode and ~30% more fuel than a 900 ACE. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (12.6 gal) × estimated 13 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/titan/titan-adventure-ultimate/prostar-s4-titan-adventure-ultimate-155-18-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -2714,6 +2998,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 677,
     "fuel_gal": 12.6,
+    "mpg": 10,
+    "range_mi": 125,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2729,7 +3015,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (12.6 gal) × estimated 10 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/titan/titan-adventure-ultimate/850-titan-adventure-ultimate-155-15-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -2752,6 +3040,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 680,
     "fuel_gal": 12.6,
+    "mpg": 10,
+    "range_mi": 125,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2767,7 +3057,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022) and Supertrax (Mar 2024) both use ~165 hp; unofficial forum-reported dyno runs range up to ~174 hp; Polaris publishes no peak hp: https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "Snow Goer 2019 850 Indy XC trail test: 10.0–12.7 mpg, 11.1 combined: https://snowgoer.com/latest-news/2019-polaris-850-indy-129-xc-review/25891/. Trail figure 12 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (12.6 gal) × estimated 10 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/titan/titan-adventure-ultimate/850-titan-adventure-ultimate-155-18-gloss-black-specs/",
     "verified": "2026-12-01",
@@ -2790,6 +3082,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 764,
     "fuel_gal": 12.6,
+    "mpg": 13,
+    "range_mi": 165,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2805,7 +3099,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/"
+      "hp": "SnowGoer (Feb 2022): Polaris says it falls 'in the middle of the 80 and 100 horsepower range', ~90 hp; Polaris markets it as 'under 100 HP class': https://snowgoer.com/news/2023-polaris-snowmobiles-a-major-power-play-for-the-trail/30475/",
+      "mpg": "No measured magazine figure. Sled Magazine calls it 'not the most fuel-efficient in its class': https://sledmagazine.com/prostar-s4-indy-adventure-2024-comfort-reliability/; owner reports 19–20 mpg in Eco mode and ~30% more fuel than a 900 ACE. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (12.6 gal) × estimated 13 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/titan/titan-adventure/prostar-s4-titan-adventure-155-specs/",
     "verified": "2026-12-01",
@@ -2828,6 +3124,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 667,
     "fuel_gal": 12.6,
+    "mpg": 13,
+    "range_mi": 165,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2843,7 +3141,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (12.6 gal) × estimated 13 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/titan/titan-adventure/650-titan-adventure-155-specs/",
     "verified": "2026-12-01",
@@ -2866,6 +3166,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 650,
     "fuel_gal": 12.6,
+    "mpg": 13,
+    "range_mi": 165,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2881,7 +3183,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/"
+      "hp": "Supertrax 2023 INDY SP 650 test (Jan 2023): 'an arguable 135 to 140 HP'; other reviews and owner dyno reports 130-138 hp; Polaris publishes no peak hp: https://www.supertraxmag.com/features/2023-polaris-indy-sp-650-137/",
+      "mpg": "SledNH 2022 650 VR1: 14.2–15.5 mpg over 4 fill-ups: https://slednh.com/polaris-650-vr1-matryx-test/; Sled Magazine 2026 Indy VR1 650 about 15 mpg. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (12.6 gal) × estimated 13 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.polaris.com/en-us/snowmobiles/titan/titan-sp/650-titan-sp-155-specs/",
     "verified": "2026-12-01",

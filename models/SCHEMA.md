@@ -15,7 +15,27 @@ The page's sorts and filters need numbers, so when a manufacturer doesn't publis
 3. A widely reported figure for the same engine or chassis in a sibling model.
 4. A derivation from a closely related official figure (e.g. same chassis with a longer track), with the method stated.
 
-The page marks every estimated value with "est." and shows the source on hover and in the row details. Electric sleds have no displacement or fuel: leave those null, don't estimate them.
+The page marks every estimated value with "est." and shows the source on hover and in the row details. Electric sleds have no displacement, fuel or mpg: leave those null, don't estimate them.
+
+## Fuel economy and range
+
+Manufacturers rarely publish fuel economy (BRP's European spec books give best-case ECO-mode L/100 km for some Rotax engines; nobody else gives a number), so `mpg` is estimated the same way for every gas sled, mountain sleds included:
+
+1. **Engine trail figure.** One mpg per engine for groomed-trail riding at a moderate pace, one rider, on a reference 129–137" × ~1.25" trail sled. Taken from season-long magazine tests (Sled Magazine, Snow Goer, SnoWest, 4Riders, Motoneiges.ca, SledNH) where they exist, then sibling or predecessor sleds with the same engine. Brand claims are treated as a ceiling, not the figure. Engines with no data at all (youth sleds, the stand-up, Arctic Cat 400, Rotax 850 Turbo R) are derived and say so.
+2. **Track factor.** Longer tracks and taller lugs burn more fuel. No controlled test isolates this, so the factors are judgment, bracketed by the few comparisons that exist (Snowmobile.com's 2016 mountain shootout at 8.9–11.2 mpg against 800-class trail sleds at ~13.7 in Snow Goer's 2016 data; AmSnow's short vs long track Vector):
+
+| Track | Factor |
+|---|---|
+| Up to 137" with lugs under 1.5" | 1.00 |
+| 146"+ or 1.5–2" lugs | 0.92 |
+| 2–2.5" lugs | 0.86 |
+| 20"+ wide (utility) | 0.85 at most |
+| 146–155" with 2.5"+ lugs | 0.80 |
+| 163"+ with 2.5"+ lugs | 0.70 |
+
+`mpg` is the engine figure × the factor, rounded to 0.5. `range_mi` is `fuel_gal × mpg` rounded to 5. The `estimated` entry for `mpg` gives the engine source and the factor used.
+
+This is a trail number for comparing sleds, not a promise. Hard riding costs 20–30%, and deep-snow mountain riding is a different regime entirely: roughly 1 gal/hr and 25–60 miles a day, often 4–8 mpg. Electric ranges are the brand's figures, usually at low speed in ideal conditions; BRP warns they can fall 50% or more.
 
 ## Fields
 
@@ -37,6 +57,8 @@ The page marks every estimated value with "est." and shows the source on hover a
 | `ski_stance_in` | number or null | yes | Inches, center to center. If adjustable, the narrowest setting. |
 | `dry_weight_lb` | number or null | yes | Pounds, dry. Null if the brand only publishes wet weight (put it in `notes`). |
 | `fuel_gal` | number or null | yes | US gallons. Convert litres (÷ 3.785) and round to 0.1. |
+| `mpg` | number or null | yes | US miles per gallon on groomed trail at a moderate pace, one rider (see "Fuel economy and range"). Brands rarely publish it, so it's nearly always estimated. Null for electric. |
+| `range_mi` | integer or null | yes | Miles on a full tank or charge. Gas: `fuel_gal × mpg` rounded to the nearest 5, and listed in `estimated` whenever `mpg` is. Electric: the brand's quoted range converted to miles (km ÷ 1.609, rounded to the nearest mile); null if not published. |
 | `seats` | integer | yes | `1` or `2`. |
 | `reverse` | string or null | yes | `electronic`, `mechanical`, `none`, or null if unknown. Standard equipment only. |
 | `electric_start` | boolean or null | yes | Standard equipment only (`false` if optional). |
@@ -51,4 +73,4 @@ The page marks every estimated value with "est." and shows the source on hover a
 | `source_url` | string | yes | The official page the row was checked against (https). |
 | `verified` | string | yes | Date checked, `YYYY-MM-DD`. |
 | `notes` | string or null | yes | Anything a buyer should know that doesn't fit a field. Keep it short. |
-| `estimated` | object | yes | Which values are estimates rather than manufacturer figures. Keys are field names, values say where the estimate came from, e.g. `{"hp": "SnowGoer dyno test, Oct 2026: https://…", "dry_weight_lb": "2026 official spec (unchanged chassis)"}`. Use `{}` when everything is official. Estimable fields: `hp`, `dry_weight_lb`, `displacement_cc`, `track_width_in`, `lug_height_in`, `ski_stance_in`, `fuel_gal`. Never estimate prices. |
+| `estimated` | object | yes | Which values are estimates rather than manufacturer figures. Keys are field names, values say where the estimate came from, e.g. `{"hp": "SnowGoer dyno test, Oct 2026: https://…", "dry_weight_lb": "2026 official spec (unchanged chassis)"}`. Use `{}` when everything is official. Estimable fields: `hp`, `dry_weight_lb`, `displacement_cc`, `track_width_in`, `lug_height_in`, `ski_stance_in`, `fuel_gal`, `mpg`, `range_mi`. Never estimate prices. |

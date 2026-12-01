@@ -16,6 +16,8 @@
     "ski_stance_in": 37.5,
     "dry_weight_lb": 453,
     "fuel_gal": 11.7,
+    "mpg": 15.5,
+    "range_mi": 180,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -32,7 +34,9 @@
     "model_year": 2027,
     "estimated": {
       "hp": "Arctic Cat's 65 hp rating for the same 397cc engine in the Jag 400 (press release)",
-      "dry_weight_lb": "2026 Norseman 400 146x1.6 Cobra, Xtra-Action official estimated dry weight 453 lb (renamed Bearcat 400 for 2027: same engine, track, rear suspension, stance, fuel and price); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
+      "dry_weight_lb": "2026 Norseman 400 146x1.6 Cobra, Xtra-Action official estimated dry weight 453 lb (renamed Bearcat 400 for 2027: same engine, track, rear suspension, stance, fuel and price); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
+      "mpg": "No published figure. Derived: between the Rotax 600 EFI (16 mpg) and youth sleds, for a 65 hp single. Trail figure 17 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.7 gal) × estimated 15.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/bearcat-400",
     "verified": "2026-12-01",
@@ -55,6 +59,8 @@
     "ski_stance_in": 38,
     "dry_weight_lb": 510,
     "fuel_gal": 10.4,
+    "mpg": 13,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -71,7 +77,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 Riot 600 Sno Pro 146 (Catalyst, AWS 39) 488 lb +9 lb for 8 in more track (Arctic Cat's 2026 M 600 Sno Pro: 457 lb at 146 in vs 466 lb at 154 in) +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test. Trail figure 14 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 13 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/bearcat-600-lt",
     "verified": "2026-12-01",
@@ -94,6 +102,8 @@
     "ski_stance_in": 38,
     "dry_weight_lb": 491,
     "fuel_gal": 10.4,
+    "mpg": 12.5,
+    "range_mi": 130,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -110,7 +120,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 Riot 858 Sno Pro 146 (Catalyst, AWS 39) 469 lb +9 lb for 8 in more track (Arctic Cat's 2026 M 600 Sno Pro: 457 lb at 146 in vs 466 lb at 154 in) +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 12.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/bearcat-858-lt",
     "verified": "2026-12-01",
@@ -133,6 +145,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 494,
     "fuel_gal": 10.4,
+    "mpg": 14,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -149,7 +163,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 ZR 600 ATAC 137 481 lb +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test.",
+      "range_mi": "Full tank (10.4 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/el-tigre-600",
     "verified": "2026-12-01",
@@ -172,6 +188,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 488,
     "fuel_gal": 10.4,
+    "mpg": 13.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -188,7 +206,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 ZR 858 ATAC 137 475 lb +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg.",
+      "range_mi": "Full tank (10.4 gal) × estimated 13.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/el-tigre-858",
     "verified": "2026-12-01",
@@ -211,6 +231,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 491,
     "fuel_gal": 10.4,
+    "mpg": 12.5,
+    "range_mi": 130,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -227,7 +249,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 Riot 858 ATAC 146 (Cross-Action rear) 478 lb +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 12.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/el-tigre-858",
     "verified": "2026-12-01",
@@ -250,6 +274,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 460,
     "fuel_gal": 10.4,
+    "mpg": 11,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -266,7 +292,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 HCR 858 154 official estimated dry weight 460 lb (unchanged model); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/hcr-858",
     "verified": "2026-12-01",
@@ -289,6 +317,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 450,
     "fuel_gal": 10.4,
+    "mpg": 11,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -305,7 +335,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 HCX 858 146 official estimated dry weight 450 lb (unchanged model); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/hcx-858",
     "verified": "2026-12-01",
@@ -328,6 +360,8 @@
     "ski_stance_in": 40,
     "dry_weight_lb": 425,
     "fuel_gal": 11.7,
+    "mpg": 17,
+    "range_mi": 200,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -343,7 +377,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "dry_weight_lb": "Derived: 2026 ZR 400 121x14 (now Jag 400) 415 lb + ~6 lb for 8 in more track (Arctic Cat's 2026 ZR 858 Sno Pro: 463 lb at 129 vs 469 lb at 137) + ~4 lb for 15 in track width and Slide-Action rear. Snow Goer's first look lists 481 lb (https://snowgoer.com/snowmobiles/first-look/2027-arctic-cat-jag-400-sno-pro/34034/), not used: heavier than Arctic Cat's own 463 lb for the two-up Riot Touring 400 on the same chassis. Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
+      "dry_weight_lb": "Derived: 2026 ZR 400 121x14 (now Jag 400) 415 lb + ~6 lb for 8 in more track (Arctic Cat's 2026 ZR 858 Sno Pro: 463 lb at 129 vs 469 lb at 137) + ~4 lb for 15 in track width and Slide-Action rear. Snow Goer's first look lists 481 lb (https://snowgoer.com/snowmobiles/first-look/2027-arctic-cat-jag-400-sno-pro/34034/), not used: heavier than Arctic Cat's own 463 lb for the two-up Riot Touring 400 on the same chassis. Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
+      "mpg": "No published figure. Derived: between the Rotax 600 EFI (16 mpg) and youth sleds, for a 65 hp single.",
+      "range_mi": "Full tank (11.7 gal) × estimated 17 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/jag-400-sno-pro",
     "verified": "2026-12-01",
@@ -366,6 +402,8 @@
     "ski_stance_in": 37.5,
     "dry_weight_lb": 415,
     "fuel_gal": 11.7,
+    "mpg": 17,
+    "range_mi": 200,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -381,7 +419,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "dry_weight_lb": "2026 ZR 400 121x14x1.0 Hacksaw official estimated dry weight 415 lb (renamed Jag 400 for 2027: same engine, track, stance, fuel and price); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
+      "dry_weight_lb": "2026 ZR 400 121x14x1.0 Hacksaw official estimated dry weight 415 lb (renamed Jag 400 for 2027: same engine, track, stance, fuel and price); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
+      "mpg": "No published figure. Derived: between the Rotax 600 EFI (16 mpg) and youth sleds, for a 65 hp single.",
+      "range_mi": "Full tank (11.7 gal) × estimated 17 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/jag-400",
     "verified": "2026-12-01",
@@ -404,6 +444,8 @@
     "ski_stance_in": 35.5,
     "dry_weight_lb": 425,
     "fuel_gal": 11.6,
+    "mpg": 15.5,
+    "range_mi": 180,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -420,7 +462,9 @@
     "model_year": 2027,
     "estimated": {
       "hp": "Arctic Cat's 65 hp rating for the same 397cc engine in the Jag 400 (press release)",
-      "dry_weight_lb": "2026 M 400 146x2.0 Challenger, Alpha One official estimated dry weight 425 lb (same configuration); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
+      "dry_weight_lb": "2026 M 400 146x2.0 Challenger, Alpha One official estimated dry weight 425 lb (same configuration); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
+      "mpg": "No published figure. Derived: between the Rotax 600 EFI (16 mpg) and youth sleds, for a 65 hp single. Trail figure 17 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.6 gal) × estimated 15.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-400-alpha-one",
     "verified": "2026-12-01",
@@ -443,6 +487,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 466,
     "fuel_gal": 10.4,
+    "mpg": 11,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -459,7 +505,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 M 600 Sno Pro 154 (Alpha One, ES) official estimated dry weight 466 lb (same configuration); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test. Trail figure 14 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-600-sno-pro-alpha-one",
     "verified": "2026-12-01",
@@ -482,6 +530,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 457,
     "fuel_gal": 10.4,
+    "mpg": 11,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -498,7 +548,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 M 600 Sno Pro 146 (Alpha One, ES) official estimated dry weight 457 lb (same configuration); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test. Trail figure 14 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-600-sno-pro-alpha-one",
     "verified": "2026-12-01",
@@ -521,6 +573,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 466,
     "fuel_gal": 10.4,
+    "mpg": 11,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -537,7 +591,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 M 600 Sno Pro 154 (Alpha One rear, ES) 466 lb; 2027 twin-rail version on the same chassis/engine/track, rear-suspension weight difference unpublished, taken as equal. Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test. Trail figure 14 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-600-sno-pro",
     "verified": "2026-12-01",
@@ -560,6 +616,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 457,
     "fuel_gal": 10.4,
+    "mpg": 11,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -576,7 +634,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 M 600 Sno Pro 146 (Alpha One rear, ES) 457 lb; 2027 twin-rail version on the same chassis/engine/track, rear-suspension weight difference unpublished, taken as equal. Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test. Trail figure 14 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-600-sno-pro",
     "verified": "2026-12-01",
@@ -599,6 +659,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 438,
     "fuel_gal": 10.4,
+    "mpg": 11,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -615,7 +677,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 M 858 Sno Pro (Alpha One) official range 427-462 lb; 154x3.0 manual interpolated midway between 154x2.6 manual (427) and 165x3.0 manual (449). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-858-sno-pro-alpha-one",
     "verified": "2026-12-01",
@@ -638,6 +702,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 427,
     "fuel_gal": 10.4,
+    "mpg": 11,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -654,7 +720,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 M 858 Sno Pro (Alpha One) official range 427-462 lb across 154/165 in, 2.6/3.0 in lug, manual/ES; lightest config (154x2.6, manual start) taken as the low end, 427 lb. Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-858-sno-pro-alpha-one",
     "verified": "2026-12-01",
@@ -677,6 +745,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 449,
     "fuel_gal": 10.4,
+    "mpg": 9.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -693,7 +763,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 M 858 Sno Pro (Alpha One) official range 427-462 lb; heaviest config (165x3.0 with ES) taken as 462 lb, minus 13 lb for manual start (+13 lb for electric start (Arctic Cat's 2026 ZR 600 R-XC: 468 lb without ES vs 481 lb with ES)). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 9.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-858-sno-pro-alpha-one",
     "verified": "2026-12-01",
@@ -716,6 +788,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 434,
     "fuel_gal": 10.4,
+    "mpg": 11,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -732,7 +806,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 M 858 Sno Pro (Alpha One) 154x2.6 manual 427 lb (low end of 427-462 range) - ~6 lb for 8 in shorter track (2026 ZR 858 Sno Pro 129 vs 137: 463 vs 469) +13 lb for electric start (Arctic Cat's 2026 ZR 600 R-XC: 468 lb without ES vs 481 lb with ES). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-858-sno-pro-alpha-one",
     "verified": "2026-12-01",
@@ -755,6 +831,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 460,
     "fuel_gal": 10.4,
+    "mpg": 11,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -771,7 +849,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 HCR 858 154x2.6 (twin-rail, manual start, same chassis/engine) 460 lb. Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-858-sno-pro",
     "verified": "2026-12-01",
@@ -794,6 +874,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 463,
     "fuel_gal": 10.4,
+    "mpg": 11,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -810,7 +892,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 HCX 858 146x2.6 (twin-rail, manual start, same chassis/engine) 450 lb +13 lb for electric start (Arctic Cat's 2026 ZR 600 R-XC: 468 lb without ES vs 481 lb with ES). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 11 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-858-sno-pro",
     "verified": "2026-12-01",
@@ -833,6 +917,8 @@
     "ski_stance_in": 39.5,
     "dry_weight_lb": 463,
     "fuel_gal": 11.7,
+    "mpg": 15.5,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -849,7 +935,9 @@
     "model_year": 2027,
     "estimated": {
       "hp": "Arctic Cat's 65 hp rating for the same 397cc engine in the Jag 400 (press release)",
-      "dry_weight_lb": "2026 Riot Touring 400 146x1.25 Ripsaw official estimated dry weight 463 lb (renamed Pantera 400 for 2027: same engine, track, stance, fuel); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
+      "dry_weight_lb": "2026 Riot Touring 400 146x1.25 Ripsaw official estimated dry weight 463 lb (renamed Pantera 400 for 2027: same engine, track, stance, fuel); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
+      "mpg": "No published figure. Derived: between the Rotax 600 EFI (16 mpg) and youth sleds, for a 65 hp single. Trail figure 17 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.7 gal) × estimated 15.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/pantera-400",
     "verified": "2026-12-01",
@@ -872,6 +960,8 @@
     "ski_stance_in": 42,
     "dry_weight_lb": 621,
     "fuel_gal": 10.7,
+    "mpg": 13.5,
+    "range_mi": 145,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -888,7 +978,9 @@
     "model_year": 2027,
     "estimated": {
       "hp": "Arctic Cat describes the 7000 engine as '135-class' (official model page)",
-      "dry_weight_lb": "2026 Pantera 7000 146 official estimated dry weight 621 lb (unchanged model); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
+      "dry_weight_lb": "2026 Pantera 7000 146 official estimated dry weight 621 lb (unchanged model); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
+      "mpg": "Motoneiges.ca 2014 XF 7000 season test: 14.3 mpg average over 7,400 km: https://motoneiges.ca/arctic-cat-xf-7000-sno-pro-2014-bilan-de-fin-de-saison/; Snow Goer 2016: 14.3 mpg (same Yamaha engine). Trail figure 14.5 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (10.7 gal) × estimated 13.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/pantera-7000",
     "verified": "2026-12-01",
@@ -911,6 +1003,8 @@
     "ski_stance_in": 42,
     "dry_weight_lb": 675,
     "fuel_gal": 10.7,
+    "mpg": 10.5,
+    "range_mi": 110,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -927,7 +1021,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 Pantera 9000 146 official estimated dry weight 675 lb (unchanged model); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Sibling model: Arctic Cat rates the Thundercat's 998cc turbo at 200 hp (https://powersportsbusiness.com/top-stories/2026/02/26/arctic-cat-reveals-2027-snowmobile-lineup-with-expanded-eps-new-suspension/); Arctic Cat's model copy says the Pantera 9000 has 'the same engine as the ZR Thundercat' (dealer listing: https://www.zeiglermotorsports.com/inventory/v1/Current/Arctic-Cat/Snowmobile/Touring/Pantera-9000)"
+      "hp": "Sibling model: Arctic Cat rates the Thundercat's 998cc turbo at 200 hp (https://powersportsbusiness.com/top-stories/2026/02/26/arctic-cat-reveals-2027-snowmobile-lineup-with-expanded-eps-new-suspension/); Arctic Cat's model copy says the Pantera 9000 has 'the same engine as the ZR Thundercat' (dealer listing: https://www.zeiglermotorsports.com/inventory/v1/Current/Arctic-Cat/Snowmobile/Touring/Pantera-9000)",
+      "mpg": "SnoWest 2016 ZR 9000 season: ~11 mpg: https://snowest.com/2017/01/longterm-test-2016-arctic-cat-zr-9000-limited-129; Sled Magazine Yamaha Sidewinder (same engine), 3,000 mi: 12 mpg. Trail figure 11.5 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (10.7 gal) × estimated 10.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/pantera-9000",
     "verified": "2026-12-01",
@@ -950,6 +1046,8 @@
     "ski_stance_in": 42,
     "dry_weight_lb": 594,
     "fuel_gal": 9.9,
+    "mpg": 10.5,
+    "range_mi": 105,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -965,7 +1063,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "dry_weight_lb": "2026 Riot 9000 ATAC 146x1.35 Cobra, Cross-Action official estimated dry weight 594 lb (same engine/track/suspension, now sold as Thundercat 146); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
+      "dry_weight_lb": "2026 Riot 9000 ATAC 146x1.35 Cobra, Cross-Action official estimated dry weight 594 lb (same engine/track/suspension, now sold as Thundercat 146); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
+      "mpg": "SnoWest 2016 ZR 9000 season: ~11 mpg: https://snowest.com/2017/01/longterm-test-2016-arctic-cat-zr-9000-limited-129; Sled Magazine Yamaha Sidewinder (same engine), 3,000 mi: 12 mpg. Trail figure 11.5 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.9 gal) × estimated 10.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/thundercat",
     "verified": "2026-12-01",
@@ -988,6 +1088,8 @@
     "ski_stance_in": 42,
     "dry_weight_lb": 589,
     "fuel_gal": 9.9,
+    "mpg": 11.5,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1003,7 +1105,9 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "dry_weight_lb": "2026 ZR 9000 Thundercat 137 official estimated dry weight 589 lb (same configuration); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
+      "dry_weight_lb": "2026 ZR 9000 Thundercat 137 official estimated dry weight 589 lb (same configuration); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
+      "mpg": "SnoWest 2016 ZR 9000 season: ~11 mpg: https://snowest.com/2017/01/longterm-test-2016-arctic-cat-zr-9000-limited-129; Sled Magazine Yamaha Sidewinder (same engine), 3,000 mi: 12 mpg.",
+      "range_mi": "Full tank (9.9 gal) × estimated 11.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/thundercat",
     "verified": "2026-12-01",
@@ -1026,6 +1130,8 @@
     "ski_stance_in": null,
     "dry_weight_lb": 200,
     "fuel_gal": 2.1,
+    "mpg": 23,
+    "range_mi": 50,
     "seats": 1,
     "reverse": null,
     "electric_start": true,
@@ -1042,7 +1148,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Snow Goer 2027 Widescape WS 250 first look, spec box 'Dry Weight: 200 lbs' (Apr 16, 2026): https://snowgoer.com/snowmobiles/first-look/2027-arctic-cat-widescape-ws-250/34200/ ; matches Widescape's own WS250 technical sheet, 91 kg (200 lb) dry: https://widescape.ca/wp-content/uploads/2022/06/WS250-Technical-Sheet.pdf",
-      "hp": "Widescape's own WS250 technical sheet (2022, before Arctic Cat bought Widescape), same 242cc engine: 15 kW (20 hp): https://widescape.ca/wp-content/uploads/2022/06/WS250-Technical-Sheet.pdf"
+      "hp": "Widescape's own WS250 technical sheet (2022, before Arctic Cat bought Widescape), same 242cc engine: 15 kW (20 hp): https://widescape.ca/wp-content/uploads/2022/06/WS250-Technical-Sheet.pdf",
+      "mpg": "No published figure. Derived from youth-class small 4-strokes, about 0.5 gal/hr at a ~12 mph average. Trail figure 25 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (2.1 gal) × estimated 23 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/widescape-ws-250",
     "verified": "2026-12-01",
@@ -1065,6 +1173,8 @@
     "ski_stance_in": 37.5,
     "dry_weight_lb": 453,
     "fuel_gal": 11.7,
+    "mpg": 15.5,
+    "range_mi": 180,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1081,7 +1191,9 @@
     "model_year": 2027,
     "estimated": {
       "hp": "Arctic Cat's 65 hp rating for the same 397cc engine in the Jag 400 (press release)",
-      "dry_weight_lb": "Derived: 2026 Norseman 400 146x1.6 Cobra (same mid-size chassis, 397cc engine, track and stance; Xtra-Action rear vs XF's slide-rail) 453 lb. Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
+      "dry_weight_lb": "Derived: 2026 Norseman 400 146x1.6 Cobra (same mid-size chassis, 397cc engine, track and stance; Xtra-Action rear vs XF's slide-rail) 453 lb. Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
+      "mpg": "No published figure. Derived: between the Rotax 600 EFI (16 mpg) and youth sleds, for a 65 hp single. Trail figure 17 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (11.7 gal) × estimated 15.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/xf-400",
     "verified": "2026-12-01",
@@ -1104,6 +1216,8 @@
     "ski_stance_in": 38,
     "dry_weight_lb": 488,
     "fuel_gal": 10.4,
+    "mpg": 13,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1120,7 +1234,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 Riot 600 Sno Pro 146 official estimated dry weight 488 lb (XF replaces the Riot name for 2027); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test. Trail figure 14 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 13 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/xf-600-sno-pro",
     "verified": "2026-12-01",
@@ -1143,6 +1259,8 @@
     "ski_stance_in": 38,
     "dry_weight_lb": 469,
     "fuel_gal": 10.4,
+    "mpg": 12.5,
+    "range_mi": 130,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1159,7 +1277,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 Riot 858 Sno Pro 146 official estimated dry weight 469 lb (XF replaces the Riot name for 2027); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 12.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/xf-858-sno-pro",
     "verified": "2026-12-01",
@@ -1182,6 +1302,8 @@
     "ski_stance_in": 38,
     "dry_weight_lb": 478,
     "fuel_gal": 10.4,
+    "mpg": 12.5,
+    "range_mi": 130,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1198,7 +1320,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 Riot 858 ATAC 146 official estimated dry weight 478 lb (XF replaces the Riot name for 2027); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 12.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/xf-858",
     "verified": "2026-12-01",
@@ -1221,6 +1345,8 @@
     "ski_stance_in": 30.5,
     "dry_weight_lb": 167,
     "fuel_gal": 0.5,
+    "mpg": 25,
+    "range_mi": 10,
     "seats": 1,
     "reverse": null,
     "electric_start": false,
@@ -1237,7 +1363,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 Kitty Cat (ZR 120 page), 123cc, 67x10x0.75 track official estimated dry weight 167 lb (same engine, track, stance and fuel); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "PowerSportsGuide Arctic Cat engine chart lists the 123cc 120-class 4-stroke at 6.5 hp (compiled figure, no primary source cited): https://powersportsguide.com/arctic-cat-snowmobile-horsepower"
+      "hp": "PowerSportsGuide Arctic Cat engine chart lists the 123cc 120-class 4-stroke at 6.5 hp (compiled figure, no primary source cited): https://powersportsguide.com/arctic-cat-snowmobile-horsepower",
+      "mpg": "No published figure for any youth sled. Derived: about 0.4–0.5 gal/hr at a ~12 mph average.",
+      "range_mi": "Full tank (0.5 gal) × estimated 25 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-120",
     "verified": "2026-12-01",
@@ -1260,6 +1388,8 @@
     "ski_stance_in": 29.5,
     "dry_weight_lb": 214,
     "fuel_gal": 2.2,
+    "mpg": 25,
+    "range_mi": 55,
     "seats": 1,
     "reverse": "none",
     "electric_start": true,
@@ -1276,7 +1406,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 ZR 200 official estimated dry weight 214 lb (unchanged model); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "PowerSportsGuide ZR 200 review: 192cc single 'provides about 9 horsepower at 5,400 RPM': https://powersportsguide.com/arctic-cat-zr-200"
+      "hp": "PowerSportsGuide ZR 200 review: 192cc single 'provides about 9 horsepower at 5,400 RPM': https://powersportsguide.com/arctic-cat-zr-200",
+      "mpg": "No published figure for any youth sled. Derived: about 0.4–0.5 gal/hr at a ~12 mph average.",
+      "range_mi": "Full tank (2.2 gal) × estimated 25 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-200",
     "verified": "2026-12-01",
@@ -1299,6 +1431,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 494,
     "fuel_gal": 10.4,
+    "mpg": 14,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1315,7 +1449,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 ZR 600 R-XC 137 with ES 481 lb +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test.",
+      "range_mi": "Full tank (10.4 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600-r-xc-eps",
     "verified": "2026-12-01",
@@ -1338,6 +1474,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 478,
     "fuel_gal": 10.4,
+    "mpg": 14,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1354,7 +1492,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 ZR 600 Sno Pro 129/137 official estimated dry weight 478 lb (one figure published for both tracks); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test.",
+      "range_mi": "Full tank (10.4 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600-sno-pro",
     "verified": "2026-12-01",
@@ -1377,6 +1517,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 491,
     "fuel_gal": 10.4,
+    "mpg": 14,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1393,7 +1535,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 ZR 600 Sno Pro 137 478 lb +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test.",
+      "range_mi": "Full tank (10.4 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600-sno-pro",
     "verified": "2026-12-01",
@@ -1416,6 +1560,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 478,
     "fuel_gal": 10.4,
+    "mpg": 14,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1432,7 +1578,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 ZR 600 Sno Pro 129/137 official estimated dry weight 478 lb (one figure published for both tracks); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test.",
+      "range_mi": "Full tank (10.4 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600-sno-pro",
     "verified": "2026-12-01",
@@ -1455,6 +1603,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 481,
     "fuel_gal": 10.4,
+    "mpg": 14,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1471,7 +1621,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 ZR 600 ATAC 137 official estimated dry weight 481 lb (same configuration); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test.",
+      "range_mi": "Full tank (10.4 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600",
     "verified": "2026-12-01",
@@ -1494,6 +1646,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 494,
     "fuel_gal": 10.4,
+    "mpg": 14,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1510,7 +1664,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 ZR 600 ATAC 137 481 lb +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test.",
+      "range_mi": "Full tank (10.4 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600",
     "verified": "2026-12-01",
@@ -1533,6 +1689,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 478,
     "fuel_gal": 10.4,
+    "mpg": 14,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1549,7 +1707,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 ZR 600 Sno Pro 129 (same Slide-Action rear and 129x1.25 Ripsaw track) 478 lb. Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test.",
+      "range_mi": "Full tank (10.4 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600",
     "verified": "2026-12-01",
@@ -1572,6 +1732,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 491,
     "fuel_gal": 10.4,
+    "mpg": 14,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1588,7 +1750,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 ZR 600 Sno Pro 129 (same Slide-Action rear and 129x1.25 Ripsaw track) 478 lb +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
+      "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141",
+      "mpg": "SnoWest season test, 2014 ZR 6000 El Tigre: 'more than 14 mpg' on trail: https://snowest.com/2014/10/2014-arctic-cat-zr-6000-el-tigre-long-term-test.",
+      "range_mi": "Full tank (10.4 gal) × estimated 14 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600",
     "verified": "2026-12-01",
@@ -1611,6 +1775,8 @@
     "ski_stance_in": 42,
     "dry_weight_lb": 541,
     "fuel_gal": 9.9,
+    "mpg": 14.5,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1627,7 +1793,9 @@
     "model_year": 2027,
     "estimated": {
       "hp": "Arctic Cat describes the 7000 engine as '135-class' (official model page)",
-      "dry_weight_lb": "2026 ZR 7000 137 official estimated dry weight 541 lb (unchanged model); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
+      "dry_weight_lb": "2026 ZR 7000 137 official estimated dry weight 541 lb (unchanged model); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
+      "mpg": "Motoneiges.ca 2014 XF 7000 season test: 14.3 mpg average over 7,400 km: https://motoneiges.ca/arctic-cat-xf-7000-sno-pro-2014-bilan-de-fin-de-saison/; Snow Goer 2016: 14.3 mpg (same Yamaha engine).",
+      "range_mi": "Full tank (9.9 gal) × estimated 14.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-7000",
     "verified": "2026-12-01",
@@ -1650,6 +1818,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 494,
     "fuel_gal": 10.4,
+    "mpg": 13.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1666,7 +1836,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 ZR 858 R-XC 137 (ES) 481 lb +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg.",
+      "range_mi": "Full tank (10.4 gal) × estimated 13.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858-r-xc-eps",
     "verified": "2026-12-01",
@@ -1689,6 +1861,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 482,
     "fuel_gal": 10.4,
+    "mpg": 13.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1705,7 +1879,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 ZR 858 Sno Pro 137 469 lb +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg.",
+      "range_mi": "Full tank (10.4 gal) × estimated 13.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858-sno-pro",
     "verified": "2026-12-01",
@@ -1728,6 +1904,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 469,
     "fuel_gal": 10.4,
+    "mpg": 13.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1744,7 +1922,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 ZR 858 Sno Pro 137 official estimated dry weight 469 lb (same configuration); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg.",
+      "range_mi": "Full tank (10.4 gal) × estimated 13.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858-sno-pro",
     "verified": "2026-12-01",
@@ -1767,6 +1947,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 463,
     "fuel_gal": 10.4,
+    "mpg": 13.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1783,7 +1965,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 ZR 858 Sno Pro 129 official estimated dry weight 463 lb (same configuration); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg.",
+      "range_mi": "Full tank (10.4 gal) × estimated 13.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858-sno-pro",
     "verified": "2026-12-01",
@@ -1806,6 +1990,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 491,
     "fuel_gal": 10.4,
+    "mpg": 12.5,
+    "range_mi": 130,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1822,7 +2008,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 Riot 858 ATAC 146 (Cross-Action rear) 478 lb +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg. Trail figure 13.5 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (10.4 gal) × estimated 12.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858-white-tiger",
     "verified": "2026-12-01",
@@ -1845,6 +2033,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 488,
     "fuel_gal": 10.4,
+    "mpg": 13.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1861,7 +2051,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 ZR 858 ATAC 137 475 lb +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg.",
+      "range_mi": "Full tank (10.4 gal) × estimated 13.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858-white-tiger",
     "verified": "2026-12-01",
@@ -1884,6 +2076,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 475,
     "fuel_gal": 10.4,
+    "mpg": 13.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1900,7 +2094,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "2026 ZR 858 ATAC 137 official estimated dry weight 475 lb (same configuration); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg.",
+      "range_mi": "Full tank (10.4 gal) × estimated 13.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858",
     "verified": "2026-12-01",
@@ -1923,6 +2119,8 @@
     "ski_stance_in": 41.5,
     "dry_weight_lb": 488,
     "fuel_gal": 10.4,
+    "mpg": 13.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1939,7 +2137,9 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Derived: 2026 ZR 858 ATAC 137 475 lb +13 lb for EPS (Arctic Cat publishes no EPS weight; 13-15 lb is the typical add per https://powersportsguide.com/snowmobile-power-steering). Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf",
-      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
+      "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers",
+      "mpg": "SledNH 2025 Catalyst 858, 300 mi: 13–16 mpg, likely ~14: https://slednh.com/pick-the-best-arctic-cat-catalyst-858-vs-600/; owner reports 12–15.5 mpg.",
+      "range_mi": "Full tank (10.4 gal) × estimated 13.5 mpg, rounded to 5 mi"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858",
     "verified": "2026-12-01",

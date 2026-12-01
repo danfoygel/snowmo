@@ -16,6 +16,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 484,
     "fuel_gal": 9.5,
+    "mpg": 18,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -33,7 +35,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. 20th Anniversary Circuit Yellow only. Manual start. RipSaw II 2-ply track. 10.25\" touchscreen optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-xrs-comp-850-turbo-r-137",
@@ -52,6 +57,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 520,
     "fuel_gal": 9.5,
+    "mpg": 13,
+    "range_mi": 125,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -69,7 +76,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. Price is Black; 20th Anniversary yellow +$400 US. SHOT battery-less electric start. Ice Ripper XT 1.5 in. track optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/.",
+      "range_mi": "Full tank (9.5 gal) × estimated 13 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-xrs-600rr-129",
@@ -88,6 +98,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 485,
     "fuel_gal": 9.5,
+    "mpg": 18,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -105,7 +117,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper XT and Smart-Shox optional. 10.25\" touchscreen optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-xrs-600rr-137",
@@ -124,6 +139,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 488,
     "fuel_gal": 9.5,
+    "mpg": 18,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -141,7 +158,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper XT and Smart-Shox optional. 10.25\" touchscreen optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-xrs-850-129",
@@ -160,6 +180,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 495,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -177,7 +199,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper XT and Smart-Shox optional. 10.25\" touchscreen optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-xrs-850-137",
@@ -196,6 +221,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 504,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -213,7 +240,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper XT and Smart-Shox optional. 10.25\" touchscreen optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-x-600rr-129",
@@ -232,6 +262,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 483,
     "fuel_gal": 9.5,
+    "mpg": 18,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -249,7 +281,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper options available. 10.25\" touchscreen optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-x-600rr-137",
@@ -268,6 +303,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 487,
     "fuel_gal": 9.5,
+    "mpg": 18,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -285,7 +322,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper options available. 10.25\" touchscreen optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-x-850-129",
@@ -304,6 +344,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 492,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -321,7 +363,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper options available. 10.25\" touchscreen optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-x-850-137",
@@ -340,6 +385,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 496,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -357,7 +404,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper options available. 10.25\" touchscreen optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-adrenaline-blizzard-600rr-129",
@@ -376,6 +426,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 482,
     "fuel_gal": 9.5,
+    "mpg": 18,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -393,7 +445,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Studded track: Ice Ripper XT (129) / Silent Ice Ripper (137).",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-adrenaline-blizzard-600rr-137",
@@ -412,6 +467,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 487,
     "fuel_gal": 9.5,
+    "mpg": 18,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -429,7 +486,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Studded track: Ice Ripper XT (129) / Silent Ice Ripper (137).",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-adrenaline-blizzard-850-129",
@@ -448,6 +508,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 491,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -465,7 +527,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Studded track: Ice Ripper XT (129) / Silent Ice Ripper (137).",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-adrenaline-blizzard-850-137",
@@ -484,6 +549,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 497,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -501,7 +568,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Studded track: Ice Ripper XT (129) / Silent Ice Ripper (137).",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-adrenaline-600rr-129",
@@ -520,6 +590,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 479,
     "fuel_gal": 9.5,
+    "mpg": 18,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -537,7 +609,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Price is Black; Arctic Desert +$300 US.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-adrenaline-600rr-137",
@@ -556,6 +631,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 483,
     "fuel_gal": 9.5,
+    "mpg": 18,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -573,7 +650,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Price is Black; Arctic Desert +$300 US.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-adrenaline-850-129",
@@ -592,6 +672,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 489,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -609,7 +691,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Price is Black; Arctic Desert +$300 US.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-adrenaline-850-137",
@@ -628,6 +713,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 493,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -645,7 +732,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": "Price is Black; Arctic Desert +$300 US.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-sport-600-efi-129",
@@ -664,6 +754,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 436,
     "fuel_gal": 9.5,
+    "mpg": 16,
+    "range_mi": 150,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -681,7 +773,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": null,
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg).",
+      "range_mi": "Full tank (9.5 gal) × estimated 16 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-sport-600-efi-137",
@@ -700,6 +795,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 439,
     "fuel_gal": 9.5,
+    "mpg": 16,
+    "range_mi": 150,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -717,7 +814,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz.html",
     "verified": "2026-12-01",
     "notes": null,
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg).",
+      "range_mi": "Full tank (9.5 gal) × estimated 16 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-renegade-xrs-900-ace-turbo-r-137",
@@ -736,6 +836,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 540,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -753,7 +855,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/renegade.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. Electro-mechanical (push-button) reverse. Price is Black; 20th Anniversary yellow +$400 US. Ice Ripper XT, Smart-Shox and 10.25\" touchscreen optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test.",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-renegade-x-900-ace-turbo-137",
@@ -772,6 +877,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 525,
     "fuel_gal": 9.5,
+    "mpg": 17,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -789,7 +896,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/renegade.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. Electro-mechanical (push-button) reverse. Price is Black; Orange Crush +$300 US. 10.25\" touchscreen optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO).",
+      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-renegade-x-900-ace-turbo-r-137",
@@ -808,6 +918,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 529,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -825,7 +937,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/renegade.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. Electro-mechanical (push-button) reverse. Price is Black; Orange Crush +$300 US. 10.25\" touchscreen optional.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test.",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-renegade-adrenaline-enduro-600rr-137",
@@ -844,6 +959,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 505,
     "fuel_gal": 9.5,
+    "mpg": 18,
+    "range_mi": 170,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -861,7 +978,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/renegade.html",
     "verified": "2026-12-01",
     "notes": "Ice Ripper XT studded track; ACS air rear shock.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-renegade-adrenaline-enduro-850-137",
@@ -880,6 +1000,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 514,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -897,7 +1019,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/renegade.html",
     "verified": "2026-12-01",
     "notes": "Ice Ripper XT studded track; ACS air rear shock.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-renegade-adrenaline-enduro-900-ace-137",
@@ -916,6 +1041,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 529,
     "fuel_gal": 9.5,
+    "mpg": 19,
+    "range_mi": 180,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -933,7 +1060,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/renegade.html",
     "verified": "2026-12-01",
     "notes": "Electro-mechanical (push-button) reverse. Ice Ripper XT studded track; ACS air rear shock.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO).",
+      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-renegade-adrenaline-enduro-900-ace-turbo-137",
@@ -952,6 +1082,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 555,
     "fuel_gal": 9.5,
+    "mpg": 17,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -969,7 +1101,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/renegade.html",
     "verified": "2026-12-01",
     "notes": "Electro-mechanical (push-button) reverse. Ice Ripper XT studded track; ACS air rear shock.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO).",
+      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-renegade-adrenaline-enduro-900-ace-turbo-r-137",
@@ -988,6 +1123,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 559,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1005,7 +1142,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/renegade.html",
     "verified": "2026-12-01",
     "notes": "Electro-mechanical (push-button) reverse. Ice Ripper XT studded track; ACS air rear shock.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test.",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-renegade-adrenaline-900-ace-137",
@@ -1024,6 +1164,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 500,
     "fuel_gal": 9.5,
+    "mpg": 19,
+    "range_mi": 180,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1041,7 +1183,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/renegade.html",
     "verified": "2026-12-01",
     "notes": "Price is Black; Arctic Desert +$300 US.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO).",
+      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-renegade-adrenaline-900-ace-turbo-137",
@@ -1060,6 +1205,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 526,
     "fuel_gal": 9.5,
+    "mpg": 17,
+    "range_mi": 160,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1077,7 +1224,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/renegade.html",
     "verified": "2026-12-01",
     "notes": "Price is Black; Arctic Desert +$300 US.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO).",
+      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-renegade-adrenaline-900-ace-turbo-r-137",
@@ -1096,6 +1246,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 529,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1113,7 +1265,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/renegade.html",
     "verified": "2026-12-01",
     "notes": "Electro-mechanical (push-button) reverse. Price is Black; Arctic Desert +$300 US.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test.",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-renegade-sport-600-ace-137",
@@ -1132,6 +1287,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 466,
     "fuel_gal": 9.5,
+    "mpg": 23,
+    "range_mi": 220,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1149,7 +1306,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/renegade.html",
     "verified": "2026-12-01",
     "notes": null,
-    "estimated": {}
+    "estimated": {
+      "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html.",
+      "range_mi": "Full tank (9.5 gal) × estimated 23 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-xrs-850-146-39in",
@@ -1168,6 +1328,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 473,
     "fuel_gal": 9.5,
+    "mpg": 14,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1185,7 +1347,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. 10.25\" touchscreen optional. Dry weight published per engine/length, not per ski stance. Price is Black; 20th Anniversary yellow +$400 US.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-xrs-850-146-43in",
@@ -1204,6 +1369,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 473,
     "fuel_gal": 9.5,
+    "mpg": 14,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1221,7 +1388,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. 10.25\" touchscreen optional. Dry weight published per engine/length, not per ski stance. Price is Black; 20th Anniversary yellow +$400 US.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-xrs-850-154-39in",
@@ -1240,6 +1410,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 480,
     "fuel_gal": 9.5,
+    "mpg": 14,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1257,7 +1429,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. 154 in. requires the 10.25 in. touchscreen. PowderMax II 2.5 in. lug optional. Dry weight published per engine/length, not per ski stance. Price is Black; 20th Anniversary yellow +$400 US.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-xrs-850-turbo-r-146-39in",
@@ -1276,6 +1451,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 498,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1293,7 +1470,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. SHOT battery-less electric start. Dry weight published per engine/length, not per ski stance. Price is Black; 20th Anniversary yellow +$400 US.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-xrs-850-turbo-r-146-43in",
@@ -1312,6 +1492,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 498,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1329,7 +1511,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. SHOT battery-less electric start. Dry weight published per engine/length, not per ski stance. Price is Black; 20th Anniversary yellow +$400 US.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-x-850-146-39in",
@@ -1348,6 +1533,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 462,
     "fuel_gal": 9.5,
+    "mpg": 14,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1365,7 +1552,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. Price is Black; Orange Crush +$300 US. 10.25\" touchscreen optional. Dry weight published per engine/length, not per ski stance.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-x-850-146-43in",
@@ -1384,6 +1574,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 462,
     "fuel_gal": 9.5,
+    "mpg": 14,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1401,7 +1593,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Spring pre-order only. Price is Black; Orange Crush +$300 US. 10.25\" touchscreen optional. Dry weight published per engine/length, not per ski stance.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-adrenaline-600rr-146-39in",
@@ -1420,6 +1615,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 466,
     "fuel_gal": 9.5,
+    "mpg": 16.5,
+    "range_mi": 155,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1437,7 +1634,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Price is Black; Arctic Desert +$300 US. Dry weight published per engine/length, not per ski stance.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 16.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-adrenaline-600rr-146-43in",
@@ -1456,6 +1656,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 466,
     "fuel_gal": 9.5,
+    "mpg": 16.5,
+    "range_mi": 155,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1473,7 +1675,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Price is Black; Arctic Desert +$300 US. Dry weight published per engine/length, not per ski stance.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 16.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-adrenaline-850-146-39in",
@@ -1492,6 +1697,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 475,
     "fuel_gal": 9.5,
+    "mpg": 14,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1509,7 +1716,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Price is Black; Arctic Desert +$300 US. Dry weight published per engine/length, not per ski stance.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-adrenaline-850-146-43in",
@@ -1528,6 +1738,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 475,
     "fuel_gal": 9.5,
+    "mpg": 14,
+    "range_mi": 135,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1545,7 +1757,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Price is Black; Arctic Desert +$300 US. Dry weight published per engine/length, not per ski stance.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-sport-600-efi-146-39in",
@@ -1564,6 +1779,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 445,
     "fuel_gal": 9.5,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1581,7 +1798,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Dry weight published per engine/length, not per ski stance.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-backcountry-sport-600-efi-146-43in",
@@ -1600,6 +1820,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 445,
     "fuel_gal": 9.5,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1617,7 +1839,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/backcountry.html",
     "verified": "2026-12-01",
     "notes": "Dry weight published per engine/length, not per ski stance.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-grand-touring-le-platinum-900-ace-137",
@@ -1636,6 +1861,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 589,
     "fuel_gal": 9.5,
+    "mpg": 19,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -1653,7 +1880,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/grand-touring.html",
     "verified": "2026-12-01",
     "notes": "Electro-mechanical (push-button) reverse. Silent Ice Ripper studded track; ACS air rear suspension.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO).",
+      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-grand-touring-le-platinum-900-ace-turbo-137",
@@ -1672,6 +1902,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 615,
     "fuel_gal": 9.5,
+    "mpg": 17,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -1689,7 +1921,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/grand-touring.html",
     "verified": "2026-12-01",
     "notes": "Electro-mechanical (push-button) reverse. Silent Ice Ripper studded track; ACS air rear suspension.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO).",
+      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-grand-touring-le-platinum-900-ace-turbo-r-137",
@@ -1708,6 +1943,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 619,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -1725,7 +1962,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/grand-touring.html",
     "verified": "2026-12-01",
     "notes": "Electro-mechanical (push-button) reverse. Silent Ice Ripper studded track; ACS air rear suspension.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test.",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-grand-touring-le-900-ace-137",
@@ -1744,6 +1984,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 576,
     "fuel_gal": 9.5,
+    "mpg": 19,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -1761,7 +2003,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/grand-touring.html",
     "verified": "2026-12-01",
     "notes": "Electro-mechanical (push-button) reverse. ACS air rear suspension. Track: spec sheet says Silent Ice Ripper, configurator says Silent RipSaw.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO).",
+      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-grand-touring-le-900-ace-turbo-137",
@@ -1780,6 +2025,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 602,
     "fuel_gal": 9.5,
+    "mpg": 17,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -1797,7 +2044,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/grand-touring.html",
     "verified": "2026-12-01",
     "notes": "Electro-mechanical (push-button) reverse. ACS air rear suspension. Track: spec sheet says Silent Ice Ripper, configurator says Silent RipSaw.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO).",
+      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-grand-touring-le-900-ace-turbo-r-137",
@@ -1816,6 +2066,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 606,
     "fuel_gal": 9.5,
+    "mpg": 15,
+    "range_mi": 140,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -1833,7 +2085,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/grand-touring.html",
     "verified": "2026-12-01",
     "notes": "Electro-mechanical (push-button) reverse. ACS air rear suspension. Track: spec sheet says Silent Ice Ripper, configurator says Silent RipSaw.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test.",
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-grand-touring-sport-600-ace-137",
@@ -1852,6 +2107,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 510,
     "fuel_gal": 9.5,
+    "mpg": 23,
+    "range_mi": 220,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1869,7 +2126,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/grand-touring.html",
     "verified": "2026-12-01",
     "notes": "Silent RipSaw track.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html.",
+      "range_mi": "Full tank (9.5 gal) × estimated 23 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-grand-touring-sport-900-ace-137",
@@ -1888,6 +2148,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 534,
     "fuel_gal": 9.5,
+    "mpg": 19,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1905,7 +2167,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/grand-touring.html",
     "verified": "2026-12-01",
     "notes": "Silent RipSaw track.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO).",
+      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-grand-touring-electric-epower-120",
@@ -1924,6 +2189,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 539,
     "fuel_gal": null,
+    "mpg": null,
+    "range_mi": 31,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1962,6 +2229,8 @@
     "ski_stance_in": 32,
     "dry_weight_lb": 434,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1979,7 +2248,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "Sea-level calibration, PowderMax Light 2.5 track. E-TEC SHOT push-button starter.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-expert-850-154-3in",
@@ -1998,6 +2270,8 @@
     "ski_stance_in": 32,
     "dry_weight_lb": 434,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2016,7 +2290,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "High-altitude calibration, PowderMax X-Light 3.0 track. E-TEC SHOT push-button starter. EUR is the Summit Expert package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-expert-850t-154",
@@ -2035,6 +2312,8 @@
     "ski_stance_in": 32,
     "dry_weight_lb": 456,
     "fuel_gal": 9.5,
+    "mpg": 10.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2053,7 +2332,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "High-altitude calibration, PowderMax X-Light 3.0 track. E-TEC SHOT push-button starter. EUR is the Summit Expert package from-price on BRP's Finnish site; EU-spec equipment may differ. 180 hp is BRP's rating up to 8,000 ft.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-expert-850t-165",
@@ -2072,6 +2354,8 @@
     "ski_stance_in": 32,
     "dry_weight_lb": 460,
     "fuel_gal": 9.5,
+    "mpg": 9,
+    "range_mi": 85,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2090,7 +2374,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "High-altitude calibration, PowderMax X-Light 3.0 track. E-TEC SHOT push-button starter. EUR is the Summit Expert package from-price on BRP's Finnish site; EU-spec equipment may differ. 180 hp is BRP's rating up to 8,000 ft.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 9 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-x-850-154-3in",
@@ -2109,6 +2396,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 428,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -2127,7 +2416,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "High-altitude calibration, PowderMax Ultra-Light 3.0 FlexEdge track. Manual start standard; E-TEC SHOT starter optional (+$600 US). Ski stance adjustable. EUR is the Summit X package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-x-850-154-2-5in",
@@ -2146,6 +2438,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 428,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2163,7 +2457,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "Sea-level calibration, PowderMax Light 2.5 FlexEdge track; offered with E-TEC SHOT starter. Ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-x-850-165",
@@ -2182,6 +2479,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 435,
     "fuel_gal": 9.5,
+    "mpg": 10.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2199,7 +2498,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "High-altitude calibration, PowderMax X-Light 3.0 FlexEdge track; E-TEC SHOT starter. Ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-x-850t-154",
@@ -2218,6 +2520,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 449,
     "fuel_gal": 9.5,
+    "mpg": 10.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2236,7 +2540,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "PowderMax Ultra-Light 3.0 FlexEdge track; E-TEC SHOT starter. Ski stance adjustable. EUR is the Summit X package from-price on BRP's Finnish site; EU-spec equipment may differ. 180 hp is BRP's rating up to 8,000 ft.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-x-850t-165",
@@ -2255,6 +2562,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 454,
     "fuel_gal": 9.5,
+    "mpg": 9,
+    "range_mi": 85,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2272,7 +2581,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "PowderMax X-Light 3.0 FlexEdge track; E-TEC SHOT starter. Ski stance adjustable. 180 hp is BRP's rating up to 8,000 ft.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 9 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-edge-850-154-2-5in",
@@ -2291,6 +2603,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 441,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2308,7 +2622,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "PowderMax Light 2.5 track; E-TEC SHOT starter; ski stance adjustable. Spec sheet gives one 154 in. dry weight for both lug options.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-edge-850-154-3in",
@@ -2327,6 +2644,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 441,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2344,7 +2663,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "PowderMax X-Light 3.0 track; E-TEC SHOT starter; ski stance adjustable. Spec sheet gives one 154 in. dry weight for both lug options.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-edge-850-165",
@@ -2363,6 +2685,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 446,
     "fuel_gal": 9.5,
+    "mpg": 10.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2380,7 +2704,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "PowderMax X-Light 3.0 track; E-TEC SHOT starter; ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-edge-850t-154",
@@ -2399,6 +2726,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 463,
     "fuel_gal": 9.5,
+    "mpg": 10.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2416,7 +2745,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "PowderMax X-Light 3.0 track; E-TEC SHOT starter; ski stance adjustable. 180 hp is BRP's rating up to 8,000 ft.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-edge-850t-165",
@@ -2435,6 +2767,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 468,
     "fuel_gal": 9.5,
+    "mpg": 9,
+    "range_mi": 85,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2452,7 +2786,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "PowderMax X-Light 3.0 track; E-TEC SHOT starter; ski stance adjustable. 180 hp is BRP's rating up to 8,000 ft.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 9 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-adrenaline-600rr-154",
@@ -2471,6 +2808,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 433,
     "fuel_gal": 9.5,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2490,7 +2829,9 @@
     "verified": "2026-12-01",
     "notes": "PowderMax Light 2.5 FlexEdge track; electric starter (E-TEC SHOT optional). Ski stance adjustable; BRP's spec sheet says 34 in. but its Build & Price tool shows 36 in. EUR is the Summit Adrenaline package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
-      "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)"
+      "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)",
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
     }
   },
   {
@@ -2510,6 +2851,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 448,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2529,7 +2872,9 @@
     "verified": "2026-12-01",
     "notes": "PowderMax 2.5 FlexEdge track; E-TEC SHOT starter. Ski stance adjustable; BRP's spec sheet says 34 in. but its Build & Price tool shows 36 in. EUR is the Summit Adrenaline package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
-      "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)"
+      "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)",
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
     }
   },
   {
@@ -2549,6 +2894,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 439,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2567,7 +2914,9 @@
     "verified": "2026-12-01",
     "notes": "PowderMax Light 2.5 FlexEdge track; electric starter. Ski stance adjustable; BRP's spec sheet says 34 in. but its Build & Price tool shows 36 in.",
     "estimated": {
-      "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)"
+      "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)",
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
     }
   },
   {
@@ -2587,6 +2936,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 439,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2605,7 +2956,9 @@
     "verified": "2026-12-01",
     "notes": "PowderMax Ultra-Light 3.0 FlexEdge track; E-TEC SHOT starter. Ski stance adjustable; BRP's spec sheet says 34 in. but its Build & Price tool shows 36 in.",
     "estimated": {
-      "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)"
+      "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)",
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
     }
   },
   {
@@ -2625,6 +2978,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 444,
     "fuel_gal": 9.5,
+    "mpg": 10.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2643,7 +2998,9 @@
     "verified": "2026-12-01",
     "notes": "PowderMax X-Light 3.0 FlexEdge track; E-TEC SHOT starter. Ski stance adjustable; BRP's spec sheet says 34 in. but its Build & Price tool shows 36 in.",
     "estimated": {
-      "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)"
+      "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)",
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
     }
   },
   {
@@ -2663,6 +3020,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 439,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2680,7 +3039,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "Hill Climb Edition. PowderMax X-Light 3.0 full-rod track; E-TEC SHOT starter; ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-hce-850t-154",
@@ -2699,6 +3061,8 @@
     "ski_stance_in": 36,
     "dry_weight_lb": 461,
     "fuel_gal": 9.5,
+    "mpg": 10.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2716,7 +3080,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit.html",
     "verified": "2026-12-01",
     "notes": "Hill Climb Edition. PowderMax X-Light 3.0 full-rod track; E-TEC SHOT starter; ski stance adjustable. 180 hp is BRP's rating up to 8,000 ft.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-freeride-850-146",
@@ -2735,6 +3102,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 443,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2753,7 +3122,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/freeride.html",
     "verified": "2026-12-01",
     "notes": "Sea-level calibration, PowderMax 2.5 track. E-TEC SHOT starter; ski stance adjustable. EUR is the Freeride package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-freeride-850-147",
@@ -2772,6 +3144,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 434,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2789,7 +3163,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/freeride.html",
     "verified": "2026-12-01",
     "notes": "High-altitude calibration, PowderMax X-Light 3.0 track. E-TEC SHOT starter; ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-freeride-850-154-2-5in",
@@ -2808,6 +3185,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 439,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2825,7 +3204,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/freeride.html",
     "verified": "2026-12-01",
     "notes": "Sea-level calibration, PowderMax 2.5 track. E-TEC SHOT starter; ski stance adjustable. Spec sheet gives a single 154 in. dry weight for both lug options.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-freeride-850-154-3in",
@@ -2844,6 +3226,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 439,
     "fuel_gal": 9.5,
+    "mpg": 12,
+    "range_mi": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2862,7 +3246,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/freeride.html",
     "verified": "2026-12-01",
     "notes": "High-altitude calibration, PowderMax X-Light 3.0 track. E-TEC SHOT starter; ski stance adjustable. Spec sheet gives a single 154 in. dry weight for both lug options. EUR is the Freeride package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-freeride-850t-147",
@@ -2881,6 +3268,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 456,
     "fuel_gal": 9.5,
+    "mpg": 10.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2899,7 +3288,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/freeride.html",
     "verified": "2026-12-01",
     "notes": "PowderMax X-Light 3.0 track. E-TEC SHOT starter; ski stance adjustable. EUR is the Freeride package from-price on BRP's Finnish site; EU-spec equipment may differ. 180 hp is BRP's rating up to 8,000 ft.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-freeride-850t-154",
@@ -2918,6 +3310,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 461,
     "fuel_gal": 9.5,
+    "mpg": 10.5,
+    "range_mi": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2936,7 +3330,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/freeride.html",
     "verified": "2026-12-01",
     "notes": "PowderMax X-Light 3.0 track. E-TEC SHOT starter; ski stance adjustable. EUR is the Freeride package from-price on BRP's Finnish site; EU-spec equipment may differ. 180 hp is BRP's rating up to 8,000 ft.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-neo-plus-600efi85-146",
@@ -2955,6 +3352,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 429,
     "fuel_gal": 9.5,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2973,7 +3372,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit-neo.html",
     "verified": "2026-12-01",
     "notes": "Mid-sized/entry deep-snow sled. Hurricane FlexEdge track; ski stance adjustable. EUR is the Summit Neo+ package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-summit-neo-600efi55-146",
@@ -2992,6 +3394,8 @@
     "ski_stance_in": 34,
     "dry_weight_lb": 426,
     "fuel_gal": 9.5,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3009,7 +3413,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/deep-snow/summit-neo.html",
     "verified": "2026-12-01",
     "notes": "Mid-sized/entry deep-snow sled with 55 hp detuned engine. Cobra FlexEdge track; ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-neo-plus-600efi55-120",
@@ -3028,6 +3435,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 423,
     "fuel_gal": 9.5,
+    "mpg": 16,
+    "range_mi": 150,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3046,7 +3455,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/trail/mxz-neo.html",
     "verified": "2026-12-01",
     "notes": "Mid-sized/entry trail sled with 55 hp detuned engine. RipSaw track; ski stance adjustable. EUR is the MXZ Neo+ package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg).",
+      "range_mi": "Full tank (9.5 gal) × estimated 16 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-mxz-200-200-93",
@@ -3065,6 +3477,8 @@
     "ski_stance_in": 30.5,
     "dry_weight_lb": 217,
     "fuel_gal": 2.2,
+    "mpg": 25,
+    "range_mi": 55,
     "seats": 1,
     "reverse": null,
     "electric_start": true,
@@ -3083,7 +3497,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/youth/mxz-200.html",
     "verified": "2026-12-01",
     "notes": "Youth sled, air-cooled 192 cc 4-stroke, CVT. Cobra track; adjustable ski stance; safety tether. Reverse not listed in specs. EUR is the MXZ 200 package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "No published figure for any youth sled. Derived: about 0.4–0.5 gal/hr at a ~12 mph average.",
+      "range_mi": "Full tank (2.2 gal) × estimated 25 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-se-900ace-154-1-5in",
@@ -3102,6 +3519,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 656,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3119,7 +3538,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Crosscut 1.5 track (Ice Crosscut 1.5 studded track also offered). 2-up WideTrack seat; electro-mechanical reverse; ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-se-900ace-154-1-8in",
@@ -3138,6 +3560,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 656,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3155,7 +3579,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Silent Cobra WT 1.8 track. 2-up WideTrack seat; electro-mechanical reverse; ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-se-900acet-154-1-5in",
@@ -3174,6 +3601,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 682,
     "fuel_gal": 11.1,
+    "mpg": 14.5,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3191,7 +3620,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Crosscut 1.5 track (Ice Crosscut 1.5 studded track also offered). 2-up WideTrack seat; electro-mechanical reverse; ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-se-900acet-154-1-8in",
@@ -3210,6 +3642,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 682,
     "fuel_gal": 11.1,
+    "mpg": 14.5,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3227,7 +3661,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Silent Cobra WT 1.8 track. 2-up WideTrack seat; electro-mechanical reverse; ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-se-900acetr-154-1-5in",
@@ -3246,6 +3683,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 686,
     "fuel_gal": 11.1,
+    "mpg": 13,
+    "range_mi": 145,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3264,7 +3703,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Crosscut 1.5 track (Ice Crosscut 1.5 studded track also offered). 2-up WideTrack seat; electro-mechanical reverse; ski stance adjustable. EUR is the Expedition SE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-se-900acetr-154-1-8in",
@@ -3283,6 +3725,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 686,
     "fuel_gal": 11.1,
+    "mpg": 13,
+    "range_mi": 145,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3301,7 +3745,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Silent Cobra WT 1.8 track. 2-up WideTrack seat; electro-mechanical reverse; ski stance adjustable. EUR is the Expedition SE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-xtreme-850-154",
@@ -3320,6 +3767,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 590,
     "fuel_gal": 11.1,
+    "mpg": 13,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3338,7 +3787,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Cobra WT 1.8 track; 1-up WideTrack seat; electric starter; ski stance adjustable. EUR is the Expedition Xtreme package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-xtreme-900acetr-154",
@@ -3357,6 +3809,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 621,
     "fuel_gal": 11.1,
+    "mpg": 13,
+    "range_mi": 145,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3375,7 +3829,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Cobra WT 1.8 track; 1-up WideTrack seat; electro-mechanical reverse; ski stance adjustable. EUR is the Expedition Xtreme package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-le-900ace-154-16in",
@@ -3394,6 +3851,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 552,
     "fuel_gal": 9.5,
+    "mpg": 17.5,
+    "range_mi": 165,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3412,7 +3871,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "PowderMax 2.0 track; trail-wide 2-up seat; electro-mechanical reverse. Ski stance adjustable. EUR is the Expedition LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 17.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-le-900ace-154-20in",
@@ -3431,6 +3893,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 643,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3449,7 +3913,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Crosscut 1.5 track; WideTrack 2-up seat; electro-mechanical reverse. Ski stance adjustable. EUR is the Expedition LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-le-900ace-154-24in",
@@ -3468,6 +3935,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 669,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3486,7 +3955,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Silent Cobra SWT 1.5 track; WideTrack 2-up seat; electro-mechanical reverse. Ski stance adjustable. EUR is the Expedition LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 24\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-le-600rr-154-16in",
@@ -3505,6 +3977,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 528,
     "fuel_gal": 9.5,
+    "mpg": 16.5,
+    "range_mi": 155,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3522,7 +3996,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "PowderMax 2.0 track; trail-wide 2-up seat. Ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 16.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-le-600rr-154-20in",
@@ -3541,6 +4018,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 619,
     "fuel_gal": 11.1,
+    "mpg": 15.5,
+    "range_mi": 170,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3558,7 +4037,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Crosscut 1.5 track; WideTrack 2-up seat. Ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-le-600rr-154-24in",
@@ -3577,6 +4059,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 643,
     "fuel_gal": 11.1,
+    "mpg": 15.5,
+    "range_mi": 170,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3594,7 +4078,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Silent Cobra SWT 1.5 track; WideTrack 2-up seat. Ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.85 for 24\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-le-900acet-154-20in",
@@ -3613,6 +4100,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 669,
     "fuel_gal": 11.1,
+    "mpg": 14.5,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3631,7 +4120,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Crosscut 1.5 track; WideTrack 2-up seat; electro-mechanical reverse. Ski stance adjustable. EUR is the Expedition LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-le-900acet-154-24in",
@@ -3650,6 +4142,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 695,
     "fuel_gal": 11.1,
+    "mpg": 14.5,
+    "range_mi": 160,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3668,7 +4162,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Silent Cobra SWT 1.5 track; WideTrack 2-up seat; electro-mechanical reverse. Ski stance adjustable. EUR is the Expedition LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 24\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-le-900acetr-154-20in",
@@ -3687,6 +4184,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 673,
     "fuel_gal": 11.1,
+    "mpg": 13,
+    "range_mi": 145,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3704,7 +4203,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Crosscut 1.5 track; WideTrack 2-up seat; electro-mechanical reverse. Ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-le-900acetr-154-24in",
@@ -3723,6 +4225,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 699,
     "fuel_gal": 11.1,
+    "mpg": 13,
+    "range_mi": 145,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3740,7 +4244,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Silent Cobra SWT 1.5 track; WideTrack 2-up seat; electro-mechanical reverse. Ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 24\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-sport-600efi85-154",
@@ -3759,6 +4266,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 504,
     "fuel_gal": 9.5,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3776,7 +4285,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Charger 1.5 track; trail-wide 2-up seat; ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-sport-600ace-154",
@@ -3795,6 +4307,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 527,
     "fuel_gal": 9.5,
+    "mpg": 21,
+    "range_mi": 200,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -3812,7 +4326,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Charger 1.5 track; trail-wide 2-up seat; ski stance adjustable.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 21 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-sport-900ace-154",
@@ -3831,6 +4348,8 @@
     "ski_stance_in": 39,
     "dry_weight_lb": 549,
     "fuel_gal": 9.5,
+    "mpg": 17.5,
+    "range_mi": 165,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -3849,7 +4368,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/crossover/expedition.html",
     "verified": "2026-12-01",
     "notes": "Charger 1.5 track; trail-wide 2-up seat; ski stance adjustable. EUR is the Expedition Sport package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 17.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-expedition-electric-electric-137",
@@ -3868,6 +4390,8 @@
     "ski_stance_in": 43,
     "dry_weight_lb": 526,
     "fuel_gal": null,
+    "mpg": null,
+    "range_mi": 19,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -3906,6 +4430,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 671,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3923,7 +4449,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/skandic.html",
     "verified": "2026-12-01",
     "notes": "Cobra WT 1.8 track; 2-up WideTrack seat; electro-mechanical reverse.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-skandic-se-900ace-154-20in-ice",
@@ -3942,6 +4471,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 671,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3959,7 +4490,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/skandic.html",
     "verified": "2026-12-01",
     "notes": "Ice Crosscut 1.5 studded track; 2-up WideTrack seat; electro-mechanical reverse.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-skandic-se-900ace-154-24in",
@@ -3978,6 +4512,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 691,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3995,7 +4531,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/skandic.html",
     "verified": "2026-12-01",
     "notes": "Silent Cobra SWT 1.5 track (Silent Ice Cobra SWT 1.5 also offered); 2-up WideTrack seat; electro-mechanical reverse.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 24\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-skandic-le-600efi85-154-20in",
@@ -4014,6 +4553,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 595,
     "fuel_gal": 11.1,
+    "mpg": 13.5,
+    "range_mi": 150,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4031,7 +4572,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/skandic.html",
     "verified": "2026-12-01",
     "notes": "Crosscut 1.5 track; 2-up WideTrack seat.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-skandic-le-600ace-154-20in",
@@ -4050,6 +4594,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 619,
     "fuel_gal": 11.1,
+    "mpg": 19.5,
+    "range_mi": 215,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4067,7 +4613,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/skandic.html",
     "verified": "2026-12-01",
     "notes": "Crosscut 1.5 track; 2-up WideTrack seat; electro-mechanical reverse.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 19.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-skandic-le-900ace-154-20in",
@@ -4086,6 +4635,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 641,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4104,7 +4655,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/skandic.html",
     "verified": "2026-12-01",
     "notes": "Crosscut 1.5 track; 2-up WideTrack seat; electro-mechanical reverse. EUR is the Skandic LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-skandic-le-900ace-154-24in",
@@ -4123,6 +4677,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 662,
     "fuel_gal": 11.1,
+    "mpg": 16,
+    "range_mi": 180,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4141,7 +4697,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/skandic.html",
     "verified": "2026-12-01",
     "notes": "Silent Cobra SWT 1.5 track; 2-up WideTrack seat; electro-mechanical reverse. EUR is the Skandic LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 24\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-skandic-le-600rr-154-20in",
@@ -4160,6 +4719,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 617,
     "fuel_gal": 11.1,
+    "mpg": 15.5,
+    "range_mi": 170,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4177,7 +4738,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/skandic.html",
     "verified": "2026-12-01",
     "notes": "Crosscut 1.5 track; 2-up WideTrack seat.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-skandic-le-600rr-154-24in",
@@ -4196,6 +4760,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 638,
     "fuel_gal": 11.1,
+    "mpg": 15.5,
+    "range_mi": 170,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4213,7 +4779,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/skandic.html",
     "verified": "2026-12-01",
     "notes": "Silent Cobra SWT 1.5 track; 2-up WideTrack seat.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.85 for 24\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-skandic-sport-600efi85-154",
@@ -4232,6 +4801,8 @@
     "ski_stance_in": 35,
     "dry_weight_lb": 556,
     "fuel_gal": 11.1,
+    "mpg": 13.5,
+    "range_mi": 150,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -4250,7 +4821,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/skandic.html",
     "verified": "2026-12-01",
     "notes": "Utility WT 1.25 track; 1-up WideTrack seat. EUR is the Skandic Sport package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.85 for 20\"-wide track.",
+      "range_mi": "Full tank (11.1 gal) × estimated 13.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-tundra-le-600efi85-154",
@@ -4269,6 +4843,8 @@
     "ski_stance_in": 32,
     "dry_weight_lb": 476,
     "fuel_gal": 9.5,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -4287,7 +4863,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/tundra.html",
     "verified": "2026-12-01",
     "notes": "Charger 1.5 track; narrow compact seat. EUR is the Tundra LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-tundra-le-600ace-154",
@@ -4306,6 +4885,8 @@
     "ski_stance_in": 32,
     "dry_weight_lb": 500,
     "fuel_gal": 9.5,
+    "mpg": 21,
+    "range_mi": 200,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -4324,7 +4905,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/tundra.html",
     "verified": "2026-12-01",
     "notes": "Charger 1.5 track; narrow compact seat. EUR is the Tundra LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 21 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-tundra-sport-600efi85-146",
@@ -4343,6 +4927,8 @@
     "ski_stance_in": 32,
     "dry_weight_lb": 460,
     "fuel_gal": 9.5,
+    "mpg": 14.5,
+    "range_mi": 140,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -4360,7 +4946,10 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/tundra.html",
     "verified": "2026-12-01",
     "notes": "Cobra 1.6 track; narrow compact seat.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+    }
   },
   {
     "id": "skidoo-tundra-sport-600ace-146",
@@ -4379,6 +4968,8 @@
     "ski_stance_in": 32,
     "dry_weight_lb": 480,
     "fuel_gal": 9.5,
+    "mpg": 21,
+    "range_mi": 200,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -4396,6 +4987,9 @@
     "source_url": "https://ski-doo.brp.com/us/en/models/snowmobiles/utility/tundra.html",
     "verified": "2026-12-01",
     "notes": "Cobra 1.6 track; narrow compact seat.",
-    "estimated": {}
+    "estimated": {
+      "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.92 for longer track or 1.5–2\" lugs.",
+      "range_mi": "Full tank (9.5 gal) × estimated 21 mpg, rounded to 5 mi"
+    }
   }
 ]

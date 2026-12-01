@@ -38,6 +38,8 @@ FIELDS = {
     "ski_stance_in": (NUM, True),
     "dry_weight_lb": (NUM, True),
     "fuel_gal": (NUM, True),
+    "mpg": (NUM, True),
+    "range_mi": (int, True),
     "seats": (int, False),
     "reverse": (str, True),
     "electric_start": (bool, True),
@@ -56,7 +58,7 @@ FIELDS = {
 }
 
 # fields that may carry an estimate (see SCHEMA.md); prices are never estimated
-ESTIMABLE = {"hp", "dry_weight_lb", "displacement_cc", "track_width_in", "lug_height_in", "ski_stance_in", "fuel_gal"}
+ESTIMABLE = {"hp", "dry_weight_lb", "displacement_cc", "track_width_in", "lug_height_in", "ski_stance_in", "fuel_gal", "mpg", "range_mi"}
 
 # field: (min, max) sanity ranges; outside is an error
 RANGES = {
@@ -68,6 +70,8 @@ RANGES = {
     "ski_stance_in": (25, 48),
     "dry_weight_lb": (150, 900),
     "fuel_gal": (0.3, 15),
+    "mpg": (5, 60),
+    "range_mi": (5, 400),
     "msrp_usd": (2500, 40000),
     "msrp_cad": (3000, 50000),
     "msrp_eur": (3000, 50000),
@@ -135,8 +139,24 @@ def check_row(row, where, errors, warnings):
     if g("engine_type") == "electric":
         if g("displacement_cc") is not None:
             errors.append(f"{where}: electric sled should have displacement_cc null")
-    elif g("displacement_cc") is None:
-        warnings.append(f"{where}: displacement_cc is null for a combustion engine")
+        for k in ("fuel_gal", "mpg"):
+            if g(k) is not None:
+                errors.append(f"{where}: electric sled should have {k} null")
+    else:
+        if g("displacement_cc") is None:
+            warnings.append(f"{where}: displacement_cc is null for a combustion engine")
+        if g("mpg") is None:
+            warnings.append(f"{where}: mpg is null for a combustion engine")
+        fuel, mpg, rng = g("fuel_gal"), g("mpg"), g("range_mi")
+        if all(isinstance(v, NUM) and not isinstance(v, bool) for v in (fuel, mpg)):
+            want = 5 * round(fuel * mpg / 5)
+            if rng != want:
+                errors.append(f"{where}: range_mi should be fuel_gal × mpg rounded to 5 ({want}), got {rng}")
+        elif rng is not None:
+            errors.append(f"{where}: range_mi given without fuel_gal and mpg")
+        est = g("estimated") if isinstance(g("estimated"), dict) else {}
+        if rng is not None and ("mpg" in est or "fuel_gal" in est) and "range_mi" not in est:
+            errors.append(f"{where}: range_mi is derived from an estimate, so list it in estimated")
     est = g("estimated")
     if isinstance(est, dict):
         for k, src in est.items():

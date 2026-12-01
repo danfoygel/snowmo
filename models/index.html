@@ -194,7 +194,7 @@ tr.detail td{background:var(--row-hover);white-space:normal;padding:4px 16px 16p
 .card-top .mname{max-width:none;flex:1}
 .card .price{font-family:"Barlow Condensed";font-weight:700;font-size:1.3rem;white-space:nowrap;text-align:right;line-height:1.1}
 .card .price small{display:block;font-family:Inter;font-weight:500;font-size:.72rem;color:var(--muted)}
-.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;font-size:.84rem}
+.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:10px;font-size:.84rem}
 .specs div span{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
 .card .cmpl{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--ink-2);margin-top:10px;cursor:pointer}
 .card .cmpl input{accent-color:var(--accent);width:16px;height:16px}
@@ -264,7 +264,7 @@ footer p{max-width:900px}
       </div>
     </div>
     <div id="filterBody"></div>
-    <p class="fnote">Values marked <span class="est">est.</span> are estimates from independent reviews and tests where the brand doesn't publish a figure; they're included in sorts and filters. Narrowing a range hides sleds with no value at all. Prices are starting MSRP before freight, setup and taxes.</p>
+    <p class="fnote">Values marked <span class="est">est.</span> are estimates from independent reviews and tests where the brand doesn't publish a figure; they're included in sorts and filters. Narrowing a range hides sleds with no value at all. Prices are starting MSRP before freight, setup and taxes. Range is a full tank × estimated trail fuel economy (deep snow and hard riding cut it sharply), or the brand's figure for electric sleds.</p>
     <div class="sheet-apply"><button class="btn primary" id="sheetApply" type="button">Show results</button></div>
   </aside>
 
@@ -345,9 +345,17 @@ const priceFrom = r => state.geo === 'EU' && r.eur_from && r.msrp_eur != null;
 const fmtPrice = r => { const v = fmtMoney(priceOf(r), REGIONS[state.geo].cur); return v && priceFrom(r) ? `from ${v}` : v; };
 const na = '<span class="na">—</span>';
 const lbPerHp = r => (r.hp && r.dry_weight_lb) ? r.dry_weight_lb / r.hp : null;
+// fuel economy and range: US shows mpg and miles; Canada and Europe show L/100 km and km
+const metric = () => state.geo !== 'US';
+const econVal = r => r.mpg == null ? null : metric() ? +(235.21 / r.mpg).toFixed(1) : r.mpg;
+const fmtEcon = r => r.mpg == null ? null : metric() ? `${econVal(r)} L/100 km` : `${r.mpg} mpg`;
+const rangeVal = r => r.range_mi == null ? null : metric() ? 5 * Math.round(r.range_mi * 1.609 / 5) : r.range_mi;
+const fmtRangeV = r => r.range_mi == null ? null : `${rangeVal(r)} ${metric() ? 'km' : 'mi'}`;
+const rangeTitle = r => r.engine_type === 'electric' ? 'Manufacturer range on a full charge, usually under ideal conditions; cold and deep snow cut it sharply.'
+  : 'Full tank × estimated trail fuel economy. Deep snow, mountain riding, cold starts and idling cut it.';
 
 /* ---------- estimates ---------- */
-const EST_LABEL = {hp:'Horsepower', dry_weight_lb:'Dry weight', displacement_cc:'Displacement', track_width_in:'Track width', lug_height_in:'Lug height', ski_stance_in:'Ski stance', fuel_gal:'Fuel'};
+const EST_LABEL = {hp:'Horsepower', dry_weight_lb:'Dry weight', displacement_cc:'Displacement', track_width_in:'Track width', lug_height_in:'Lug height', ski_stance_in:'Ski stance', fuel_gal:'Fuel', mpg:'Fuel economy', range_mi:'Range'};
 const isEst = (r, k) => !!(r.estimated && r.estimated[k] && r[k] != null);
 // "est." badge; hover shows where each estimate came from
 const estMark = (r, ...ks) => {
@@ -375,6 +383,8 @@ const COLS = [
   {k:'dry_weight_lb', label:'Dry wt', num:true, sort:r => r.dry_weight_lb, cell:r => r.dry_weight_lb == null ? null : withEst(`${r.dry_weight_lb.toLocaleString('en-US')} lb`, r, 'dry_weight_lb')},
   {k:'lbhp', label:'lb / hp', num:true, sort:lbPerHp, cell:r => { const v = lbPerHp(r); return v == null ? null : withEst(v.toFixed(1), r, 'hp', 'dry_weight_lb'); }, title:'Dry weight per horsepower. Lower is quicker.'},
   {k:'fuel_gal', label:'Fuel', num:true, sort:r => r.fuel_gal, cell:r => r.fuel_gal == null ? null : withEst(`${r.fuel_gal} gal`, r, 'fuel_gal'), hidden:true},
+  {k:'mpg', label:'Economy', num:true, sort:econVal, cell:r => withEst(fmtEcon(r), r, 'mpg'), hidden:true, title:'Estimated fuel economy on groomed trail at a moderate pace, one rider.'},
+  {k:'range_mi', label:'Range', num:true, sort:rangeVal, cell:r => r.range_mi == null ? null : `<span title="${esc(rangeTitle(r))}">${fmtRangeV(r)}</span>` + estMark(r, 'range_mi', 'mpg'), title:'Distance on a full tank or charge. Gas: tank × estimated trail economy. Electric: manufacturer figure.'},
   {k:'seats', label:'Seats', num:true, sort:r => r.seats, cell:r => r.seats === 2 ? '2-up' : '1', hidden:true},
   {k:'reverse', label:'Reverse', sort:r => r.reverse, cell:r => r.reverse && esc(r.reverse), hidden:true},
   {k:'electric_start', label:'E-start', sort:r => r.electric_start == null ? null : +r.electric_start, cell:r => r.electric_start == null ? null : (r.electric_start ? 'Std' : 'Opt / no'), hidden:true},
@@ -396,7 +406,9 @@ const RANGES = [
   {k:'lug', label:'Lug height', unit:'in', step:0.05, get:r => r.lug_height_in},
   {k:'wt', label:'Dry weight', unit:'lb', step:10, get:r => r.dry_weight_lb},
   {k:'stance', label:'Ski stance', unit:'in', step:0.5, get:r => r.ski_stance_in},
+  {k:'range', label:'Range', unit:() => metric() ? 'km' : 'mi', step:10, get:rangeVal},
 ];
+const unitOf = r => typeof r.unit === 'function' ? r.unit() : r.unit;
 const TOGGLES = [
   {k:'turbo', label:'Turbo only', test:r => r.turbo},
   {k:'two', label:'Seats two', test:r => r.seats === 2},
@@ -512,7 +524,7 @@ function buildFilters() {
   h += `<fieldset><legend>Specs</legend>`;
   for (const r of RANGES) {
     const [lo, hi] = EXTENT[r.k];
-    const unit = r.k === 'price' ? REGIONS[state.geo].cur.toUpperCase() : r.unit;
+    const unit = r.k === 'price' ? REGIONS[state.geo].cur.toUpperCase() : unitOf(r);
     const ext = `<small>${lo == null ? 'no data' : `${fmtRange(r, lo)}–${fmtRange(r, hi)}`}</small>`;
     h += `<div class="rlabel"><span id="rl-${r.k}">${r.label}${unit ? ` <small>(${unit})</small>` : ''}</span>${ext}</div>
       <div class="range" data-range="${r.k}"><input type="number" inputmode="decimal" step="${r.step}" data-end="lo" aria-labelledby="rl-${r.k}" aria-label="Minimum"><span>to</span><input type="number" inputmode="decimal" step="${r.step}" data-end="hi" aria-label="Maximum"></div>`;
@@ -567,7 +579,8 @@ function detailHTML(r) {
     ['Displacement', r.displacement_cc && `${r.displacement_cc} cc`, ['displacement_cc']], ['Horsepower', r.hp && `${r.hp}`, ['hp']],
     ['Track', [fmtIn(r.track_length_in), fmtIn(r.track_width_in), fmtIn(r.lug_height_in)].map(v => v ?? '?').join(' × '), ['track_width_in', 'lug_height_in']],
     ['Ski stance', fmtIn(r.ski_stance_in), ['ski_stance_in']], ['Dry weight', r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
-    ['Fuel', r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']], ['Seats', r.seats], ['Reverse', r.reverse],
+    ['Fuel', r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']], ['Fuel economy', fmtEcon(r), ['mpg']], ['Range', fmtRangeV(r), ['range_mi', 'mpg']],
+    ['Seats', r.seats], ['Reverse', r.reverse],
     ['Electric start', r.electric_start == null ? null : r.electric_start ? 'Standard' : 'Optional / not offered'],
     ['Display', r.display], [`MSRP (${REGIONS[state.geo].cur.toUpperCase()})`, fmtPrice(r)],
     ['Sold new in', r.markets.map(m => REGIONS[m]?.label || m).join(', ')], ['Ordering', r.spring_only ? 'Spring pre-order only' : 'In season'],
@@ -609,6 +622,7 @@ function renderCards(rows) {
       <div><span>Power</span>${r.hp != null ? withEst(`${r.hp} hp`, r, 'hp') : esc(r.engine_type)}</div>
       <div><span>Track</span>${fmtIn(r.track_length_in)}${r.lug_height_in ? ` × ${fmtIn(r.lug_height_in)}` : ''}</div>
       <div><span>Dry wt</span>${r.dry_weight_lb ? withEst(`${r.dry_weight_lb} lb`, r, 'dry_weight_lb') : na}</div>
+      <div><span>Range</span>${r.range_mi != null ? fmtRangeV(r) + estMark(r, 'range_mi', 'mpg') : na}</div>
     </div>
     ${state.open.has(r.id) ? `<div class="card-detail">${detailHTML(r)}</div>` : ''}
     <label class="cmpl"><input type="checkbox" data-cmp="${esc(r.id)}" ${state.cmp.includes(r.id) ? 'checked' : ''}>Compare</label>
@@ -621,7 +635,7 @@ function renderSummary(n) {
     const lim = state.ranges[r.k]; if (!lim) continue;
     const f = v => fmtRange(r, v);
     const txt = lim.lo != null && lim.hi != null ? `${f(lim.lo)}–${f(lim.hi)}` : lim.lo != null ? `≥ ${f(lim.lo)}` : `≤ ${f(lim.hi)}`;
-    chips.push([`range:${r.k}`, `${r.label} ${txt}${r.unit && r.k !== 'price' ? ` ${r.unit}` : ''}`]);
+    chips.push([`range:${r.k}`, `${r.label} ${txt}${unitOf(r) && r.k !== 'price' ? ` ${unitOf(r)}` : ''}`]);
   }
   for (const t of TOGGLES) if (state.toggles.has(t.k)) chips.push([`toggle:${t.k}`, t.label]);
   if (state.q) chips.push(['q', `“${state.q}”`]);
@@ -702,7 +716,8 @@ function openCompare() {
     ['lb per hp', lbPerHp, 'min', r => lbPerHp(r)?.toFixed(1), ['hp', 'dry_weight_lb']],
     ['Track length', r => r.track_length_in, null, r => fmtIn(r.track_length_in)], ['Track width', r => r.track_width_in, null, r => fmtIn(r.track_width_in), ['track_width_in']],
     ['Lug height', r => r.lug_height_in, null, r => fmtIn(r.lug_height_in), ['lug_height_in']], ['Ski stance', r => r.ski_stance_in, null, r => fmtIn(r.ski_stance_in), ['ski_stance_in']],
-    ['Fuel', r => r.fuel_gal, 'max', r => r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']], ['Seats', r => r.seats],
+    ['Fuel', r => r.fuel_gal, 'max', r => r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']],
+    ['Fuel economy', econVal, metric() ? 'min' : 'max', fmtEcon, ['mpg']], ['Range', rangeVal, 'max', fmtRangeV, ['range_mi', 'mpg']], ['Seats', r => r.seats],
     ['Reverse', r => r.reverse], ['Electric start', r => r.electric_start == null ? null : r.electric_start ? 'Standard' : 'Optional / no'],
     ['Display', r => r.display],
     [`MSRP (${REGIONS[state.geo].cur.toUpperCase()})`, priceOf, 'min', fmtPrice],
@@ -726,7 +741,7 @@ function openCompare() {
 function downloadCSV() {
   const rows = sortRows(GEO_ROWS.filter(r => passes(r)));
   const cur = REGIONS[state.geo].cur;
-  const keys = ['brand','family','model','segment','engine','engine_type','turbo','displacement_cc','hp','track_length_in','track_width_in','lug_height_in','ski_stance_in','dry_weight_lb','fuel_gal','seats','reverse','electric_start','display',`msrp_${cur}`,...(cur === 'eur' ? ['eur_from'] : []),'spring_only','markets','model_year','estimated','source_url','verified','notes'];
+  const keys = ['brand','family','model','segment','engine','engine_type','turbo','displacement_cc','hp','track_length_in','track_width_in','lug_height_in','ski_stance_in','dry_weight_lb','fuel_gal','mpg','range_mi','seats','reverse','electric_start','display',`msrp_${cur}`,...(cur === 'eur' ? ['eur_from'] : []),'spring_only','markets','model_year','estimated','source_url','verified','notes'];
   const cell = v => { if (v == null) return ''; if (Array.isArray(v)) v = v.join(' ');
     else if (typeof v === 'object') v = Object.entries(v).map(([k, src]) => `${k}: ${src}`).join(' | '); v = String(v); return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };
   const csv = [keys.join(','), ...rows.map(r => keys.map(k => cell(r[k])).join(','))].join('\n');
@@ -741,6 +756,7 @@ function setGeo(g) {
   state.geo = g;
   store.set('sled-geo', g);
   delete state.ranges.price;            // currency changed, old bounds are meaningless
+  delete state.ranges.range;            // so may the distance unit
   state.cmp = state.cmp.filter(id => BY_ID[id]?.markets.includes(g));
   state.open.clear();
   computeExtents(); buildFilters(); renderStats(); render();
