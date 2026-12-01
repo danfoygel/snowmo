@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sled Catalog</title>
+<meta name="description" content="Every 2027 model-year snowmobile from Ski-Doo, Lynx, Polaris, Arctic Cat and Taiga in one sortable, filterable table: engines, horsepower, tracks, weights and prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a44'/%3E%3Cpath d='M32 10v44M13 21l38 22M13 43l38-22' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f3f6f9; --surface:#ffffff; --surface-2:#eaf0f6; --ink:#0f1b2a; --ink-2:#3f4f63; --muted:#66768a;
+  --line:#d8e1ea; --accent:#d9480f; --accent-soft:#fde8dc; --data:#2a6fb0; --data-soft:#dbe9f6;
+  --good:#1f7a4d; --good-soft:#dcf1e6; --warn:#a15c00; --warn-soft:#fbeed6;
+  --night1:#0d2238; --night2:#1d4e7a;
+  --row-hover:#f6f9fc;
+  --shadow:0 1px 2px rgba(15,27,42,.06),0 4px 16px rgba(15,27,42,.06);
+  --radius:14px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0a1119; --surface:#111b27; --surface-2:#172433; --ink:#e7eef6; --ink-2:#b2c0cf; --muted:#8597aa;
+    --line:#223245; --accent:#ff7b3a; --accent-soft:#3a2216; --data:#5ea8e6; --data-soft:#16304a;
+    --good:#4cc38a; --good-soft:#12301f; --warn:#f0a948; --warn-soft:#33260f;
+    --night1:#050c15; --night2:#123553;
+    --row-hover:#142130;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0a1119; --surface:#111b27; --surface-2:#172433; --ink:#e7eef6; --ink-2:#b2c0cf; --muted:#8597aa;
+  --line:#223245; --accent:#ff7b3a; --accent-soft:#3a2216; --data:#5ea8e6; --data-soft:#16304a;
+  --good:#4cc38a; --good-soft:#12301f; --warn:#f0a948; --warn-soft:#33260f;
+  --night1:#050c15; --night2:#123553;
+  --row-hover:#142130;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Barlow Condensed",Inter,sans-serif;line-height:1.1;margin:0 0 .4em;letter-spacing:.01em}
+a{color:var(--data)}
+button,input,select{font:inherit;color:inherit}
+.muted{color:var(--muted)}
+.small{font-size:.84rem}
+.wrap{max-width:1440px;margin:0 auto;padding:0 20px}
+@media (max-width:600px){.wrap{padding:0 16px}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* nav */
+.topnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.topnav .wrap{display:flex;align-items:center;gap:14px;height:54px}
+.brand{font-family:"Barlow Condensed";font-weight:700;font-size:1.35rem;white-space:nowrap;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px}
+.brand svg{width:22px;height:22px}
+.navlinks{display:flex;gap:2px;flex:1;min-width:0}
+@media (max-width:540px){.navlinks a:first-child{display:none}.topnav .wrap{gap:8px}}
+.navlinks a{white-space:nowrap;text-decoration:none;color:var(--ink-2);font-size:.86rem;font-weight:500;padding:6px 10px;border-radius:8px}
+.navlinks a:hover,.navlinks a.active{background:var(--surface-2);color:var(--ink)}
+.themebtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;width:34px;height:34px;display:grid;place-items:center;cursor:pointer;flex:none}
+.geobtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;height:34px;padding:0 10px 0 8px;display:flex;align-items:center;gap:6px;cursor:pointer;font-size:.84rem;font-weight:700;flex:none}
+.geobtn svg{width:18px;height:18px;color:var(--data)}
+.geobtn:hover,.themebtn:hover{background:var(--surface-2)}
+.geo .menu-pop{min-width:230px;padding:6px}
+.geoopt{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:10px;width:100%;padding:8px 10px;border-radius:8px;cursor:pointer;font-size:.9rem}
+.geoopt:hover,.geoopt:focus-visible{background:var(--surface-2)}
+.geoopt b{width:26px;font-size:.78rem;color:var(--muted)}
+.geoopt small{margin-left:auto;color:var(--muted);font-size:.76rem}
+.geoopt[aria-checked="true"]{font-weight:600}
+.geoopt[aria-checked="true"] b{color:var(--accent)}
+.geonote{font-size:.84rem;color:#c3d4e6;margin-top:10px}
+
+/* header */
+.hero{color:#fff;background:linear-gradient(180deg,var(--night1),var(--night2))}
+.hero .wrap{padding-top:34px;padding-bottom:30px}
+.eyebrow{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ffb38a;margin-bottom:6px}
+.hero h1{font-size:clamp(2.4rem,6vw,3.8rem);font-weight:700;margin:0 0 .1em;line-height:.95}
+.hero p{max-width:760px;color:#d6e4f2;margin:.4em 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:8px 12px;min-width:110px}
+.stats b{display:block;font-family:"Barlow Condensed";font-size:1.6rem;line-height:1}
+.stats span{font-size:.76rem;color:#c3d4e6}
+
+/* layout */
+.layout{display:grid;grid-template-columns:272px minmax(0,1fr);gap:22px;align-items:start;padding-top:22px;padding-bottom:60px}
+@media (max-width:960px){.layout{grid-template-columns:minmax(0,1fr)}}
+
+/* filters */
+.filters{position:sticky;top:70px;max-height:calc(100vh - 86px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:6px 16px 16px;scrollbar-width:thin}
+.fhead{display:flex;align-items:center;justify-content:space-between;padding:10px 0 4px}
+.fhead h2{font-size:1.3rem;margin:0}
+.linkbtn{background:none;border:0;color:var(--data);cursor:pointer;padding:4px;font-size:.84rem;font-weight:600}
+.linkbtn:disabled{color:var(--muted);cursor:default;opacity:.6}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:12px 0 10px}
+legend{font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-2);padding:0;margin-bottom:6px;float:left;width:100%}
+legend+*{clear:both}
+.opt{display:flex;align-items:center;gap:8px;padding:3px 0;cursor:pointer;font-size:.9rem}
+.opt input{accent-color:var(--accent);width:16px;height:16px;margin:0;flex:none}
+.opt .ct{margin-left:auto;font-size:.76rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.opt.zero{opacity:.45}
+.range{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center}
+.range input{width:100%;min-width:0;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:6px 8px;font-size:.88rem;font-variant-numeric:tabular-nums}
+.range input:focus,.search input:focus,select:focus{outline:2px solid var(--data);outline-offset:-1px;border-color:transparent}
+.range span{color:var(--muted);font-size:.8rem}
+.rlabel{display:flex;justify-content:space-between;align-items:baseline;font-size:.86rem;font-weight:600;margin:8px 0 4px}
+.rlabel small{font-weight:400;color:var(--muted);font-size:.74rem}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-left:auto}
+.seg button{border:0;background:var(--surface);padding:2px 9px;font-size:.74rem;font-weight:600;cursor:pointer;color:var(--ink-2)}
+.seg button[aria-pressed="true"]{background:var(--data);color:#fff}
+.fnote{font-size:.76rem;color:var(--muted);margin:10px 0 0}
+
+/* filter sheet on small screens */
+.sheet-close,.sheet-apply{display:none}
+@media (max-width:960px){
+  .filters{position:fixed;inset:auto 0 0 0;top:auto;max-height:86vh;border-radius:18px 18px 0 0;z-index:80;transform:translateY(105%);transition:transform .25s ease;padding-bottom:0}
+  .filters.open{transform:none}
+  .sheet-close{display:grid}
+  .sheet-apply{display:block;position:sticky;bottom:0;background:var(--surface);padding:12px 0 16px;border-top:1px solid var(--line);margin-top:6px}
+  .sheet-apply button{width:100%}
+}
+.scrim{position:fixed;inset:0;background:rgba(5,12,21,.45);z-index:70;display:none}
+.scrim.open{display:block}
+@media (prefers-reduced-motion:reduce){.filters{transition:none}}
+
+/* toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.search{position:relative;flex:1 1 260px}
+.search input{width:100%;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 12px 9px 36px;box-shadow:var(--shadow)}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted)}
+.btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:8px 12px;cursor:pointer;font-weight:600;font-size:.86rem;display:inline-flex;align-items:center;gap:6px;box-shadow:var(--shadow);white-space:nowrap}
+.btn:hover{background:var(--surface-2)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{filter:brightness(1.08);background:var(--accent)}
+.btn svg{width:15px;height:15px}
+.btn .badge{background:var(--accent);color:#fff;border-radius:999px;font-size:.7rem;padding:0 6px;line-height:1.5}
+#filterBtn{display:none}
+@media (max-width:960px){#filterBtn{display:inline-flex}}
+select.sort{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:8px 10px;font-size:.86rem;box-shadow:var(--shadow);max-width:220px}
+.menu{position:relative}
+.menu-pop{position:absolute;right:0;top:calc(100% + 6px);z-index:40;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:8px 12px;min-width:200px;display:none}
+.menu-pop.open{display:block}
+.summary{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px;min-height:28px}
+.count{font-weight:600;margin-right:6px}
+.chip{display:inline-flex;align-items:center;gap:4px;background:var(--data-soft);color:var(--data);border:0;border-radius:999px;padding:3px 6px 3px 10px;font-size:.78rem;font-weight:600;cursor:pointer}
+.chip span{font-size:1rem;line-height:1;opacity:.8}
+
+/* table */
+.table-wrap{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow);overflow:auto;max-height:calc(100vh - 150px)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:.88rem}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap}
+td.wrap-ok{white-space:normal;min-width:180px}
+thead th{position:sticky;top:0;z-index:2;background:var(--surface-2);font-size:.74rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2);padding:0}
+thead th button{all:unset;display:flex;align-items:center;gap:4px;padding:10px 12px;cursor:pointer;width:100%;box-sizing:border-box}
+thead th button:focus-visible{outline:2px solid var(--data);outline-offset:-2px}
+thead th.num button{justify-content:flex-end}
+th .arr{opacity:.35;font-size:.7rem}
+th[aria-sort] .arr{opacity:1;color:var(--accent)}
+td.num{text-align:right;font-variant-numeric:tabular-nums;position:relative;padding-right:32px}
+td.num .est{position:absolute;right:6px;top:11px;margin:0}
+thead th.num button{padding-right:32px}
+th.sticky-col,td.sticky-col{position:sticky;left:0;z-index:1;background:var(--surface)}
+thead th.sticky-col{z-index:3;background:var(--surface-2)}
+tbody tr:hover td{background:var(--row-hover)}
+tbody tr.open td{background:var(--row-hover);border-bottom-color:transparent}
+.mname{all:unset;cursor:pointer;display:block;max-width:300px;white-space:normal}
+.mname:focus-visible{outline:2px solid var(--data);outline-offset:2px;border-radius:4px}
+.mname b{display:block;font-weight:600}
+.bdot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.sub{font-size:.76rem;color:var(--muted)}
+.tag{display:inline-block;font-size:.7rem;font-weight:600;padding:1px 7px;border-radius:999px;background:var(--surface-2);color:var(--ink-2);margin:2px 4px 0 0}
+.tag.o{background:var(--accent-soft);color:var(--accent)}
+.tag.g{background:var(--good-soft);color:var(--good)}
+.tag.w{background:var(--warn-soft);color:var(--warn)}
+.est{color:var(--warn);font-size:.68rem;font-weight:600;margin-left:3px;cursor:help;text-decoration:underline dotted;text-underline-offset:2px}
+.estlist{margin:4px 0 0;padding-left:1.1em}
+.estlist li{margin:2px 0}
+.na{color:var(--muted)}
+td.cmp{width:40px;text-align:center}
+td.cmp input,th.cmp input{accent-color:var(--accent);width:16px;height:16px;cursor:pointer}
+tr.detail td{background:var(--row-hover);white-space:normal;padding:4px 16px 16px}
+.dwrap{position:sticky;left:16px;max-width:min(900px,calc(100vw - 380px))}
+@media (max-width:960px){.dwrap{max-width:calc(100vw - 80px)}}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px 18px;font-size:.84rem}
+.dgrid div span{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+.dnotes{margin:12px 0 0;font-size:.86rem;max-width:860px}
+
+/* cards (small screens) */
+.cards{display:grid;gap:10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px}
+.card-top{display:flex;gap:10px;align-items:flex-start}
+.card-top .mname{max-width:none;flex:1}
+.card .price{font-family:"Barlow Condensed";font-weight:700;font-size:1.3rem;white-space:nowrap;text-align:right;line-height:1.1}
+.card .price small{display:block;font-family:Inter;font-weight:500;font-size:.72rem;color:var(--muted)}
+.specs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;font-size:.84rem}
+.specs div span{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+.card .cmpl{display:flex;align-items:center;gap:6px;font-size:.8rem;color:var(--ink-2);margin-top:10px;cursor:pointer}
+.card .cmpl input{accent-color:var(--accent);width:16px;height:16px}
+.card .card-detail{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+
+.empty{padding:50px 20px;text-align:center;color:var(--muted)}
+.empty h3{color:var(--ink)}
+
+/* compare tray + dialog */
+.tray{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:60;background:var(--ink);color:var(--bg);border-radius:14px;padding:10px 10px 10px 16px;display:none;align-items:center;gap:12px;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:calc(100vw - 32px)}
+.tray.show{display:flex}
+.tray .names{font-size:.84rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:46vw}
+.tray .linkbtn{color:inherit;opacity:.75}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);padding:0;width:min(1100px,calc(100vw - 32px));max-height:calc(100vh - 48px);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(5,12,21,.55)}
+.dlg-head{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--surface);z-index:3}
+.dlg-head h2{margin:0;font-size:1.5rem}
+.cmp-wrap{overflow:auto}
+.cmp-table{font-size:.86rem}
+.cmp-table th{position:sticky;left:0;background:var(--surface-2);font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-2);z-index:1}
+.cmp-table td,.cmp-table th{white-space:normal;min-width:150px}
+.cmp-table thead td{font-weight:600;vertical-align:bottom}
+.cmp-table td.best{color:var(--good);font-weight:700}
+
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.84rem}
+footer p{max-width:900px}
+.loading{padding:60px 20px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<nav class="topnav" aria-label="Site">
+  <div class="wrap">
+    <a class="brand" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2 2.5M12 2l2 2.5M12 22l-2-2.5M12 22l2-2.5"/></svg>Sled School</a>
+    <div class="navlinks">
+      <a href="../">Buyer's guide</a><a href="./" class="active" aria-current="page">Model catalog</a>
+    </div>
+    <div class="menu geo">
+      <button class="geobtn" id="geoBtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="geoPop" title="Choose your region">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z"/></svg>
+        <span id="geoShort">US</span><span class="sr"> region, change</span>
+      </button>
+      <div class="menu-pop" id="geoPop" role="menu" aria-label="Region"></div>
+    </div>
+    <button class="themebtn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow" id="asof">2027 model year</span>
+    <h1>Every 2027 sled, side by side</h1>
+    <p>All the snowmobiles you can order new for 2027 in <b id="geoName">the United States</b>. Each row is one configuration you can buy: model, trim, engine and track. Sort any column, filter on the left, tick up to four to compare. Use the globe at the top to switch region.</p>
+    <div class="stats" id="stats"></div>
+    <p class="geonote" id="geoNote" hidden></p>
+  </div>
+</header>
+
+<main class="wrap layout">
+  <div class="scrim" id="scrim"></div>
+  <aside class="filters" id="filters" aria-label="Filters">
+    <div class="fhead">
+      <h2>Filters</h2>
+      <div style="display:flex;gap:4px;align-items:center">
+        <button class="linkbtn" id="resetBtn" type="button">Reset all</button>
+        <button class="themebtn sheet-close" id="sheetClose" type="button" aria-label="Close filters">✕</button>
+      </div>
+    </div>
+    <div id="filterBody"></div>
+    <p class="fnote">Values marked <span class="est">est.</span> are estimates from independent reviews and tests where the brand doesn't publish a figure; they're included in sorts and filters. Narrowing a range hides sleds with no value at all. Prices are starting MSRP before freight, setup and taxes.</p>
+    <div class="sheet-apply"><button class="btn primary" id="sheetApply" type="button">Show results</button></div>
+  </aside>
+
+  <section aria-label="Results">
+    <div class="toolbar">
+      <label class="search"><span class="sr">Search models</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" placeholder="Search: “backcountry 850”, “turbo”, “154”…" autocomplete="off">
+      </label>
+      <button class="btn" id="filterBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filters <span class="badge" id="filterBadge" hidden></span></button>
+      <label><span class="sr">Sort by</span><select class="sort" id="sortSel"></select></label>
+      <div class="menu">
+        <button class="btn" id="colsBtn" type="button" aria-expanded="false" aria-controls="colsPop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 5h16v14H4zM10 5v14M16 5v14"/></svg>Columns</button>
+        <div class="menu-pop" id="colsPop"></div>
+      </div>
+      <button class="btn" id="csvBtn" type="button" title="Download the rows you're viewing as CSV"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>CSV</button>
+    </div>
+    <div class="summary" id="summary" aria-live="polite"></div>
+    <div id="results"><div class="loading">Loading models…</div></div>
+  </section>
+</main>
+
+<div class="tray" id="tray" role="region" aria-label="Compare">
+  <span class="names" id="trayNames"></span>
+  <button class="linkbtn" id="trayClear" type="button">Clear</button>
+  <button class="btn primary" id="trayGo" type="button">Compare</button>
+</div>
+
+<dialog id="cmpDlg" aria-labelledby="cmpTitle">
+  <div class="dlg-head"><h2 id="cmpTitle">Compare</h2><button class="themebtn" id="cmpClose" type="button" aria-label="Close">✕</button></div>
+  <div class="cmp-wrap" id="cmpBody"></div>
+</dialog>
+
+<footer>
+  <div class="wrap">
+    <p id="footNote">Specs and prices come from each manufacturer's official 2027 model pages, with the source linked on every row. Where a brand doesn't publish a figure (often horsepower or weight), the value is an estimate from independent reviews, tests or the previous year's official spec, marked <span class="est">est.</span>; hover it or open the row to see the source. Prices are US or Canadian starting MSRP and change during the season; confirm with your dealer.</p>
+    <p><a href="../">← Back to the Sled School buyer's guide</a> · <a href="https://github.com/danfoygel/snowmo/tree/main/models">Data &amp; source on GitHub</a></p>
+  </div>
+</footer>
+
+<script>
+(() => {
+'use strict';
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const store = {
+  get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch {} },
+};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- theme (shared with the guide) ---------- */
+const savedTheme = store.get('sled-theme');
+if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+$('#themeBtn').addEventListener('click', () => {
+  const cur = document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next; store.set('sled-theme', next);
+});
+
+/* ---------- vocab ---------- */
+const BRANDS = ['Ski-Doo', 'Lynx', 'Polaris', 'Arctic Cat', 'Taiga'];
+const BRAND_COLOR = {'Ski-Doo':'#f2b705', 'Lynx':'#d9480f', 'Polaris':'#2a6fb0', 'Arctic Cat':'#1f7a4d', 'Taiga':'#7c5cd6'};
+const SEGMENTS = [['trail','Trail'],['crossover','Crossover'],['mountain','Mountain'],['utility','Utility'],['touring','Touring'],['youth','Youth'],['stand-up','Stand-up']];
+const SEG_LABEL = Object.fromEntries(SEGMENTS);
+const ENGINES = [['2-stroke','2-stroke'],['4-stroke','4-stroke'],['electric','Electric']];
+const REGIONS = {
+  US: {name:'the United States', label:'United States', cur:'usd'},
+  CA: {name:'Canada', label:'Canada', cur:'cad'},
+  EU: {name:'Europe', label:'Europe', cur:'eur'},
+};
+
+const fmtIn = v => v == null ? null : `${+v.toFixed(2)}″`;
+const SYM = {usd:'$', cad:'C$', eur:'€'};
+const fmtMoney = (v, cur) => v == null ? null : SYM[cur] + v.toLocaleString('en-US');
+const priceOf = r => r[`msrp_${REGIONS[state.geo].cur}`];
+const priceFrom = r => state.geo === 'EU' && r.eur_from && r.msrp_eur != null;
+const fmtPrice = r => { const v = fmtMoney(priceOf(r), REGIONS[state.geo].cur); return v && priceFrom(r) ? `from ${v}` : v; };
+const na = '<span class="na">—</span>';
+const lbPerHp = r => (r.hp && r.dry_weight_lb) ? r.dry_weight_lb / r.hp : null;
+
+/* ---------- estimates ---------- */
+const EST_LABEL = {hp:'Horsepower', dry_weight_lb:'Dry weight', displacement_cc:'Displacement', track_width_in:'Track width', lug_height_in:'Lug height', ski_stance_in:'Ski stance', fuel_gal:'Fuel'};
+const isEst = (r, k) => !!(r.estimated && r.estimated[k] && r[k] != null);
+// "est." badge; hover shows where each estimate came from
+const estMark = (r, ...ks) => {
+  const src = ks.filter(k => isEst(r, k)).map(k => `${EST_LABEL[k]}: ${r.estimated[k]}`);
+  return src.length ? `<span class="est" title="${esc('Estimate (not a manufacturer figure). ' + src.join(' · '))}">est.</span>` : '';
+};
+const withEst = (html, r, ...ks) => html == null ? null : html + estMark(r, ...ks);
+const linkify = s => esc(s).replace(/https?:\/\/[^\s<>"]+[^\s<>".,;:)]/g, u => {
+  let host = u; try { host = new URL(u.replace(/&amp;/g, '&')).hostname.replace(/^www\./, ''); } catch {}
+  return `<a href="${u}" target="_blank" rel="noopener">${host}</a>`;
+});
+
+/* ---------- columns ---------- */
+// sort: value used for sorting; cell: html; csv: plain value
+const COLS = [
+  {k:'model', label:'Model', fixed:true, sort:r => `${r.brand} ${r.model} ${r.engine} ${String(r.track_length_in).padStart(4,'0')}`},
+  {k:'segment', label:'Segment', sort:r => r.segment, cell:r => esc(SEG_LABEL[r.segment] || r.segment)},
+  {k:'engine', label:'Engine', sort:r => `${r.engine_type} ${String(r.displacement_cc ?? 0).padStart(4,'0')} ${r.engine}`, cell:r =>
+    `${esc(r.engine)}<div class="sub">${esc(r.engine_type)}${r.turbo ? ' · turbo' : ''}</div>`},
+  {k:'hp', label:'HP', num:true, sort:r => r.hp, cell:r => r.hp == null ? null : withEst(String(r.hp), r, 'hp')},
+  {k:'track_length_in', label:'Track', num:true, sort:r => r.track_length_in, cell:r => fmtIn(r.track_length_in)},
+  {k:'track_width_in', label:'Width', num:true, sort:r => r.track_width_in, cell:r => withEst(fmtIn(r.track_width_in), r, 'track_width_in')},
+  {k:'lug_height_in', label:'Lug', num:true, sort:r => r.lug_height_in, cell:r => withEst(fmtIn(r.lug_height_in), r, 'lug_height_in')},
+  {k:'ski_stance_in', label:'Stance', num:true, sort:r => r.ski_stance_in, cell:r => withEst(fmtIn(r.ski_stance_in), r, 'ski_stance_in'), hidden:true},
+  {k:'dry_weight_lb', label:'Dry wt', num:true, sort:r => r.dry_weight_lb, cell:r => r.dry_weight_lb == null ? null : withEst(`${r.dry_weight_lb.toLocaleString('en-US')} lb`, r, 'dry_weight_lb')},
+  {k:'lbhp', label:'lb / hp', num:true, sort:lbPerHp, cell:r => { const v = lbPerHp(r); return v == null ? null : withEst(v.toFixed(1), r, 'hp', 'dry_weight_lb'); }, title:'Dry weight per horsepower. Lower is quicker.'},
+  {k:'fuel_gal', label:'Fuel', num:true, sort:r => r.fuel_gal, cell:r => r.fuel_gal == null ? null : withEst(`${r.fuel_gal} gal`, r, 'fuel_gal'), hidden:true},
+  {k:'seats', label:'Seats', num:true, sort:r => r.seats, cell:r => r.seats === 2 ? '2-up' : '1', hidden:true},
+  {k:'reverse', label:'Reverse', sort:r => r.reverse, cell:r => r.reverse && esc(r.reverse), hidden:true},
+  {k:'electric_start', label:'E-start', sort:r => r.electric_start == null ? null : +r.electric_start, cell:r => r.electric_start == null ? null : (r.electric_start ? 'Std' : 'Opt / no'), hidden:true},
+  {k:'display', label:'Display', sort:r => r.display, cell:r => r.display && esc(r.display), hidden:true},
+  {k:'price', label:'MSRP', num:true, sort:priceOf, cell:r => { const v = fmtPrice(r); return v && priceFrom(r) ? `<span title="Starting price for this model package; this configuration may cost more">${esc(v)}</span>` : v; }},
+];
+const COL = Object.fromEntries(COLS.map(c => [c.k, c]));
+
+/* ---------- filters ---------- */
+const FACETS = [
+  {k:'brand', label:'Brand', opts:BRANDS.map(b => [b, b]), get:r => [r.brand]},
+  {k:'seg', label:'Segment', opts:SEGMENTS, get:r => [r.segment]},
+  {k:'eng', label:'Power', opts:ENGINES, get:r => [r.engine_type]},
+];
+const RANGES = [
+  {k:'price', label:'Price', unit:'', step:500, get:priceOf},
+  {k:'hp', label:'Horsepower', unit:'hp', step:5, get:r => r.hp},
+  {k:'track', label:'Track length', unit:'in', step:1, get:r => r.track_length_in},
+  {k:'lug', label:'Lug height', unit:'in', step:0.05, get:r => r.lug_height_in},
+  {k:'wt', label:'Dry weight', unit:'lb', step:10, get:r => r.dry_weight_lb},
+  {k:'stance', label:'Ski stance', unit:'in', step:0.5, get:r => r.ski_stance_in},
+];
+const TOGGLES = [
+  {k:'turbo', label:'Turbo only', test:r => r.turbo},
+  {k:'two', label:'Seats two', test:r => r.seats === 2},
+  {k:'es', label:'Electric start standard', test:r => r.electric_start === true},
+  {k:'rev', label:'Reverse standard', test:r => r.reverse === 'electronic' || r.reverse === 'mechanical'},
+  {k:'nospring', label:'Hide spring-order-only', test:r => !r.spring_only},
+];
+
+/* ---------- state (mirrored in the URL) ---------- */
+const state = {
+  q:'', geo:'US', sort:'price', dir:1,
+  facets:{brand:new Set(), seg:new Set(), eng:new Set()},
+  ranges:{}, toggles:new Set(), cmp:[], cols:null, open:new Set(),
+};
+
+function readURL() {
+  const p = new URLSearchParams(location.search);
+  state.q = p.get('q') || '';
+  const g = (p.get('geo') || store.get('sled-geo') || 'US').toUpperCase();
+  state.geo = REGIONS[g] ? g : 'US';
+  const s = (p.get('sort') || '').split(':');
+  if (COL[s[0]]) { state.sort = s[0]; state.dir = s[1] === 'desc' ? -1 : 1; }
+  for (const f of FACETS) state.facets[f.k] = new Set((p.get(f.k) || '').split(',').filter(v => f.opts.some(o => o[0] === v)));
+  for (const r of RANGES) {
+    const [lo, hi] = (p.get(r.k) || '').split('-').map(v => v === '' || v == null ? null : +v);
+    if (lo != null && !isNaN(lo) || hi != null && !isNaN(hi)) state.ranges[r.k] = {lo: isNaN(lo) ? null : lo, hi: isNaN(hi) ? null : hi};
+  }
+  state.toggles = new Set((p.get('only') || '').split(',').filter(v => TOGGLES.some(t => t.k === v)));
+  state.cmp = (p.get('cmp') || '').split(',').filter(Boolean).slice(0, 4);
+  const cols = p.get('cols');
+  state.cols = cols ? new Set(cols.split(',').filter(k => COL[k])) : null;
+}
+function writeURL() {
+  const p = new URLSearchParams();
+  if (state.q) p.set('q', state.q);
+  if (state.geo !== 'US') p.set('geo', state.geo.toLowerCase());
+  if (state.sort !== 'price' || state.dir !== 1) p.set('sort', `${state.sort}:${state.dir < 0 ? 'desc' : 'asc'}`);
+  for (const f of FACETS) if (state.facets[f.k].size) p.set(f.k, [...state.facets[f.k]].join(','));
+  for (const [k, v] of Object.entries(state.ranges)) p.set(k, `${v.lo ?? ''}-${v.hi ?? ''}`);
+  if (state.toggles.size) p.set('only', [...state.toggles].join(','));
+  if (state.cmp.length) p.set('cmp', state.cmp.join(','));
+  if (state.cols) p.set('cols', [...state.cols].join(','));
+  const qs = p.toString().replace(/%2C/g, ',').replace(/%3A/g, ':');
+  history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
+}
+const visibleCols = () => COLS.filter(c => c.fixed || (state.cols ? state.cols.has(c.k) : !c.hidden));
+
+/* ---------- data ---------- */
+let ROWS = [], BY_ID = {}, UPDATED = null, EXTENT = {};
+async function load() {
+  const idx = await fetch('data/index.json', {cache:'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  UPDATED = idx.updated;
+  const parts = await Promise.all(idx.files.map(f => fetch(`data/${f}`, {cache:'no-cache'}).then(r => r.ok ? r.json() : []).catch(() => [])));
+  ROWS = parts.flat().filter(r => r && r.id);
+  ROWS.forEach(r => {
+    r._search = [r.brand, r.family, r.model, r.engine, r.engine_type, r.turbo ? 'turbo' : '', SEG_LABEL[r.segment], r.segment,
+      `${r.track_length_in}`, `${r.track_length_in}"`, r.seats === 2 ? '2-up two-up' : '', r.notes || ''].join(' ').toLowerCase();
+    BY_ID[r.id] = r;
+  });
+  state.cmp = state.cmp.filter(id => BY_ID[id]);
+}
+const inGeo = r => r.markets.includes(state.geo);
+let GEO_ROWS = [];
+function computeExtents() {
+  GEO_ROWS = ROWS.filter(inGeo);
+  for (const r of RANGES) {
+    const vals = GEO_ROWS.map(x => r.get(x)).filter(v => v != null);
+    EXTENT[r.k] = vals.length ? [Math.min(...vals), Math.max(...vals)] : [null, null];
+  }
+}
+
+/* ---------- filtering ---------- */
+function passes(r, skip) {
+  if (state.q) {
+    const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    if (!terms.every(t => r._search.includes(t))) return false;
+  }
+  for (const f of FACETS) {
+    if (f.k === skip) continue;
+    const sel = state.facets[f.k];
+    if (sel.size && !f.get(r).some(v => sel.has(v))) return false;
+  }
+  for (const rg of RANGES) {
+    const lim = state.ranges[rg.k];
+    if (!lim) continue;
+    const v = rg.get(r);
+    if (v == null) return false;
+    if (lim.lo != null && v < lim.lo) return false;
+    if (lim.hi != null && v > lim.hi) return false;
+  }
+  for (const t of TOGGLES) if (state.toggles.has(t.k) && !t.test(r)) return false;
+  return true;
+}
+function sortRows(rows) {
+  const get = COL[state.sort].sort, d = state.dir;
+  const tie = COL.model.sort;
+  return rows.map(r => [get(r), r]).sort(([a, ra], [b, rb]) => {
+    const an = a == null || a === '', bn = b == null || b === '';
+    if (an !== bn) return an ? 1 : -1; // blanks always last
+    if (!an && a !== b) return (a < b ? -1 : 1) * d;
+    const ta = tie(ra), tb = tie(rb);
+    return ta < tb ? -1 : ta > tb ? 1 : 0;
+  }).map(x => x[1]);
+}
+
+/* ---------- filter panel ---------- */
+function buildFilters() {
+  let h = '';
+  for (const f of FACETS) {
+    h += `<fieldset><legend>${f.label}</legend>` + f.opts.map(([v, l]) =>
+      `<label class="opt" data-facet="${f.k}" data-v="${esc(v)}"><input type="checkbox" value="${esc(v)}">${f.k === 'brand' ? `<span class="bdot" style="background:${BRAND_COLOR[v]}"></span>` : ''}${esc(l)}<span class="ct"></span></label>`).join('') + `</fieldset>`;
+  }
+  h += `<fieldset><legend>Specs</legend>`;
+  for (const r of RANGES) {
+    const [lo, hi] = EXTENT[r.k];
+    const unit = r.k === 'price' ? REGIONS[state.geo].cur.toUpperCase() : r.unit;
+    const ext = `<small>${lo == null ? 'no data' : `${fmtRange(r, lo)}–${fmtRange(r, hi)}`}</small>`;
+    h += `<div class="rlabel"><span id="rl-${r.k}">${r.label}${unit ? ` <small>(${unit})</small>` : ''}</span>${ext}</div>
+      <div class="range" data-range="${r.k}"><input type="number" inputmode="decimal" step="${r.step}" data-end="lo" aria-labelledby="rl-${r.k}" aria-label="Minimum"><span>to</span><input type="number" inputmode="decimal" step="${r.step}" data-end="hi" aria-label="Maximum"></div>`;
+  }
+  h += `</fieldset><fieldset><legend>Features</legend>` + TOGGLES.map(t =>
+    `<label class="opt" data-toggle="${t.k}"><input type="checkbox" value="${t.k}">${t.label}<span class="ct"></span></label>`).join('') + `</fieldset>`;
+  $('#filterBody').innerHTML = h;
+  syncFilterInputs();
+}
+const fmtRange = (r, v) => r.k === 'price' ? fmtMoney(v, REGIONS[state.geo].cur) : r.k === 'wt' ? v.toLocaleString('en-US') : +(+v).toFixed(2);
+function syncFilterInputs() {
+  $$('[data-facet]').forEach(el => { el.querySelector('input').checked = state.facets[el.dataset.facet].has(el.dataset.v); });
+  $$('[data-toggle]').forEach(el => { el.querySelector('input').checked = state.toggles.has(el.dataset.toggle); });
+  $$('[data-range]').forEach(el => {
+    const k = el.dataset.range, lim = state.ranges[k] || {}, [lo, hi] = EXTENT[k];
+    const [a, b] = el.querySelectorAll('input');
+    a.value = lim.lo ?? ''; b.value = lim.hi ?? '';
+    a.placeholder = lo == null ? '' : (k === 'price' ? lo : +(+lo).toFixed(2)); b.placeholder = hi == null ? '' : (k === 'price' ? hi : +(+hi).toFixed(2));
+  });
+  $('#q').value = state.q;
+}
+function updateCounts() {
+  for (const f of FACETS) {
+    const base = GEO_ROWS.filter(r => passes(r, f.k));
+    $$(`[data-facet="${f.k}"]`).forEach(el => {
+      const n = base.filter(r => f.get(r).includes(el.dataset.v)).length;
+      el.querySelector('.ct').textContent = n;
+      el.classList.toggle('zero', n === 0 && !state.facets[f.k].has(el.dataset.v));
+    });
+  }
+  const base = GEO_ROWS.filter(r => passes(r));
+  $$('[data-toggle]').forEach(el => {
+    const t = TOGGLES.find(x => x.k === el.dataset.toggle);
+    el.querySelector('.ct').textContent = state.toggles.has(t.k) ? '' : base.filter(t.test).length;
+  });
+}
+
+/* ---------- rendering ---------- */
+const mq = matchMedia('(max-width: 760px)');
+function modelCell(r) {
+  const tags = [];
+  if (r.seats === 2) tags.push('<span class="tag">2-up</span>');
+  if (r.spring_only) tags.push('<span class="tag w" title="Only orderable during the spring pre-order window">Spring only</span>');
+  if (r.engine_type === 'electric') tags.push('<span class="tag g">Electric</span>');
+  return `<button class="mname" type="button" data-open="${esc(r.id)}" aria-expanded="${state.open.has(r.id)}">
+    <span class="sub"><span class="bdot" style="background:${BRAND_COLOR[r.brand] || 'var(--muted)'}"></span>${esc(r.brand)}</span>
+    <b>${esc(r.model)}</b><span class="sub">${esc(r.engine)} · ${fmtIn(r.track_length_in)}</span>${tags.length ? `<div>${tags.join('')}</div>` : ''}</button>`;
+}
+function detailHTML(r) {
+  const items = [
+    ['Family', r.family], ['Segment', SEG_LABEL[r.segment]], ['Engine', `${r.engine} (${r.engine_type}${r.turbo ? ', turbo' : ''})`],
+    ['Displacement', r.displacement_cc && `${r.displacement_cc} cc`, ['displacement_cc']], ['Horsepower', r.hp && `${r.hp}`, ['hp']],
+    ['Track', [fmtIn(r.track_length_in), fmtIn(r.track_width_in), fmtIn(r.lug_height_in)].map(v => v ?? '?').join(' × '), ['track_width_in', 'lug_height_in']],
+    ['Ski stance', fmtIn(r.ski_stance_in), ['ski_stance_in']], ['Dry weight', r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
+    ['Fuel', r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']], ['Seats', r.seats], ['Reverse', r.reverse],
+    ['Electric start', r.electric_start == null ? null : r.electric_start ? 'Standard' : 'Optional / not offered'],
+    ['Display', r.display], [`MSRP (${REGIONS[state.geo].cur.toUpperCase()})`, fmtPrice(r)],
+    ['Sold new in', r.markets.map(m => REGIONS[m]?.label || m).join(', ')], ['Ordering', r.spring_only ? 'Spring pre-order only' : 'In season'],
+  ];
+  const ests = Object.keys(r.estimated || {}).filter(k => isEst(r, k));
+  return `<div class="dgrid">${items.map(([k, v, ek]) => `<div><span>${k}</span>${v == null || v === '' ? na : esc(v) + (ek ? estMark(r, ...ek) : '')}</div>`).join('')}</div>
+    ${r.notes ? `<p class="dnotes">${esc(r.notes)}</p>` : ''}
+    ${ests.length ? `<div class="dnotes small"><b>Estimated values</b> (not published by ${esc(r.brand)}):<ul class="estlist">${ests.map(k => `<li>${EST_LABEL[k]}: ${linkify(r.estimated[k])}</li>`).join('')}</ul></div>` : ''}
+    <p class="dnotes small muted">Source: <a href="${esc(r.source_url)}" target="_blank" rel="noopener">${esc(new URL(r.source_url).hostname.replace(/^www\./, ''))}</a> · checked ${esc(r.verified)}</p>`;
+}
+function renderTable(rows) {
+  const cols = visibleCols();
+  const head = cols.map(c => {
+    const sorted = state.sort === c.k;
+    const arr = sorted ? (state.dir > 0 ? '▲' : '▼') : '↕';
+    return `<th scope="col" class="${c.num ? 'num' : ''}${c.fixed ? ' sticky-col' : ''}"${sorted ? ` aria-sort="${state.dir > 0 ? 'ascending' : 'descending'}"` : ''}${c.title ? ` title="${esc(c.title)}"` : ''}><button type="button" data-sort="${c.k}">${c.label}<span class="arr" aria-hidden="true">${arr}</span></button></th>`;
+  }).join('');
+  const body = rows.map(r => {
+    const open = state.open.has(r.id);
+    const tds = cols.map(c => {
+      if (c.k === 'model') return `<td class="sticky-col wrap-ok">${modelCell(r)}</td>`;
+      const v = c.cell(r);
+      return `<td class="${c.num ? 'num' : ''}">${v == null || v === '' ? na : v}</td>`;
+    }).join('');
+    return `<tr class="${open ? 'open' : ''}">${tds}<td class="cmp"><input type="checkbox" data-cmp="${esc(r.id)}" aria-label="Compare ${esc(r.brand)} ${esc(r.model)}" ${state.cmp.includes(r.id) ? 'checked' : ''}></td></tr>` +
+      (open ? `<tr class="detail"><td colspan="${cols.length + 1}"><div class="dwrap">${detailHTML(r)}</div></td></tr>` : '');
+  }).join('');
+  return `<div class="table-wrap"><table><thead><tr>${head}<th scope="col" class="cmp" title="Compare"><span class="sr">Compare</span><span style="padding:10px 12px;display:block">⇄</span></th></tr></thead><tbody>${body}</tbody></table></div>`;
+}
+function renderCards(rows) {
+  const price = r => {
+    const v = priceOf(r);
+    if (v == null) return `<span class="na">—</span><small>no price</small>`;
+    return `${fmtMoney(v, REGIONS[state.geo].cur)}<small>${priceFrom(r) ? 'from · MSRP' : 'MSRP'}</small>`;
+  };
+  return `<div class="cards">${rows.map(r => `<article class="card">
+    <div class="card-top">${modelCell(r)}<div class="price">${price(r)}</div></div>
+    <div class="specs">
+      <div><span>Power</span>${r.hp != null ? withEst(`${r.hp} hp`, r, 'hp') : esc(r.engine_type)}</div>
+      <div><span>Track</span>${fmtIn(r.track_length_in)}${r.lug_height_in ? ` × ${fmtIn(r.lug_height_in)}` : ''}</div>
+      <div><span>Dry wt</span>${r.dry_weight_lb ? withEst(`${r.dry_weight_lb} lb`, r, 'dry_weight_lb') : na}</div>
+    </div>
+    ${state.open.has(r.id) ? `<div class="card-detail">${detailHTML(r)}</div>` : ''}
+    <label class="cmpl"><input type="checkbox" data-cmp="${esc(r.id)}" ${state.cmp.includes(r.id) ? 'checked' : ''}>Compare</label>
+  </article>`).join('')}</div>`;
+}
+function renderSummary(n) {
+  const chips = [];
+  for (const f of FACETS) for (const v of state.facets[f.k]) chips.push([`${f.k}:${v}`, f.opts.find(o => o[0] === v)[1]]);
+  for (const r of RANGES) {
+    const lim = state.ranges[r.k]; if (!lim) continue;
+    const f = v => fmtRange(r, v);
+    const txt = lim.lo != null && lim.hi != null ? `${f(lim.lo)}–${f(lim.hi)}` : lim.lo != null ? `≥ ${f(lim.lo)}` : `≤ ${f(lim.hi)}`;
+    chips.push([`range:${r.k}`, `${r.label} ${txt}${r.unit && r.k !== 'price' ? ` ${r.unit}` : ''}`]);
+  }
+  for (const t of TOGGLES) if (state.toggles.has(t.k)) chips.push([`toggle:${t.k}`, t.label]);
+  if (state.q) chips.push(['q', `“${state.q}”`]);
+  $('#summary').innerHTML = `<span class="count">${n.toLocaleString('en-US')} of ${GEO_ROWS.length.toLocaleString('en-US')} configurations</span>` +
+    chips.map(([k, l]) => `<button class="chip" type="button" data-chip="${esc(k)}" aria-label="Remove filter ${esc(l)}">${esc(l)}<span aria-hidden="true">×</span></button>`).join('');
+  const nf = chips.length;
+  $('#filterBadge').hidden = !nf; $('#filterBadge').textContent = nf;
+  $('#resetBtn').disabled = !nf;
+}
+function renderSortSelect() {
+  const opts = [];
+  for (const c of COLS) {
+    if (c.k === 'model') { opts.push([`model:1`, 'Name A–Z']); continue; }
+    const lab = c.label.replace('Dry wt', 'Weight').replace('MSRP', 'Price');
+    if (c.num) { opts.push([`${c.k}:1`, `${lab}: low to high`], [`${c.k}:-1`, `${lab}: high to low`]); }
+    else opts.push([`${c.k}:1`, `${lab} A–Z`]);
+  }
+  const cur = `${state.sort}:${state.dir}`;
+  if (!opts.some(o => o[0] === cur)) opts.push([cur, `${COL[state.sort].label} ${state.dir > 0 ? '↑' : '↓'}`]);
+  $('#sortSel').innerHTML = opts.map(([v, l]) => `<option value="${v}" ${v === cur ? 'selected' : ''}>Sort: ${esc(l)}</option>`).join('');
+}
+function renderCols() {
+  $('#colsPop').innerHTML = COLS.filter(c => !c.fixed).map(c =>
+    `<label class="opt"><input type="checkbox" data-col="${c.k}" ${visibleCols().includes(c) ? 'checked' : ''}>${c.label}</label>`).join('') +
+    `<button class="linkbtn" type="button" id="colsDefault" style="margin-top:6px">Default columns</button>`;
+}
+function renderTray() {
+  const items = state.cmp.map(id => BY_ID[id]).filter(Boolean);
+  $('#tray').classList.toggle('show', items.length > 0);
+  $('#trayNames').textContent = `${items.length}/4: ` + items.map(r => r.model).join(', ');
+  $('#trayGo').disabled = items.length < 2;
+  $('#trayGo').title = items.length < 2 ? 'Pick at least two' : '';
+}
+function render() {
+  if (!ROWS.length) return;
+  const rows = sortRows(GEO_ROWS.filter(r => passes(r)));
+  renderSummary(rows.length);
+  updateCounts();
+  renderSortSelect();
+  $('#results').innerHTML = rows.length ? (mq.matches ? renderCards(rows) : renderTable(rows)) :
+    `<div class="card empty"><h3>No sleds match</h3><p>Try removing a filter. Ranges also hide sleds whose value isn't published.</p><button class="btn" type="button" data-reset>Reset all filters</button></div>`;
+  renderTray();
+  writeURL();
+}
+function renderStats() {
+  const reg = REGIONS[state.geo];
+  const prices = GEO_ROWS.map(priceOf).filter(v => v != null);
+  const fams = new Set(GEO_ROWS.map(r => `${r.brand}|${r.family}`));
+  const brands = new Set(GEO_ROWS.map(r => r.brand));
+  const stats = [[GEO_ROWS.length, 'configurations'], [fams.size, 'model families'], [brands.size, brands.size === 1 ? 'brand' : 'brands']];
+  if (prices.length) stats.push([`${fmtMoney(Math.min(...prices), reg.cur)}–${fmtMoney(Math.max(...prices), reg.cur).replace(/,\d{3}$/, 'k')}`, `price range (${reg.cur.toUpperCase()})`]);
+  $('#stats').innerHTML = stats.map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
+  $('#geoName').textContent = reg.name;
+  $('#geoShort').textContent = state.geo;
+  let note = '';
+  if (state.geo === 'EU') {
+    const missing = BRANDS.filter(b => ROWS.some(r => r.brand === b) && !brands.has(b));
+    note = 'European prices are Finnish list prices in euros, including VAT; other countries differ. Where a brand only publishes a package price, it shows as “from”.' +
+      (missing.length ? ` European models from ${missing.join(', ').replace(/, ([^,]*)$/, ' and $1')} aren't in the catalog yet.` : '');
+  }
+  $('#geoNote').hidden = !note; $('#geoNote').textContent = note;
+  $('#geoPop').innerHTML = Object.entries(REGIONS).map(([k, g]) =>
+    `<button class="geoopt" type="button" role="menuitemradio" aria-checked="${k === state.geo}" data-geo="${k}"><b>${k}</b>${g.label}<small>${ROWS.filter(r => r.markets.includes(k)).length} · ${g.cur.toUpperCase()}</small></button>`).join('');
+  if (UPDATED) {
+    const d = new Date(UPDATED + 'T12:00:00');
+    $('#asof').textContent = `2027 model year · data as of ${d.toLocaleDateString('en-US', {month:'long', day:'numeric', year:'numeric'})}`;
+  }
+}
+
+/* ---------- compare ---------- */
+function openCompare() {
+  const items = state.cmp.map(id => BY_ID[id]).filter(Boolean);
+  if (items.length < 2) return;
+  const rowsDef = [
+    ['Brand', r => r.brand], ['Segment', r => SEG_LABEL[r.segment]], ['Engine', r => r.engine], ['Type', r => r.engine_type + (r.turbo ? ', turbo' : '')],
+    ['Horsepower', r => r.hp, 'max', r => r.hp == null ? null : `${r.hp}`, ['hp']],
+    ['Dry weight', r => r.dry_weight_lb, 'min', r => r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
+    ['lb per hp', lbPerHp, 'min', r => lbPerHp(r)?.toFixed(1), ['hp', 'dry_weight_lb']],
+    ['Track length', r => r.track_length_in, null, r => fmtIn(r.track_length_in)], ['Track width', r => r.track_width_in, null, r => fmtIn(r.track_width_in), ['track_width_in']],
+    ['Lug height', r => r.lug_height_in, null, r => fmtIn(r.lug_height_in), ['lug_height_in']], ['Ski stance', r => r.ski_stance_in, null, r => fmtIn(r.ski_stance_in), ['ski_stance_in']],
+    ['Fuel', r => r.fuel_gal, 'max', r => r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']], ['Seats', r => r.seats],
+    ['Reverse', r => r.reverse], ['Electric start', r => r.electric_start == null ? null : r.electric_start ? 'Standard' : 'Optional / no'],
+    ['Display', r => r.display],
+    [`MSRP (${REGIONS[state.geo].cur.toUpperCase()})`, priceOf, 'min', fmtPrice],
+    ['Ordering', r => r.spring_only ? 'Spring pre-order only' : 'In season'], ['Notes', r => r.notes],
+  ];
+  const body = rowsDef.map(([label, get, best, fmt, ek]) => {
+    const vals = items.map(get);
+    const nums = vals.filter(v => typeof v === 'number');
+    const target = best && nums.length > 1 && new Set(nums).size > 1 ? (best === 'max' ? Math.max(...nums) : Math.min(...nums)) : null;
+    return `<tr><th scope="row">${label}</th>${items.map((r, i) => {
+      const shown = fmt ? fmt(r) : vals[i];
+      return `<td class="${target != null && vals[i] === target ? 'best' : ''}">${shown == null || shown === '' ? na : esc(shown) + (ek ? estMark(r, ...ek) : '')}</td>`;
+    }).join('')}</tr>`;
+  }).join('');
+  $('#cmpBody').innerHTML = `<table class="cmp-table"><thead><tr><th></th>${items.map(r => `<td>${esc(r.model)}<div class="sub">${esc(r.engine)} · ${fmtIn(r.track_length_in)}</div><a class="small" href="${esc(r.source_url)}" target="_blank" rel="noopener">Official page ↗</a></td>`).join('')}</tr></thead><tbody>${body}</tbody></table>
+    <p class="small muted" style="padding:0 18px 14px">Green marks the best value in rows where higher or lower is clearly better. <span class="est">est.</span> marks an estimate rather than a manufacturer figure; hover it for the source.</p>`;
+  $('#cmpDlg').showModal();
+}
+
+/* ---------- CSV ---------- */
+function downloadCSV() {
+  const rows = sortRows(GEO_ROWS.filter(r => passes(r)));
+  const cur = REGIONS[state.geo].cur;
+  const keys = ['brand','family','model','segment','engine','engine_type','turbo','displacement_cc','hp','track_length_in','track_width_in','lug_height_in','ski_stance_in','dry_weight_lb','fuel_gal','seats','reverse','electric_start','display',`msrp_${cur}`,...(cur === 'eur' ? ['eur_from'] : []),'spring_only','markets','model_year','estimated','source_url','verified','notes'];
+  const cell = v => { if (v == null) return ''; if (Array.isArray(v)) v = v.join(' ');
+    else if (typeof v === 'object') v = Object.entries(v).map(([k, src]) => `${k}: ${src}`).join(' | '); v = String(v); return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };
+  const csv = [keys.join(','), ...rows.map(r => keys.map(k => cell(r[k])).join(','))].join('\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv], {type:'text/csv'}));
+  a.download = `snowmobiles-2027-${state.geo.toLowerCase()}${rows.length < GEO_ROWS.length ? '-filtered' : ''}.csv`;
+  a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+/* ---------- region ---------- */
+function setGeo(g) {
+  state.geo = g;
+  store.set('sled-geo', g);
+  delete state.ranges.price;            // currency changed, old bounds are meaningless
+  state.cmp = state.cmp.filter(id => BY_ID[id]?.markets.includes(g));
+  state.open.clear();
+  computeExtents(); buildFilters(); renderStats(); render();
+}
+
+/* ---------- events ---------- */
+function resetAll() {
+  for (const k in state.facets) state.facets[k].clear();
+  state.ranges = {}; state.toggles.clear(); state.q = '';
+  syncFilterInputs(); render();
+}
+function bind() {
+  const fb = $('#filterBody');
+  fb.addEventListener('change', e => {
+    const t = e.target;
+    const facet = t.closest('[data-facet]'), tog = t.closest('[data-toggle]');
+    if (facet) { const s = state.facets[facet.dataset.facet]; t.checked ? s.add(facet.dataset.v) : s.delete(facet.dataset.v); render(); }
+    else if (tog) { t.checked ? state.toggles.add(tog.dataset.toggle) : state.toggles.delete(tog.dataset.toggle); render(); }
+  });
+  let rangeTimer;
+  fb.addEventListener('input', e => {
+    const box = e.target.closest('[data-range]'); if (!box) return;
+    clearTimeout(rangeTimer);
+    rangeTimer = setTimeout(() => {
+      const [a, b] = box.querySelectorAll('input');
+      const lo = a.value === '' ? null : +a.value, hi = b.value === '' ? null : +b.value;
+      if (lo == null && hi == null) delete state.ranges[box.dataset.range];
+      else state.ranges[box.dataset.range] = {lo, hi};
+      render();
+    }, 250);
+  });
+  let qTimer;
+  $('#q').addEventListener('input', e => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 150); });
+  $('#resetBtn').addEventListener('click', resetAll);
+  $('#sortSel').addEventListener('change', e => { const [k, d] = e.target.value.split(':'); state.sort = k; state.dir = +d; render(); });
+  $('#summary').addEventListener('click', e => {
+    const c = e.target.closest('[data-chip]'); if (!c) return;
+    const [kind, v] = c.dataset.chip.split(/:(.*)/s);
+    if (kind === 'q') state.q = '';
+    else if (kind === 'range') delete state.ranges[v];
+    else if (kind === 'toggle') state.toggles.delete(v);
+    else state.facets[kind].delete(v);
+    syncFilterInputs(); render();
+  });
+  $('#results').addEventListener('click', e => {
+    if (e.target.closest('[data-reset]')) return resetAll();
+    const s = e.target.closest('[data-sort]');
+    if (s) {
+      const k = s.dataset.sort;
+      if (state.sort === k) state.dir = -state.dir;
+      else { state.sort = k; state.dir = (k === 'hp' || k === 'track_length_in' || k === 'lug_height_in') ? -1 : 1; }
+      render(); return;
+    }
+    const o = e.target.closest('[data-open]');
+    if (o) { const id = o.dataset.open; state.open.has(id) ? state.open.delete(id) : state.open.add(id); render(); $(`[data-open="${CSS.escape(id)}"]`)?.focus(); }
+  });
+  document.addEventListener('change', e => {
+    const c = e.target.closest('[data-cmp]'); if (!c) return;
+    const id = c.dataset.cmp;
+    if (c.checked) {
+      if (state.cmp.length >= 4) { c.checked = false; $('#trayNames').textContent = 'You can compare up to 4. Remove one first.'; return; }
+      state.cmp.push(id);
+    } else state.cmp = state.cmp.filter(x => x !== id);
+    renderTray(); writeURL();
+  });
+  $('#trayClear').addEventListener('click', () => { state.cmp = []; render(); });
+  $('#trayGo').addEventListener('click', openCompare);
+  $('#cmpClose').addEventListener('click', () => $('#cmpDlg').close());
+  $('#cmpDlg').addEventListener('click', e => { if (e.target === $('#cmpDlg')) $('#cmpDlg').close(); });
+  $('#csvBtn').addEventListener('click', downloadCSV);
+  // columns menu
+  const pop = $('#colsPop'), cb = $('#colsBtn');
+  cb.addEventListener('click', () => { const open = !pop.classList.contains('open'); pop.classList.toggle('open', open); cb.setAttribute('aria-expanded', open); if (open) renderCols(); });
+  // region menu
+  const gp = $('#geoPop'), gb = $('#geoBtn');
+  const setGeoMenu = open => { gp.classList.toggle('open', open); gb.setAttribute('aria-expanded', open); if (open) (gp.querySelector('[aria-checked="true"]') || gp.firstElementChild)?.focus(); };
+  gb.addEventListener('click', () => setGeoMenu(!gp.classList.contains('open')));
+  gp.addEventListener('click', e => {
+    const o = e.target.closest('[data-geo]'); if (!o) return;
+    setGeoMenu(false); gb.focus();
+    if (o.dataset.geo !== state.geo) setGeo(o.dataset.geo);
+  });
+  gp.addEventListener('keydown', e => {
+    const items = $$('[data-geo]', gp), i = items.indexOf(document.activeElement);
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); items[(i + (e.key === 'ArrowDown' ? 1 : items.length - 1)) % items.length].focus(); }
+    if (e.key === 'Escape') { setGeoMenu(false); gb.focus(); }
+  });
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.menu:not(.geo)')) { pop.classList.remove('open'); cb.setAttribute('aria-expanded', false); }
+    if (!e.target.closest('.geo')) { gp.classList.remove('open'); gb.setAttribute('aria-expanded', false); }
+  });
+  pop.addEventListener('change', e => {
+    const k = e.target.dataset.col; if (!k) return;
+    const set = new Set(visibleCols().filter(c => !c.fixed).map(c => c.k));
+    e.target.checked ? set.add(k) : set.delete(k);
+    state.cols = set; render();
+  });
+  pop.addEventListener('click', e => { if (e.target.id === 'colsDefault') { state.cols = null; renderCols(); render(); } });
+  // filter sheet (small screens)
+  const sheet = $('#filters'), scrim = $('#scrim');
+  const setSheet = open => { sheet.classList.toggle('open', open); scrim.classList.toggle('open', open); };
+  $('#filterBtn').addEventListener('click', () => setSheet(true));
+  [$('#sheetClose'), $('#sheetApply'), scrim].forEach(el => el.addEventListener('click', () => setSheet(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { setSheet(false); pop.classList.remove('open'); } });
+  mq.addEventListener('change', render);
+}
+
+/* ---------- go ---------- */
+readURL();
+bind();
+load().then(() => {
+  computeExtents();
+  buildFilters();
+  renderStats();
+  render();
+}).catch(err => {
+  const local = location.protocol === 'file:';
+  $('#results').innerHTML = `<div class="card empty"><h3>Couldn't load the model data</h3><p>${local
+    ? 'Browsers block loading data files from a page opened straight from disk. From the repo folder, run <code>python3 -m http.server 8765</code> and open <code>http://localhost:8765/models/</code>.'
+    : `Something went wrong fetching the data (${esc(err.message)}). Try reloading.`}</p></div>`;
+});
+})();
+</script>
+</body>
+</html>
