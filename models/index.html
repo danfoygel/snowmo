@@ -132,6 +132,11 @@ legend+*{clear:both}
 .btn .badge{background:var(--accent);color:#fff;border-radius:999px;font-size:.7rem;padding:0 6px;line-height:1.5}
 #filterBtn{display:none}
 @media (max-width:960px){#filterBtn{display:inline-flex}}
+.viewseg{display:inline-flex;border:1px solid var(--line);border-radius:10px;background:var(--surface);box-shadow:var(--shadow);padding:2px;gap:2px}
+.viewseg button{border:0;background:none;border-radius:8px;padding:6px 10px;font-size:.84rem;font-weight:600;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.viewseg button:hover{background:var(--surface-2);color:var(--ink)}
+.viewseg button[aria-pressed="true"]{background:var(--data);color:#fff}
+.viewseg button:focus-visible{outline:2px solid var(--data);outline-offset:1px}
 select.sort{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:8px 10px;font-size:.86rem;box-shadow:var(--shadow);max-width:220px}
 .menu{position:relative}
 .menu-pop{position:absolute;right:0;top:calc(100% + 6px);z-index:40;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:8px 12px;min-width:200px;display:none}
@@ -180,6 +185,13 @@ tr.detail td{background:var(--row-hover);white-space:normal;padding:4px 16px 16p
 .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px 18px;font-size:.84rem}
 .dgrid div span{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
 .dnotes{margin:12px 0 0;font-size:.86rem;max-width:860px}
+.mini-wrap{overflow:auto;max-width:100%}
+table.mini{width:auto;font-size:.82rem;margin-top:4px}
+table.mini th{position:static;background:none;padding:6px 10px;font-size:.68rem}
+table.mini td{padding:6px 10px;background:none}
+table.mini td.num,table.mini th.num{padding-right:28px;text-align:right}
+table.mini td.num .est{top:8px}
+table.mini tbody tr:last-child td{border-bottom:0}
 
 /* cards (small screens) */
 .cards{display:grid;gap:10px}
@@ -262,12 +274,17 @@ footer p{max-width:900px}
         <input id="q" type="search" placeholder="Search: “backcountry 850”, “turbo”, “154”…" autocomplete="off">
       </label>
       <button class="btn" id="filterBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filters <span class="badge" id="filterBadge" hidden></span></button>
+      <div class="viewseg" id="viewSeg" role="group" aria-label="Show one row per">
+        <button type="button" data-view="config" title="One row per orderable configuration: trim + engine + track length">Configurations</button>
+        <button type="button" data-view="trim" title="One row per trim (e.g. Summit Edge), with the range of values across its configurations">Trims</button>
+        <button type="button" data-view="model" title="One row per model line (e.g. Summit), with the range of values across all its trims">Models</button>
+      </div>
       <label><span class="sr">Sort by</span><select class="sort" id="sortSel"></select></label>
       <div class="menu">
         <button class="btn" id="colsBtn" type="button" aria-expanded="false" aria-controls="colsPop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 5h16v14H4zM10 5v14M16 5v14"/></svg>Columns</button>
         <div class="menu-pop" id="colsPop"></div>
       </div>
-      <button class="btn" id="csvBtn" type="button" title="Download the rows you're viewing as CSV"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>CSV</button>
+      <button class="btn" id="csvBtn" type="button" title="Download the configurations you're viewing as CSV"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></svg>CSV</button>
     </div>
     <div class="summary" id="summary" aria-live="polite"></div>
     <div id="results"><div class="loading">Loading models…</div></div>
@@ -348,27 +365,86 @@ const linkify = s => esc(s).replace(/https?:\/\/[^\s<>"]+[^\s<>".,;:)]/g, u => {
 });
 
 /* ---------- columns ---------- */
-// sort: value used for sorting; cell: html; csv: plain value
+// sort: value used for sorting (the number itself for num columns); cell: html for one configuration.
+// Grouped rows (trim / model views): num columns show a range built from f (number format), unit and est (estimable keys);
+// other columns show the distinct values of txt, or a custom gcell.
+const fmtNum = v => String(+(+v).toFixed(2));
 const COLS = [
   {k:'model', label:'Model', fixed:true, sort:r => `${r.brand} ${r.model} ${r.engine} ${String(r.track_length_in).padStart(4,'0')}`},
-  {k:'segment', label:'Segment', sort:r => r.segment, cell:r => esc(SEG_LABEL[r.segment] || r.segment)},
+  {k:'segment', label:'Segment', sort:r => r.segment, cell:r => esc(SEG_LABEL[r.segment] || r.segment), txt:r => SEG_LABEL[r.segment] || r.segment, sep:', '},
   {k:'engine', label:'Engine', sort:r => `${r.engine_type} ${String(r.displacement_cc ?? 0).padStart(4,'0')} ${r.engine}`, cell:r =>
-    `${esc(r.engine)}<div class="sub">${esc(r.engine_type)}${r.turbo ? ' · turbo' : ''}</div>`},
-  {k:'hp', label:'HP', num:true, sort:r => r.hp, cell:r => r.hp == null ? null : withEst(String(r.hp), r, 'hp')},
-  {k:'track_length_in', label:'Track', num:true, sort:r => r.track_length_in, cell:r => fmtIn(r.track_length_in)},
-  {k:'track_width_in', label:'Width', num:true, sort:r => r.track_width_in, cell:r => withEst(fmtIn(r.track_width_in), r, 'track_width_in')},
-  {k:'lug_height_in', label:'Lug', num:true, sort:r => r.lug_height_in, cell:r => withEst(fmtIn(r.lug_height_in), r, 'lug_height_in')},
-  {k:'ski_stance_in', label:'Stance', num:true, sort:r => r.ski_stance_in, cell:r => withEst(fmtIn(r.ski_stance_in), r, 'ski_stance_in'), hidden:true},
-  {k:'dry_weight_lb', label:'Dry wt', num:true, sort:r => r.dry_weight_lb, cell:r => r.dry_weight_lb == null ? null : withEst(`${r.dry_weight_lb.toLocaleString('en-US')} lb`, r, 'dry_weight_lb')},
-  {k:'lbhp', label:'lb / hp', num:true, sort:lbPerHp, cell:r => { const v = lbPerHp(r); return v == null ? null : withEst(v.toFixed(1), r, 'hp', 'dry_weight_lb'); }, title:'Dry weight per horsepower. Lower is quicker.'},
-  {k:'fuel_gal', label:'Fuel', num:true, sort:r => r.fuel_gal, cell:r => r.fuel_gal == null ? null : withEst(`${r.fuel_gal} gal`, r, 'fuel_gal'), hidden:true},
-  {k:'seats', label:'Seats', num:true, sort:r => r.seats, cell:r => r.seats === 2 ? '2-up' : '1', hidden:true},
-  {k:'reverse', label:'Reverse', sort:r => r.reverse, cell:r => r.reverse && esc(r.reverse), hidden:true},
-  {k:'electric_start', label:'E-start', sort:r => r.electric_start == null ? null : +r.electric_start, cell:r => r.electric_start == null ? null : (r.electric_start ? 'Std' : 'Opt / no'), hidden:true},
-  {k:'display', label:'Display', sort:r => r.display, cell:r => r.display && esc(r.display), hidden:true},
-  {k:'price', label:'MSRP', num:true, sort:priceOf, cell:r => { const v = fmtPrice(r); return v && priceFrom(r) ? `<span title="Starting price for this model package; this configuration may cost more">${esc(v)}</span>` : v; }},
+    `${esc(r.engine)}<div class="sub">${esc(r.engine_type)}${r.turbo ? ' · turbo' : ''}</div>`, gcell:rows => {
+      const engs = uniq(rows.map(r => r.engine)), shown = engs.slice(0, 3);
+      const types = uniq(rows.map(r => r.engine_type)).join(' / ');
+      const turbo = rows.every(r => r.turbo) ? ' · turbo' : rows.some(r => r.turbo) ? ' · turbo avail.' : '';
+      return `<span title="${esc(engs.join('\n'))}">${shown.map(esc).join('<br>')}</span>${engs.length > shown.length ? `<div class="sub">+${engs.length - shown.length} more</div>` : ''}<div class="sub">${esc(types)}${turbo}</div>`;
+    }},
+  {k:'hp', label:'HP', num:true, est:['hp'], sort:r => r.hp, cell:r => r.hp == null ? null : withEst(String(r.hp), r, 'hp')},
+  {k:'track_length_in', label:'Track', num:true, f:fmtNum, unit:'″', sort:r => r.track_length_in, cell:r => fmtIn(r.track_length_in)},
+  {k:'track_width_in', label:'Width', num:true, f:fmtNum, unit:'″', est:['track_width_in'], sort:r => r.track_width_in, cell:r => withEst(fmtIn(r.track_width_in), r, 'track_width_in')},
+  {k:'lug_height_in', label:'Lug', num:true, f:fmtNum, unit:'″', est:['lug_height_in'], sort:r => r.lug_height_in, cell:r => withEst(fmtIn(r.lug_height_in), r, 'lug_height_in')},
+  {k:'ski_stance_in', label:'Stance', num:true, f:fmtNum, unit:'″', est:['ski_stance_in'], sort:r => r.ski_stance_in, cell:r => withEst(fmtIn(r.ski_stance_in), r, 'ski_stance_in'), hidden:true},
+  {k:'dry_weight_lb', label:'Dry wt', num:true, f:v => v.toLocaleString('en-US'), unit:' lb', est:['dry_weight_lb'], sort:r => r.dry_weight_lb, cell:r => r.dry_weight_lb == null ? null : withEst(`${r.dry_weight_lb.toLocaleString('en-US')} lb`, r, 'dry_weight_lb')},
+  {k:'lbhp', label:'lb / hp', num:true, f:v => v.toFixed(1), est:['hp', 'dry_weight_lb'], sort:lbPerHp, cell:r => { const v = lbPerHp(r); return v == null ? null : withEst(v.toFixed(1), r, 'hp', 'dry_weight_lb'); }, title:'Dry weight per horsepower. Lower is quicker.'},
+  {k:'fuel_gal', label:'Fuel', num:true, unit:' gal', est:['fuel_gal'], sort:r => r.fuel_gal, cell:r => r.fuel_gal == null ? null : withEst(`${r.fuel_gal} gal`, r, 'fuel_gal'), hidden:true},
+  {k:'seats', label:'Seats', num:true, sort:r => r.seats, cell:r => r.seats === 2 ? '2-up' : '1', gcell:rows => { const s = uniq(rows.map(r => r.seats)); return s.length > 1 ? '1–2' : s[0] === 2 ? '2-up' : '1'; }, hidden:true},
+  {k:'reverse', label:'Reverse', sort:r => r.reverse, cell:r => r.reverse && esc(r.reverse), txt:r => r.reverse, hidden:true},
+  {k:'electric_start', label:'E-start', sort:r => r.electric_start == null ? null : +r.electric_start, cell:r => r.electric_start == null ? null : (r.electric_start ? 'Std' : 'Opt / no'), txt:r => r.electric_start == null ? null : (r.electric_start ? 'Std' : 'Opt / no'), hidden:true},
+  {k:'display', label:'Display', sort:r => r.display, cell:r => r.display && esc(r.display), txt:r => r.display, hidden:true},
+  {k:'price', label:'MSRP', num:true, f:v => fmtMoney(v, REGIONS[state.geo].cur), sort:priceOf, cell:r => { const v = fmtPrice(r); return v && priceFrom(r) ? `<span title="Starting price for this model package; this configuration may cost more">${esc(v)}</span>` : v; }},
 ];
 const COL = Object.fromEntries(COLS.map(c => [c.k, c]));
+
+/* ---------- grouping (trim / model views) ---------- */
+const VIEWS = {
+  config: {one:'configuration', many:'configurations'},
+  trim: {one:'trim', many:'trims', key:r => `${r.brand}|${r.family}|${r.model}`, name:r => r.model},
+  model: {one:'model', many:'models', key:r => `${r.brand}|${r.family}`, name:r => r.family},
+};
+const uniq = a => [...new Set(a.filter(v => v != null && v !== ''))];
+// Group already-sorted configurations; each group keeps its configurations in that order.
+function groupRows(rows, view = state.view) {
+  const V = VIEWS[view], m = new Map();
+  for (const r of rows) {
+    const id = `${view}:${V.key(r)}`;
+    let g = m.get(id);
+    if (!g) m.set(id, g = {_group:true, id, brand:r.brand, family:r.family, name:V.name(r), rows:[]});
+    g.rows.push(r);
+  }
+  return [...m.values()];
+}
+// "est." badge for a range: flags it when any configuration's value is an estimate
+function groupEst(rows, ks) {
+  const n = rows.filter(r => ks.some(k => isEst(r, k))).length;
+  return n ? `<span class="est" title="${esc(`Includes estimates (not manufacturer figures) for ${n} of ${rows.length} configuration${rows.length > 1 ? 's' : ''}. Open the row to see which.`)}">est.</span>` : '';
+}
+function numRange(c, rows) {
+  const vs = rows.map(c.sort).filter(v => v != null);
+  if (!vs.length) return null;
+  const lo = Math.min(...vs), hi = Math.max(...vs), f = c.f || String;
+  return (lo === hi ? f(lo) : `${f(lo)}–${f(hi)}`) + (c.unit || '');
+}
+function groupCell(c, g) {
+  if (c.gcell) return c.gcell(g.rows);
+  if (c.num) {
+    const v = numRange(c, g.rows);
+    if (v == null) return null;
+    let html = esc(v) + groupEst(g.rows, c.est || []);
+    if (c.k === 'price' && g.rows.some(priceFrom)) html = `<span title="Includes package “from” prices; some configurations may cost more">${html}</span>`;
+    return html;
+  }
+  const vals = uniq(g.rows.map(c.txt));
+  return vals.length ? esc(vals.join(c.sep || ' / ')) : null;
+}
+// Sort value for a row or group. Ranges sort by their low end ascending and their high end descending.
+function sortVal(c, item, dir) {
+  if (!item._group) return c.sort(item);
+  if (c.k === 'model') return `${item.brand} ${item.name}`;
+  const vs = item.rows.map(c.sort).filter(v => v != null && v !== '');
+  if (!vs.length) return null;
+  if (c.num) return dir > 0 ? Math.min(...vs) : Math.max(...vs);
+  return vs.sort()[0];
+}
 
 /* ---------- filters ---------- */
 const FACETS = [
@@ -394,7 +470,7 @@ const TOGGLES = [
 
 /* ---------- state (mirrored in the URL) ---------- */
 const state = {
-  q:'', geo:'US', sort:'price', dir:1,
+  q:'', geo:'US', sort:'price', dir:1, view:'config',
   facets:{brand:new Set(), seg:new Set(), eng:new Set()},
   ranges:{}, toggles:new Set(), cmp:[], cols:null, open:new Set(),
 };
@@ -402,6 +478,7 @@ const state = {
 function readURL() {
   const p = new URLSearchParams(location.search);
   state.q = p.get('q') || '';
+  state.view = VIEWS[p.get('view')] ? p.get('view') : 'config';
   const g = (p.get('geo') || store.get('sled-geo') || 'US').toUpperCase();
   state.geo = REGIONS[g] ? g : 'US';
   const s = (p.get('sort') || '').split(':');
@@ -419,6 +496,7 @@ function readURL() {
 function writeURL() {
   const p = new URLSearchParams();
   if (state.q) p.set('q', state.q);
+  if (state.view !== 'config') p.set('view', state.view);
   if (state.geo !== 'US') p.set('geo', state.geo.toLowerCase());
   if (state.sort !== 'price' || state.dir !== 1) p.set('sort', `${state.sort}:${state.dir < 0 ? 'desc' : 'asc'}`);
   for (const f of FACETS) if (state.facets[f.k].size) p.set(f.k, [...state.facets[f.k]].join(','));
@@ -478,9 +556,9 @@ function passes(r, skip) {
   return true;
 }
 function sortRows(rows) {
-  const get = COL[state.sort].sort, d = state.dir;
-  const tie = COL.model.sort;
-  return rows.map(r => [get(r), r]).sort(([a, ra], [b, rb]) => {
+  const c = COL[state.sort], d = state.dir;
+  const tie = r => sortVal(COL.model, r, 1);
+  return rows.map(r => [sortVal(c, r, d), r]).sort(([a, ra], [b, rb]) => {
     const an = a == null || a === '', bn = b == null || b === '';
     if (an !== bn) return an ? 1 : -1; // blanks always last
     if (!an && a !== b) return (a < b ? -1 : 1) * d;
@@ -539,7 +617,34 @@ function updateCounts() {
 
 /* ---------- rendering ---------- */
 const mq = matchMedia('(max-width: 760px)');
+function groupModelCell(g) {
+  const rows = g.rows, tags = [];
+  const nTrims = uniq(rows.map(r => r.model)).length, nCfg = rows.length;
+  const parts = [];
+  if (state.view === 'model' && nTrims > 1) parts.push(`${nTrims} trims`);
+  parts.push(`${nCfg} configuration${nCfg > 1 ? 's' : ''}`);
+  if (rows.some(r => r.seats === 2)) tags.push(`<span class="tag">${rows.every(r => r.seats === 2) ? '2-up' : '2-up avail.'}</span>`);
+  if (rows.every(r => r.spring_only)) tags.push('<span class="tag w" title="Only orderable during the spring pre-order window">Spring only</span>');
+  else if (rows.some(r => r.spring_only)) tags.push(`<span class="tag w" title="${rows.filter(r => r.spring_only).length} of ${nCfg} configurations are only orderable during the spring pre-order window">Some spring only</span>`);
+  if (rows.some(r => r.engine_type === 'electric')) tags.push('<span class="tag g">Electric</span>');
+  return `<button class="mname" type="button" data-open="${esc(g.id)}" aria-expanded="${state.open.has(g.id)}">
+    <span class="sub"><span class="bdot" style="background:${BRAND_COLOR[g.brand] || 'var(--muted)'}"></span>${esc(g.brand)}</span>
+    <b>${esc(g.name)}</b><span class="sub">${parts.join(' · ')}</span>${tags.length ? `<div>${tags.join('')}</div>` : ''}</button>`;
+}
+// Expanded group: its matching configurations, each with a compare box
+function groupDetailHTML(g) {
+  const showTrim = state.view === 'model' && uniq(g.rows.map(r => r.model)).length > 1;
+  const cols = ['hp', 'lug_height_in', 'dry_weight_lb', 'price'].map(k => COL[k]);
+  const head = `${showTrim ? '<th>Trim</th>' : ''}<th>Engine</th><th class="num">Track</th>${cols.map(c => `<th class="num">${c.label}</th>`).join('')}<th><span class="sr">Compare</span>⇄</th>`;
+  const body = g.rows.map(r => `<tr>${showTrim ? `<td>${esc(r.model)}</td>` : ''}<td>${esc(r.engine)}${r.spring_only ? ' <span class="tag w" title="Only orderable during the spring pre-order window">Spring</span>' : ''}</td><td class="num">${fmtIn(r.track_length_in)}</td>${cols.map(c => { const v = c.cell(r); return `<td class="num">${v == null || v === '' ? na : v}</td>`; }).join('')}<td class="cmp"><input type="checkbox" data-cmp="${esc(r.id)}" aria-label="Compare ${esc(r.model)} ${esc(r.engine)} ${fmtIn(r.track_length_in)}" ${state.cmp.includes(r.id) ? 'checked' : ''}></td></tr>`).join('');
+  const sources = uniq(g.rows.map(r => r.source_url));
+  const notes = uniq(g.rows.map(r => r.notes));
+  return `<div class="mini-wrap"><table class="mini"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>
+    ${notes.length === 1 ? `<p class="dnotes">${esc(notes[0])}</p>` : ''}
+    <p class="dnotes small muted">${notes.length > 1 ? 'Switch to Configurations view for each one\'s notes and estimate sources. ' : ''}Source${sources.length > 1 ? 's' : ''}: ${sources.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(new URL(u).hostname.replace(/^www\./, '') + new URL(u).pathname.replace(/\/$/, '').replace(/^.*\//, '/').replace(/\.html$/, ''))}</a>`).join(', ')}</p>`;
+}
 function modelCell(r) {
+  if (r._group) return groupModelCell(r);
   const tags = [];
   if (r.seats === 2) tags.push('<span class="tag">2-up</span>');
   if (r.spring_only) tags.push('<span class="tag w" title="Only orderable during the spring pre-order window">Spring only</span>');
@@ -576,11 +681,12 @@ function renderTable(rows) {
     const open = state.open.has(r.id);
     const tds = cols.map(c => {
       if (c.k === 'model') return `<td class="sticky-col wrap-ok">${modelCell(r)}</td>`;
-      const v = c.cell(r);
+      const v = r._group ? groupCell(c, r) : c.cell(r);
       return `<td class="${c.num ? 'num' : ''}">${v == null || v === '' ? na : v}</td>`;
     }).join('');
-    return `<tr class="${open ? 'open' : ''}">${tds}<td class="cmp"><input type="checkbox" data-cmp="${esc(r.id)}" aria-label="Compare ${esc(r.brand)} ${esc(r.model)}" ${state.cmp.includes(r.id) ? 'checked' : ''}></td></tr>` +
-      (open ? `<tr class="detail"><td colspan="${cols.length + 1}"><div class="dwrap">${detailHTML(r)}</div></td></tr>` : '');
+    const cmp = r._group ? '' : `<input type="checkbox" data-cmp="${esc(r.id)}" aria-label="Compare ${esc(r.brand)} ${esc(r.model)}" ${state.cmp.includes(r.id) ? 'checked' : ''}>`;
+    return `<tr class="${open ? 'open' : ''}">${tds}<td class="cmp">${cmp}</td></tr>` +
+      (open ? `<tr class="detail"><td colspan="${cols.length + 1}"><div class="dwrap">${r._group ? groupDetailHTML(r) : detailHTML(r)}</div></td></tr>` : '');
   }).join('');
   return `<div class="table-wrap"><table><thead><tr>${head}<th scope="col" class="cmp" title="Compare"><span class="sr">Compare</span><span style="padding:10px 12px;display:block">⇄</span></th></tr></thead><tbody>${body}</tbody></table></div>`;
 }
@@ -590,7 +696,20 @@ function renderCards(rows) {
     if (v == null) return `<span class="na">—</span><small>no price</small>`;
     return `${fmtMoney(v, REGIONS[state.geo].cur)}<small>${priceFrom(r) ? 'from · MSRP' : 'MSRP'}</small>`;
   };
-  return `<div class="cards">${rows.map(r => `<article class="card">
+  const groupCard = g => {
+    const p = numRange(COL.price, g.rows), hp = numRange(COL.hp, g.rows), lug = numRange(COL.lug_height_in, g.rows);
+    const pick = k => groupCell(COL[k], g) ?? na;
+    return `<article class="card">
+    <div class="card-top">${modelCell(g)}<div class="price">${p ? esc(p) : '<span class="na">—</span>'}<small>${p ? 'MSRP' : 'no price'}</small></div></div>
+    <div class="specs">
+      <div><span>Power</span>${hp ? `${esc(hp)} hp${groupEst(g.rows, ['hp'])}` : esc(uniq(g.rows.map(r => r.engine_type)).join(' / '))}</div>
+      <div><span>Track</span>${pick('track_length_in')}${lug ? ` × ${esc(lug)}` : ''}</div>
+      <div><span>Dry wt</span>${pick('dry_weight_lb')}</div>
+    </div>
+    ${state.open.has(g.id) ? `<div class="card-detail">${groupDetailHTML(g)}</div>` : ''}
+  </article>`;
+  };
+  return `<div class="cards">${rows.map(r => r._group ? groupCard(r) : `<article class="card">
     <div class="card-top">${modelCell(r)}<div class="price">${price(r)}</div></div>
     <div class="specs">
       <div><span>Power</span>${r.hp != null ? withEst(`${r.hp} hp`, r, 'hp') : esc(r.engine_type)}</div>
@@ -601,7 +720,7 @@ function renderCards(rows) {
     <label class="cmpl"><input type="checkbox" data-cmp="${esc(r.id)}" ${state.cmp.includes(r.id) ? 'checked' : ''}>Compare</label>
   </article>`).join('')}</div>`;
 }
-function renderSummary(n) {
+function renderSummary(n, groups) {
   const chips = [];
   for (const f of FACETS) for (const v of state.facets[f.k]) chips.push([`${f.k}:${v}`, f.opts.find(o => o[0] === v)[1]]);
   for (const r of RANGES) {
@@ -612,7 +731,13 @@ function renderSummary(n) {
   }
   for (const t of TOGGLES) if (state.toggles.has(t.k)) chips.push([`toggle:${t.k}`, t.label]);
   if (state.q) chips.push(['q', `“${state.q}”`]);
-  $('#summary').innerHTML = `<span class="count">${n.toLocaleString('en-US')} of ${GEO_ROWS.length.toLocaleString('en-US')} configurations</span>` +
+  const fmtN = x => x.toLocaleString('en-US');
+  let count = `${fmtN(n)} of ${fmtN(GEO_ROWS.length)} configurations`;
+  if (groups) {
+    const V = VIEWS[state.view], total = groupRows(GEO_ROWS).length;
+    count = `${fmtN(groups.length)} of ${fmtN(total)} ${total === 1 ? V.one : V.many}<span class="muted" style="font-weight:400"> · ${fmtN(n)} configuration${n === 1 ? '' : 's'}</span>`;
+  }
+  $('#summary').innerHTML = `<span class="count">${count}</span>` +
     chips.map(([k, l]) => `<button class="chip" type="button" data-chip="${esc(k)}" aria-label="Remove filter ${esc(l)}">${esc(l)}<span aria-hidden="true">×</span></button>`).join('');
   const nf = chips.length;
   $('#filterBadge').hidden = !nf; $('#filterBadge').textContent = nf;
@@ -644,10 +769,13 @@ function renderTray() {
 }
 function render() {
   if (!ROWS.length) return;
-  const rows = sortRows(GEO_ROWS.filter(r => passes(r)));
-  renderSummary(rows.length);
+  const cfg = sortRows(GEO_ROWS.filter(r => passes(r)));
+  const groups = state.view === 'config' ? null : sortRows(groupRows(cfg));
+  const rows = groups || cfg;
+  renderSummary(cfg.length, groups);
   updateCounts();
   renderSortSelect();
+  $$('#viewSeg [data-view]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === state.view));
   $('#results').innerHTML = rows.length ? (mq.matches ? renderCards(rows) : renderTable(rows)) :
     `<div class="card empty"><h3>No sleds match</h3><p>Try removing a filter. Ranges also hide sleds whose value isn't published.</p><button class="btn" type="button" data-reset>Reset all filters</button></div>`;
   renderTray();
@@ -755,6 +883,10 @@ function bind() {
   let qTimer;
   $('#q').addEventListener('input', e => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 150); });
   $('#resetBtn').addEventListener('click', resetAll);
+  $('#viewSeg').addEventListener('click', e => {
+    const b = e.target.closest('[data-view]'); if (!b || b.dataset.view === state.view) return;
+    state.view = b.dataset.view; render();
+  });
   $('#sortSel').addEventListener('change', e => { const [k, d] = e.target.value.split(':'); state.sort = k; state.dir = +d; render(); });
   $('#summary').addEventListener('click', e => {
     const c = e.target.closest('[data-chip]'); if (!c) return;
