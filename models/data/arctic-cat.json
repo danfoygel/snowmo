@@ -35,6 +35,7 @@
       "dry_weight_lb": "2026 Norseman 400 146x1.6 Cobra, Xtra-Action official estimated dry weight 453 lb (renamed Bearcat 400 for 2027: same engine, track, rear suspension, stance, fuel and price); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/bearcat-400",
+    "image": "img/arctic-cat-bearcat-400.webp",
     "verified": "2026-12-01",
     "notes": "Xtra-Action rear suspension; Cobra track. 65 hp is Arctic Cat's press-release rating for the same 397cc single in the Jag 400."
   },
@@ -74,6 +75,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/bearcat-600-lt",
+    "image": "img/arctic-cat-bearcat-600-lt.webp",
     "verified": "2026-12-01",
     "notes": "Xtra-Action rear suspension; Cobra track. EPS standard."
   },
@@ -113,6 +115,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/bearcat-858-lt",
+    "image": "img/arctic-cat-bearcat-858-lt.webp",
     "verified": "2026-12-01",
     "notes": "Xtra-Action rear suspension; Cobra track. EPS standard."
   },
@@ -152,6 +155,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/el-tigre-600",
+    "image": "img/arctic-cat-el-tigre-600.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action ATAC rear suspension; Arrowhead track. EPS standard."
   },
@@ -191,6 +195,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/el-tigre-858",
+    "image": "img/arctic-cat-el-tigre-858.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action ATAC rear suspension; Arrowhead track. EPS standard."
   },
@@ -230,6 +235,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/el-tigre-858",
+    "image": "img/arctic-cat-el-tigre-858.webp",
     "verified": "2026-12-01",
     "notes": "Cross-Action II rear suspension; Arrowhead track. EPS standard."
   },
@@ -269,6 +275,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/hcr-858",
+    "image": "img/arctic-cat-hcr-858.webp",
     "verified": "2026-12-01",
     "notes": "HCX rear suspension; PowerClaw track."
   },
@@ -308,6 +315,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/hcx-858",
+    "image": "img/arctic-cat-hcx-858.webp",
     "verified": "2026-12-01",
     "notes": "HCX rear suspension; PowerClaw track. White color (+$100) appears to be the spring-pre-order-only Whiteout package."
   },
@@ -346,6 +354,7 @@
       "dry_weight_lb": "Derived: 2026 ZR 400 121x14 (now Jag 400) 415 lb + ~6 lb for 8 in more track (Arctic Cat's 2026 ZR 858 Sno Pro: 463 lb at 129 vs 469 lb at 137) + ~4 lb for 15 in track width and Slide-Action rear. Snow Goer's first look lists 481 lb (https://snowgoer.com/snowmobiles/first-look/2027-arctic-cat-jag-400-sno-pro/34034/), not used: heavier than Arctic Cat's own 463 lb for the two-up Riot Touring 400 on the same chassis. Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/jag-400-sno-pro",
+    "image": "img/arctic-cat-jag-400-sno-pro.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action rear suspension; Ripsaw track. White color (+$100) appears to be the spring-pre-order-only Whiteout package."
   },
@@ -384,6 +393,7 @@
       "dry_weight_lb": "2026 ZR 400 121x14x1.0 Hacksaw official estimated dry weight 415 lb (renamed Jag 400 for 2027: same engine, track, stance, fuel and price); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/jag-400",
+    "image": "img/arctic-cat-jag-400.webp",
     "verified": "2026-12-01",
     "notes": "Slide-rail rear suspension; Hacksaw track."
   },
@@ -423,6 +433,7 @@
       "dry_weight_lb": "2026 M 400 146x2.0 Challenger, Alpha One official estimated dry weight 425 lb (same configuration); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-400-alpha-one",
+    "image": "img/arctic-cat-m-400-alpha-one.webp",
     "verified": "2026-12-01",
     "notes": "Alpha One rear suspension; Challenger track. 65 hp is Arctic Cat's press-release rating for the same 397cc single in the Jag 400."
   },
@@ -462,6 +473,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-600-sno-pro-alpha-one",
+    "image": "img/arctic-cat-m-600-sno-pro-alpha-one.webp",
     "verified": "2026-12-01",
     "notes": "Alpha One rear suspension; PowerClaw track."
   },
@@ -501,6 +513,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-600-sno-pro-alpha-one",
+    "image": "img/arctic-cat-m-600-sno-pro-alpha-one.webp",
     "verified": "2026-12-01",
     "notes": "Alpha One rear suspension; PowerClaw track."
   },
@@ -540,6 +553,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-600-sno-pro",
+    "image": "img/arctic-cat-m-600-sno-pro.webp",
     "verified": "2026-12-01",
     "notes": "Mountain Twin-Rail rear suspension; PowerClaw track."
   },
@@ -579,6 +593,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-600-sno-pro",
+    "image": "img/arctic-cat-m-600-sno-pro.webp",
     "verified": "2026-12-01",
     "notes": "Mountain Twin-Rail rear suspension; PowerClaw track."
   },
@@ -618,6 +633,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-858-sno-pro-alpha-one",
+    "image": "img/arctic-cat-m-858-sno-pro-alpha-one.webp",
     "verified": "2026-12-01",
     "notes": "Alpha One rear suspension; PowerClaw track. Also orderable: Electric Start $18,799; G8 $19,449; G8, Electric Start $19,849 (base: Sport, Manual Start). White color (+$100) appears to be the spring-pre-order-only Whiteout package."
   },
@@ -657,6 +673,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-858-sno-pro-alpha-one",
+    "image": "img/arctic-cat-m-858-sno-pro-alpha-one.webp",
     "verified": "2026-12-01",
     "notes": "Alpha One rear suspension; PowerClaw track. Also orderable: Electric Start $18,249; G8 $19,249; G8, Electric Start $19,649 (base: Sport, Manual Start). White color (+$100) appears to be the spring-pre-order-only Whiteout package."
   },
@@ -696,6 +713,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-858-sno-pro-alpha-one",
+    "image": "img/arctic-cat-m-858-sno-pro-alpha-one.webp",
     "verified": "2026-12-01",
     "notes": "Alpha One rear suspension; PowerClaw track. Also orderable: Electric Start $18,899; G8 $19,799; G8, Electric Start $20,199 (base: Sport, Manual Start). White color (+$100) appears to be the spring-pre-order-only Whiteout package."
   },
@@ -735,6 +753,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-858-sno-pro-alpha-one",
+    "image": "img/arctic-cat-m-858-sno-pro-alpha-one.webp",
     "verified": "2026-12-01",
     "notes": "Alpha One rear suspension; PowerClaw track."
   },
@@ -774,6 +793,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-858-sno-pro",
+    "image": "img/arctic-cat-m-858-sno-pro.webp",
     "verified": "2026-12-01",
     "notes": "Mountain Twin-Rail rear suspension; PowerClaw track. Also orderable: Electric Start $18,399; G8 $19,299; G8, Electric Start $19,699 (base: Sport, Manual Start)."
   },
@@ -813,6 +833,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/m-858-sno-pro",
+    "image": "img/arctic-cat-m-858-sno-pro.webp",
     "verified": "2026-12-01",
     "notes": "Mountain Twin-Rail rear suspension; PowerClaw track."
   },
@@ -852,6 +873,7 @@
       "dry_weight_lb": "2026 Riot Touring 400 146x1.25 Ripsaw official estimated dry weight 463 lb (renamed Pantera 400 for 2027: same engine, track, stance, fuel); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/pantera-400",
+    "image": "img/arctic-cat-pantera-400.webp",
     "verified": "2026-12-01",
     "notes": "Slide-rail rear suspension; Ripsaw track. 65 hp is Arctic Cat's press-release rating for the same 397cc single in the Jag 400."
   },
@@ -891,6 +913,7 @@
       "dry_weight_lb": "2026 Pantera 7000 146 official estimated dry weight 621 lb (unchanged model); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/pantera-7000",
+    "image": "img/arctic-cat-pantera-7000.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action rear suspension; Ripsaw track. Arctic Cat describes the 1049cc 7000 engine as '135-class' horsepower."
   },
@@ -930,6 +953,7 @@
       "hp": "Sibling model: Arctic Cat rates the Thundercat's 998cc turbo at 200 hp (https://powersportsbusiness.com/top-stories/2026/02/26/arctic-cat-reveals-2027-snowmobile-lineup-with-expanded-eps-new-suspension/); Arctic Cat's model copy says the Pantera 9000 has 'the same engine as the ZR Thundercat' (dealer listing: https://www.zeiglermotorsports.com/inventory/v1/Current/Arctic-Cat/Snowmobile/Touring/Pantera-9000)"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/pantera-9000",
+    "image": "img/arctic-cat-pantera-9000.webp",
     "verified": "2026-12-01",
     "notes": "Spec table lists power steering 'Not Equipped' although the page highlights EPS; HP unpublished. Slide-Action rear suspension; Ripsaw track."
   },
@@ -968,6 +992,7 @@
       "dry_weight_lb": "2026 Riot 9000 ATAC 146x1.35 Cobra, Cross-Action official estimated dry weight 594 lb (same engine/track/suspension, now sold as Thundercat 146); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/thundercat",
+    "image": "img/arctic-cat-thundercat.webp",
     "verified": "2026-12-01",
     "notes": "Cross-Action II rear suspension; Cobra track. EPS standard."
   },
@@ -1006,6 +1031,7 @@
       "dry_weight_lb": "2026 ZR 9000 Thundercat 137 official estimated dry weight 589 lb (same configuration); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/thundercat",
+    "image": "img/arctic-cat-thundercat.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action ATAC rear suspension; Ripsaw II track. EPS standard."
   },
@@ -1045,6 +1071,7 @@
       "hp": "Widescape's own WS250 technical sheet (2022, before Arctic Cat bought Widescape), same 242cc engine: 15 kW (20 hp): https://widescape.ca/wp-content/uploads/2022/06/WS250-Technical-Sheet.pdf"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/widescape-ws-250",
+    "image": "img/arctic-cat-widescape-ws-250.webp",
     "verified": "2026-12-01",
     "notes": "Stand-up enduro sled ('Enduro' category; no seat, single ski). Arctic Cat quotes 'just 200 pounds' without saying dry or wet. Widescape rear suspension; Soucy track."
   },
@@ -1084,6 +1111,7 @@
       "dry_weight_lb": "Derived: 2026 Norseman 400 146x1.6 Cobra (same mid-size chassis, 397cc engine, track and stance; Xtra-Action rear vs XF's slide-rail) 453 lb. Source figures: Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/xf-400",
+    "image": "img/arctic-cat-xf-400.webp",
     "verified": "2026-12-01",
     "notes": "Slide-rail rear suspension; Cobra track. 65 hp is Arctic Cat's press-release rating for the same 397cc single in the Jag 400."
   },
@@ -1123,6 +1151,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/xf-600-sno-pro",
+    "image": "img/arctic-cat-xf-600-sno-pro.webp",
     "verified": "2026-12-01",
     "notes": "Cross-Action II rear suspension; Hurricane track."
   },
@@ -1162,6 +1191,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/xf-858-sno-pro",
+    "image": "img/arctic-cat-xf-858-sno-pro.webp",
     "verified": "2026-12-01",
     "notes": "Cross-Action II rear suspension; Hurricane track. Also orderable: G8 $18,699 (base: Sport). White color (+$100) appears to be the spring-pre-order-only Whiteout package."
   },
@@ -1201,6 +1231,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/xf-858",
+    "image": "img/arctic-cat-xf-858.webp",
     "verified": "2026-12-01",
     "notes": "Cross-Action II rear suspension; Hurricane track."
   },
@@ -1240,6 +1271,7 @@
       "hp": "PowerSportsGuide Arctic Cat engine chart lists the 123cc 120-class 4-stroke at 6.5 hp (compiled figure, no primary source cited): https://powersportsguide.com/arctic-cat-snowmobile-horsepower"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-120",
+    "image": "img/arctic-cat-zr-120.webp",
     "verified": "2026-12-01",
     "notes": "Youth sled for ages ~6–9, speed-governed. Manual (pull) start."
   },
@@ -1279,6 +1311,7 @@
       "hp": "PowerSportsGuide ZR 200 review: 192cc single 'provides about 9 horsepower at 5,400 RPM': https://powersportsguide.com/arctic-cat-zr-200"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-200",
+    "image": "img/arctic-cat-zr-200.webp",
     "verified": "2026-12-01",
     "notes": "Slide-rail rear suspension; Cobra track."
   },
@@ -1318,6 +1351,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600-r-xc-eps",
+    "image": "img/arctic-cat-zr-600-r-xc-eps.webp",
     "verified": "2026-12-01",
     "notes": "R-XC Slide-Action rear suspension; Cobra track. EPS standard."
   },
@@ -1357,6 +1391,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600-sno-pro",
+    "image": "img/arctic-cat-zr-600-sno-pro.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action Coupled rear suspension; Ripsaw II track. No EPS; EPS version listed separately."
   },
@@ -1396,6 +1431,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600-sno-pro",
+    "image": "img/arctic-cat-zr-600-sno-pro-eps.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action Coupled rear suspension; Ripsaw II track. EPS configuration (comes with G8 display). White color (+$100) appears to be the spring-pre-order-only Whiteout package."
   },
@@ -1435,6 +1471,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600-sno-pro",
+    "image": "img/arctic-cat-zr-600-sno-pro.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action rear suspension; Ripsaw track. No EPS; EPS version listed separately."
   },
@@ -1474,6 +1511,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600",
+    "image": "img/arctic-cat-zr-600.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action ATAC rear suspension; Ripsaw II track. No EPS; EPS version listed separately."
   },
@@ -1513,6 +1551,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600",
+    "image": "img/arctic-cat-zr-600-eps.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action ATAC rear suspension; Ripsaw II track. EPS configuration (comes with G8 display)."
   },
@@ -1552,6 +1591,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600",
+    "image": "img/arctic-cat-zr-600.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action rear suspension; Ripsaw track. No EPS; EPS version listed separately."
   },
@@ -1591,6 +1631,7 @@
       "hp": "AmSnow-tested 124.6 hp for the 599cc C-TEC2 (2016 M 6000 Sno Pro long-term test spec box, '*AmSnow tested'): https://www.snowest.com/2015/11/longterm-test-2016-arctic-cat-m-6000-sno-pro-141"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-600",
+    "image": "img/arctic-cat-zr-600-eps.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action rear suspension; Ripsaw track. EPS configuration (comes with G8 display)."
   },
@@ -1630,6 +1671,7 @@
       "dry_weight_lb": "2026 ZR 7000 137 official estimated dry weight 541 lb (unchanged model); Arctic Cat MY2026 model spec sheet ('Estimated Dry Weight'): https://www.arcticinsider.com/wp-content/uploads/2025/05/2026-ARCTIC-CAT-MODEL-SPECS.pdf"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-7000",
+    "image": "img/arctic-cat-zr-7000.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action rear suspension; Ripsaw II track. Arctic Cat describes the 1049cc 7000 engine as '135-class' horsepower."
   },
@@ -1669,6 +1711,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858-r-xc-eps",
+    "image": "img/arctic-cat-zr-858-r-xc-eps.webp",
     "verified": "2026-12-01",
     "notes": "R-XC Slide-Action rear suspension; Cobra track. EPS standard."
   },
@@ -1708,6 +1751,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858-sno-pro",
+    "image": "img/arctic-cat-zr-858-sno-pro-eps.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action Coupled rear suspension; Ripsaw II track. EPS configuration (comes with G8 display). White color (+$100) appears to be the spring-pre-order-only Whiteout package."
   },
@@ -1747,6 +1791,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858-sno-pro",
+    "image": "img/arctic-cat-zr-858-sno-pro.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action Coupled rear suspension; Ripsaw II track. No EPS; EPS version listed separately."
   },
@@ -1786,6 +1831,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858-sno-pro",
+    "image": "img/arctic-cat-zr-858-sno-pro.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action rear suspension; Ripsaw track. No EPS; EPS version listed separately."
   },
@@ -1825,6 +1871,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858-white-tiger",
+    "image": "img/arctic-cat-zr-858-white-tiger.webp",
     "verified": "2026-12-01",
     "notes": "Spring-order-only Whiteout model (Spring Guarantee pre-order, closed March 23, 2026). Cross-Action II rear suspension; Arrowhead track. EPS standard."
   },
@@ -1864,6 +1911,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858-white-tiger",
+    "image": "img/arctic-cat-zr-858-white-tiger.webp",
     "verified": "2026-12-01",
     "notes": "Spring-order-only Whiteout model (Spring Guarantee pre-order, closed March 23, 2026). Configuration label says Slide-Action ATAC but the spec table lists Cross-Action II. Slide-Action ATAC rear suspension; Arrowhead track. EPS standard."
   },
@@ -1903,6 +1951,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858",
+    "image": "img/arctic-cat-zr-858.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action ATAC rear suspension; Ripsaw II track. No EPS; EPS version listed separately."
   },
@@ -1942,6 +1991,7 @@
       "hp": "Speedwerx engine dyno, bone-stock 858 C-TEC2 with stock intake: 148.4 hp @ 8,200 rpm (148.8 hp on their track dyno/simulator), 91 octane: https://speedwerx.com/arctic-cat-858-c-tec2-technical-information-videos — a measured figure; press estimates based on Arctic Cat's claims run about 160–177 hp, so it may read low next to other brands' claimed numbers"
     },
     "source_url": "https://www.arcticcat.com/snowmobile/2027/zr-858",
+    "image": "img/arctic-cat-zr-858-eps.webp",
     "verified": "2026-12-01",
     "notes": "Slide-Action ATAC rear suspension; Ripsaw II track. EPS configuration (comes with G8 display)."
   }
