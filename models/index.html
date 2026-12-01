@@ -16,6 +16,7 @@
   --good:#1f7a4d; --good-soft:#dcf1e6; --warn:#a15c00; --warn-soft:#fbeed6;
   --night1:#0d2238; --night2:#1d4e7a;
   --row-hover:#f6f9fc;
+  --c1:#2a78d6; --c2:#eb6834; --c3:#1baf7a; --c4:#eda100; --c5:#e87ba4; --c6:#008300; --c7:#6250d6; --c8:#e34948;
   --photo-bg:radial-gradient(ellipse 70% 60% at 50% 62%,#ffffff 0%,#eef3f8 70%,#e3eaf2 100%);
   --shadow:0 1px 2px rgba(15,27,42,.06),0 4px 16px rgba(15,27,42,.06);
   --radius:14px;
@@ -28,6 +29,7 @@
     --good:#4cc38a; --good-soft:#12301f; --warn:#f0a948; --warn-soft:#33260f;
     --night1:#050c15; --night2:#123553;
     --row-hover:#142130;
+    --c1:#3987e5; --c2:#d95926; --c3:#199e70; --c4:#c98500; --c5:#d55181; --c6:#0ca30c; --c7:#9085e9; --c8:#e66767;
   --photo-bg:radial-gradient(ellipse 70% 60% at 50% 62%,#e9eff5 0%,#cfd9e4 75%,#bfcbd8 100%);
     --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
     color-scheme:dark;
@@ -39,6 +41,7 @@
   --good:#4cc38a; --good-soft:#12301f; --warn:#f0a948; --warn-soft:#33260f;
   --night1:#050c15; --night2:#123553;
   --row-hover:#142130;
+  --c1:#3987e5; --c2:#d95926; --c3:#199e70; --c4:#c98500; --c5:#d55181; --c6:#0ca30c; --c7:#9085e9; --c8:#e66767;
   --photo-bg:radial-gradient(ellipse 70% 60% at 50% 62%,#e9eff5 0%,#cfd9e4 75%,#bfcbd8 100%);
   --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
   color-scheme:dark;
@@ -240,6 +243,46 @@ dialog::backdrop{background:rgba(5,12,21,.55)}
 .cphoto{width:100%;max-width:220px;height:auto;aspect-ratio:8/5;margin-bottom:8px}
 .cmp-table td.best{color:var(--good);font-weight:700}
 
+/* scatterplot */
+[hidden]{display:none!important}
+.plot-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:12px 14px 14px}
+.plotbar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:6px}
+.plotbar label{display:flex;align-items:center;gap:6px;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--ink-2)}
+.plotbar select{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:5px 8px;font-size:.86rem;font-weight:500;text-transform:none;letter-spacing:0;color:var(--ink);max-width:200px}
+.plotbar .swap{border:1px solid var(--line);background:var(--surface);border-radius:8px;width:30px;height:30px;cursor:pointer;color:var(--ink-2);font-size:.95rem}
+.plotbar .swap:hover{background:var(--surface-2);color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:2px 4px;margin:0 0 4px;align-items:center}
+.legend .lt{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-right:4px}
+.lg{border:0;background:none;display:inline-flex;align-items:center;gap:6px;font-size:.8rem;padding:3px 9px 3px 7px;border-radius:999px;cursor:pointer;color:var(--ink-2)}
+.lg:hover,.lg:focus-visible,.lg[aria-pressed="true"]{background:var(--surface-2);color:var(--ink)}
+.lg:focus-visible{outline:2px solid var(--data);outline-offset:0}
+.lg i{width:10px;height:10px;border-radius:50%;flex:none}
+.lg small{color:var(--muted);font-variant-numeric:tabular-nums}
+.plot-wrap{position:relative}
+.plot-wrap svg{display:block;font-family:Inter,system-ui,sans-serif;user-select:none;-webkit-user-select:none}
+.plot-wrap .grid line{stroke:var(--line);stroke-width:1;shape-rendering:crispEdges}
+.plot-wrap .tk{fill:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+.plot-wrap .axl{fill:var(--ink-2);font-size:12px;font-weight:600}
+.plot-wrap .dot{stroke:var(--surface);stroke-width:1.5;transition:opacity .12s}
+.plot-wrap .dot.fade{opacity:.12}
+.plot-wrap .ring{fill:none;stroke:var(--ink);stroke-width:2;pointer-events:none}
+.plot-wrap .ring.sel{stroke:var(--accent)}
+.ptip{position:absolute;z-index:5;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 28px rgba(5,12,21,.18);padding:10px 12px;font-size:.82rem;width:max-content;max-width:290px;line-height:1.4}
+.ptip .tthumb{width:96px;height:60px;margin:0 0 6px}
+.ptip b{display:block;font-weight:600;font-size:.9rem}
+.ptip dl{display:grid;grid-template-columns:auto auto;gap:2px 12px;margin:8px 0 0}
+.ptip dt{color:var(--muted)}
+.ptip dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.ptip .also{margin:8px 0 0;padding-top:6px;border-top:1px solid var(--line);font-size:.78rem;color:var(--ink-2)}
+.ptip .also ul{margin:2px 0 0;padding-left:1.1em}
+.ptip .hint{margin:6px 0 0;font-size:.72rem;color:var(--muted)}
+.plot-note{font-size:.78rem;color:var(--muted);margin:6px 0 0}
+.plot-detail{margin-top:12px;border-top:1px solid var(--line);padding-top:12px}
+.plot-detail .pd-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.plot-detail .pd-head h3{font-size:1.3rem;margin:0}
+.plot-detail .pd-head .cmpl{display:flex;align-items:center;gap:6px;font-size:.82rem;color:var(--ink-2);cursor:pointer;margin-left:auto}
+.plot-detail .pd-head .cmpl input{accent-color:var(--accent);width:16px;height:16px}
+
 footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:.84rem}
 footer p{max-width:900px}
 .loading{padding:60px 20px;text-align:center;color:var(--muted)}
@@ -289,13 +332,17 @@ footer p{max-width:900px}
         <input id="q" type="search" placeholder="Search: “backcountry 850”, “turbo”, “154”…" autocomplete="off">
       </label>
       <button class="btn" id="filterBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filters <span class="badge" id="filterBadge" hidden></span></button>
+      <div class="viewseg" id="layoutSeg" role="group" aria-label="Layout">
+        <button type="button" data-layout="list" title="Sortable list of sleds">List</button>
+        <button type="button" data-layout="plot" title="Scatterplot: pick any two specs for the axes and color dots by a category">Scatter</button>
+      </div>
       <div class="viewseg" id="viewSeg" role="group" aria-label="Show one row per">
         <button type="button" data-view="config" title="One row per orderable configuration: trim + engine + track length">Configurations</button>
         <button type="button" data-view="trim" title="One row per trim (e.g. Summit Edge), with the range of values across its configurations">Trims</button>
         <button type="button" data-view="model" title="One row per model line (e.g. Summit), with the range of values across all its trims">Models</button>
       </div>
-      <label><span class="sr">Sort by</span><select class="sort" id="sortSel"></select></label>
-      <div class="menu">
+      <label id="sortWrap"><span class="sr">Sort by</span><select class="sort" id="sortSel"></select></label>
+      <div class="menu" id="colsMenu">
         <button class="btn" id="colsBtn" type="button" aria-expanded="false" aria-controls="colsPop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 5h16v14H4zM10 5v14M16 5v14"/></svg>Columns</button>
         <div class="menu-pop" id="colsPop"></div>
       </div>
@@ -498,6 +545,7 @@ const TOGGLES = [
 /* ---------- state (mirrored in the URL) ---------- */
 const state = {
   q:'', geo:'US', sort:'price', dir:1, view:'config',
+  layout:'list', px:'hp', py:'price', pc:'brand', plotSel:null, plotLock:null,
   facets:{brand:new Set(), seg:new Set(), eng:new Set()},
   ranges:{}, toggles:new Set(), cmp:[], cols:null, open:new Set(),
 };
@@ -506,6 +554,10 @@ function readURL() {
   const p = new URLSearchParams(location.search);
   state.q = p.get('q') || '';
   state.view = VIEWS[p.get('view')] ? p.get('view') : 'config';
+  state.layout = p.get('layout') === 'plot' ? 'plot' : 'list';
+  if (AX[p.get('x')]) state.px = p.get('x');
+  if (AX[p.get('y')]) state.py = p.get('y');
+  if (CLR[p.get('color')]) state.pc = p.get('color');
   const g = (p.get('geo') || store.get('sled-geo') || 'US').toUpperCase();
   state.geo = REGIONS[g] ? g : 'US';
   const s = (p.get('sort') || '').split(':');
@@ -524,6 +576,12 @@ function writeURL() {
   const p = new URLSearchParams();
   if (state.q) p.set('q', state.q);
   if (state.view !== 'config') p.set('view', state.view);
+  if (state.layout === 'plot') {
+    p.set('layout', 'plot');
+    if (state.px !== 'hp') p.set('x', state.px);
+    if (state.py !== 'price') p.set('y', state.py);
+    if (state.pc !== 'brand') p.set('color', state.pc);
+  }
   if (state.geo !== 'US') p.set('geo', state.geo.toLowerCase());
   if (state.sort !== 'price' || state.dir !== 1) p.set('sort', `${state.sort}:${state.dir < 0 ? 'desc' : 'asc'}`);
   for (const f of FACETS) if (state.facets[f.k].size) p.set(f.k, [...state.facets[f.k]].join(','));
@@ -810,12 +868,19 @@ function render() {
   const cfg = sortRows(GEO_ROWS.filter(r => passes(r)));
   const groups = state.view === 'config' ? null : sortRows(groupRows(cfg));
   const rows = groups || cfg;
-  renderSummary(cfg.length, groups);
+  const plot = state.layout === 'plot';
+  renderSummary(cfg.length, plot ? null : groups);
   updateCounts();
   renderSortSelect();
   $$('#viewSeg [data-view]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === state.view));
-  $('#results').innerHTML = rows.length ? (mq.matches ? renderCards(rows) : renderTable(rows)) :
-    `<div class="card empty"><h3>No sleds match</h3><p>Try removing a filter. Ranges also hide sleds whose value isn't published.</p><button class="btn" type="button" data-reset>Reset all filters</button></div>`;
+  $$('#layoutSeg [data-layout]').forEach(b => b.setAttribute('aria-pressed', b.dataset.layout === state.layout));
+  // the scatterplot always shows configurations and has its own axis pickers, so the list-only controls step aside
+  $('#viewSeg').hidden = $('#sortWrap').hidden = $('#colsMenu').hidden = plot;
+  if (!plot) PLOT = null;
+  $('#results').innerHTML = !rows.length ?
+    `<div class="card empty"><h3>No sleds match</h3><p>Try removing a filter. Ranges also hide sleds whose value isn't published.</p><button class="btn" type="button" data-reset>Reset all filters</button></div>` :
+    plot ? renderPlot(cfg) : mq.matches ? renderCards(rows) : renderTable(rows);
+  if (plot && rows.length) drawPlot();
   renderTray();
   writeURL();
 }
@@ -835,6 +900,222 @@ function renderStats() {
     const d = new Date(UPDATED + 'T12:00:00');
     $('#asof').innerHTML = `2027 model year<span class="long"> · data as of ${d.toLocaleDateString('en-US', {month:'long', day:'numeric', year:'numeric'})}</span>`;
   }
+}
+
+/* ---------- scatterplot ---------- */
+// Numeric specs that can go on either axis. get: value in the current region's units; fmt: value text; tick: axis label.
+const numFmt = v => (+(+v).toFixed(2)).toLocaleString('en-US');
+const AXES = [
+  {k:'price', label:'Price', unit:() => REGIONS[state.geo].cur.toUpperCase(), get:priceOf,
+    fmt:v => fmtMoney(v, REGIONS[state.geo].cur), tick:v => { const s = SYM[REGIONS[state.geo].cur]; return Math.abs(v) >= 1000 ? `${s}${numFmt(v / 1000)}k` : `${s}${numFmt(v)}`; }},
+  {k:'hp', label:'Horsepower', unit:'hp', get:r => r.hp, est:['hp']},
+  {k:'displacement_cc', label:'Displacement', unit:'cc', get:r => r.displacement_cc, est:['displacement_cc']},
+  {k:'track_length_in', label:'Track length', unit:'in', get:r => r.track_length_in},
+  {k:'track_width_in', label:'Track width', unit:'in', get:r => r.track_width_in, est:['track_width_in']},
+  {k:'lug_height_in', label:'Lug height', unit:'in', get:r => r.lug_height_in, est:['lug_height_in']},
+  {k:'ski_stance_in', label:'Ski stance', unit:'in', get:r => r.ski_stance_in, est:['ski_stance_in']},
+  {k:'dry_weight_lb', label:'Dry weight', unit:'lb', get:r => r.dry_weight_lb, est:['dry_weight_lb']},
+  {k:'lbhp', label:'Weight per hp', unit:'lb/hp', get:lbPerHp, fmt:v => v.toFixed(1), est:['hp', 'dry_weight_lb']},
+  {k:'fuel_gal', label:'Fuel capacity', unit:'gal', get:r => r.fuel_gal, est:['fuel_gal']},
+  {k:'mpg', label:'Fuel economy', unit:() => metric() ? 'L/100 km' : 'mpg', get:econVal, est:['mpg']},
+  {k:'range_mi', label:'Range', unit:() => metric() ? 'km' : 'mi', get:rangeVal, est:['range_mi', 'mpg']},
+];
+const AX = Object.fromEntries(AXES.map(a => [a.k, a]));
+const axVal = (A, v) => A.fmt ? A.fmt(v) : `${numFmt(v)} ${unitOf(A)}`;
+const axTitle = A => `${A.label} (${unitOf(A)})`;
+// Categories that can color the dots. order: fixed order, so a category keeps its color when filters change.
+// Without an order, categories are ranked by count and anything past the 7th folds into "Other".
+const cap = s => s && s[0].toUpperCase() + s.slice(1);
+const COLORS = [
+  {k:'brand', label:'Brand', get:r => r.brand, order:BRANDS, color:v => BRAND_COLOR[v]},
+  {k:'segment', label:'Segment', get:r => SEG_LABEL[r.segment] || r.segment, order:SEGMENTS.map(s => s[1])},
+  {k:'power', label:'Power', get:r => ENGINES.find(e => e[0] === r.engine_type)?.[1] || r.engine_type, order:ENGINES.map(e => e[1])},
+  {k:'turbo', label:'Turbo', get:r => r.turbo ? 'Turbo' : 'Not turbo', order:['Not turbo', 'Turbo']},
+  {k:'seats', label:'Seats', get:r => r.seats === 2 ? '2-up' : '1 seat', order:['1 seat', '2-up']},
+  {k:'reverse', label:'Reverse', get:r => cap(r.reverse), order:['Electronic', 'Mechanical', 'None']},
+  {k:'estart', label:'Electric start', get:r => r.electric_start == null ? null : r.electric_start ? 'Standard' : 'Optional / no', order:['Standard', 'Optional / no']},
+  {k:'ordering', label:'Ordering', get:r => r.spring_only ? 'Spring pre-order only' : 'In season', order:['In season', 'Spring pre-order only']},
+  {k:'family', label:'Model line', get:r => `${r.brand} ${r.family}`},
+  {k:'engine', label:'Engine', get:r => r.engine},
+  {k:'display', label:'Display', get:r => r.display},
+];
+const CLR = Object.fromEntries(COLORS.map(c => [c.k, c]));
+const PAL = [1, 2, 3, 4, 5, 6, 7, 8].map(i => `var(--c${i})`);
+const OTHER = '\u0000other', UNKNOWN = '\u0000unknown';
+function plotCats(C, rows) {
+  const counts = new Map();
+  for (const r of rows) { const v = C.get(r) ?? UNKNOWN; counts.set(v, (counts.get(v) || 0) + 1); }
+  let named = [...counts.keys()].filter(v => v !== UNKNOWN);
+  const cats = [];
+  if (C.order) {
+    named.sort((a, b) => (C.order.indexOf(a) + 1 || 99) - (C.order.indexOf(b) + 1 || 99) || (a < b ? -1 : 1));
+    for (const v of named) {
+      const i = C.order.indexOf(v);
+      cats.push({v, label:v, n:counts.get(v), color:(C.color && C.color(v)) || (i >= 0 && i < PAL.length ? PAL[i] : 'var(--muted)')});
+    }
+  } else {
+    named.sort((a, b) => counts.get(b) - counts.get(a) || (a < b ? -1 : 1));
+    const keep = named.length > PAL.length ? named.slice(0, PAL.length - 1) : named;
+    keep.forEach((v, i) => cats.push({v, label:v, n:counts.get(v), color:PAL[i]}));
+    const rest = named.slice(keep.length);
+    if (rest.length) cats.push({v:OTHER, label:`Other (${rest.length})`, n:rest.reduce((t, v) => t + counts.get(v), 0), color:'var(--muted)', members:new Set(rest), title:rest.join(', ')});
+  }
+  if (counts.has(UNKNOWN)) cats.push({v:UNKNOWN, label:'Not listed', n:counts.get(UNKNOWN), color:'var(--surface)', hollow:true});
+  const at = new Map(cats.map((c, i) => [c.v, i]));
+  const other = cats.findIndex(c => c.v === OTHER);
+  const idx = r => { const v = C.get(r) ?? UNKNOWN; return at.has(v) ? at.get(v) : other; };
+  return {cats, idx};
+}
+// Evenly spaced round tick values covering [lo, hi]
+function niceTicks(lo, hi, n) {
+  if (lo === hi) { const d = Math.abs(lo) * 0.1 || 1; lo -= d; hi += d; }
+  const raw = (hi - lo) / Math.max(1, n), mag = 10 ** Math.floor(Math.log10(raw)), f = raw / mag;
+  const step = (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * mag;
+  const out = [];
+  for (let v = Math.floor(lo / step) * step; v <= Math.ceil(hi / step) * step + step / 2; v += step) out.push(+v.toFixed(10));
+  return out;
+}
+
+let PLOT = null; // the plotted points and scales, for hover lookups
+function renderPlot(cfg) {
+  const X = AX[state.px], Y = AX[state.py], C = CLR[state.pc];
+  const pts = cfg.map(r => ({r, x:X.get(r), y:Y.get(r)})).filter(p => p.x != null && p.y != null);
+  const {cats, idx} = plotCats(C, pts.map(p => p.r));
+  pts.forEach(p => { p.c = idx(p.r); });
+  if (state.plotLock != null && !cats.some(c => c.v === state.plotLock)) state.plotLock = null;
+  PLOT = {pts, cats, X, Y, C, missing:cfg.length - pts.length};
+  const sel = (k, list, cur) => `<select data-pax="${k}">${list.map(a => `<option value="${a.k}" ${a.k === cur ? 'selected' : ''}>${esc(a.label)}</option>`).join('')}</select>`;
+  const missing = PLOT.missing ? `${PLOT.missing.toLocaleString('en-US')} matching configuration${PLOT.missing === 1 ? ' has' : 's have'} no ${[...new Set([X, Y])].filter(A => cfg.some(r => A.get(r) == null)).map(A => A.label.toLowerCase()).join(' or ')} figure and ${PLOT.missing === 1 ? "isn't" : "aren't"} plotted. ` : '';
+  return `<div class="plot-card">
+    <div class="plotbar">
+      <label>Y axis ${sel('py', AXES, state.py)}</label>
+      <button class="swap" type="button" data-pswap title="Swap X and Y" aria-label="Swap X and Y axes">⇅</button>
+      <label>X axis ${sel('px', AXES, state.px)}</label>
+      <label>Color by ${sel('pc', COLORS, state.pc)}</label>
+    </div>
+    <div class="legend" role="group" aria-label="Legend: ${esc(C.label)}"><span class="lt">${esc(C.label)}</span>${cats.map((c, i) =>
+      `<button class="lg" type="button" data-lg="${i}" aria-pressed="${state.plotLock === c.v}"${c.title ? ` title="${esc(c.title)}"` : ''}><i style="background:${c.color}${c.hollow ? ';box-shadow:inset 0 0 0 1.5px var(--muted)' : ''}"></i>${esc(c.label)} <small>${c.n}</small></button>`).join('')}</div>
+    <div class="plot-wrap" id="plotWrap"></div>
+    <p class="plot-note">${missing}Hover or tap a dot for details; click it to open full specs below. Click a legend entry to highlight that group. Values marked <span class="est">est.</span> in the details are estimates.</p>
+    <div id="plotDetail"></div>
+  </div>`;
+}
+function drawPlot() {
+  const wrap = $('#plotWrap'); if (!wrap || !PLOT) return;
+  const {pts, cats, X, Y} = PLOT;
+  const W = Math.max(280, wrap.clientWidth);
+  const H = Math.round(Math.max(300, Math.min(600, W * 0.62, innerHeight - 250)));
+  if (!pts.length) {
+    PLOT.W = W;
+    wrap.innerHTML = `<div class="empty" style="height:${H}px"><h3>Nothing to plot</h3><p>None of the matching configurations have both a ${esc(X.label.toLowerCase())} and a ${esc(Y.label.toLowerCase())} figure.</p></div>`;
+    return;
+  }
+  const xs = pts.map(p => p.x), ys = pts.map(p => p.y);
+  const yt = niceTicks(Math.min(...ys), Math.max(...ys), Math.max(3, Math.round(H / 70)));
+  const ytk = Y.tick || numFmt;
+  const m = {l:Math.round(Math.max(...yt.map(v => ytk(v).length)) * 6.6 + 34), r:14, t:12, b:46};
+  const xt = niceTicks(Math.min(...xs), Math.max(...xs), Math.max(3, Math.round((W - m.l) / 90)));
+  const xtk = X.tick || numFmt;
+  const pad = 10, x0 = m.l + pad, x1 = W - m.r - pad, y0 = H - m.b - pad, y1 = m.t + pad;
+  const sx = v => x0 + (v - xt[0]) / (xt.at(-1) - xt[0]) * (x1 - x0);
+  const sy = v => y0 - (v - yt[0]) / (yt.at(-1) - yt[0]) * (y0 - y1);
+  pts.forEach(p => { p.px = sx(p.x); p.py = sy(p.y); });
+  Object.assign(PLOT, {W, H});
+  // big groups first so small ones sit on top; "Other" and unlisted at the bottom
+  const rank = c => (cats[c].v === OTHER || cats[c].v === UNKNOWN) ? -1 : 1e6 - cats[c].n;
+  const order = PLOT.order = pts.map((p, i) => i).sort((a, b) => rank(pts[a].c) - rank(pts[b].c));
+  const grid = xt.map(v => `<line x1="${sx(v)}" x2="${sx(v)}" y1="${m.t}" y2="${H - m.b}"/>`).join('') + yt.map(v => `<line x1="${m.l}" x2="${W - m.r}" y1="${sy(v)}" y2="${sy(v)}"/>`).join('');
+  const ticks = xt.map(v => `<text class="tk" x="${sx(v)}" y="${H - m.b + 16}" text-anchor="middle">${esc(xtk(v))}</text>`).join('') +
+    yt.map(v => `<text class="tk" x="${m.l - 8}" y="${sy(v) + 4}" text-anchor="end">${esc(ytk(v))}</text>`).join('');
+  const dots = order.map(i => { const p = pts[i], c = cats[p.c];
+    return `<circle class="dot" data-i="${i}" cx="${p.px.toFixed(1)}" cy="${p.py.toFixed(1)}" r="4.5" style="fill:${c.color}${c.hollow ? ';stroke:var(--muted)' : ''}"/>`; }).join('');
+  wrap.innerHTML = `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(`Scatterplot of ${Y.label} against ${X.label} for ${pts.length} configurations, colored by ${PLOT.C.label}. The List view has the same data as a table.`)}">
+    <g class="grid">${grid}</g>${ticks}
+    <text class="axl" x="${(m.l + W - m.r) / 2}" y="${H - 8}" text-anchor="middle">${esc(axTitle(X))}</text>
+    <text class="axl" transform="translate(14 ${(m.t + H - m.b) / 2}) rotate(-90)" text-anchor="middle">${esc(axTitle(Y))}</text>
+    <g class="dots">${dots}</g>
+    <circle class="ring sel" id="pSel" r="8" visibility="hidden"/><circle class="ring" id="pHover" r="8" visibility="hidden"/>
+  </svg><div class="ptip" id="pTip" hidden></div>`;
+  applyHighlight(state.plotLock);
+  showSelected();
+  const svg = $('svg', wrap);
+  svg.addEventListener('pointermove', e => { if (e.pointerType !== 'touch') hoverAt(e); });
+  svg.addEventListener('pointerleave', hideTip);
+  svg.addEventListener('click', e => {
+    const i = hoverAt(e);
+    if (i == null) return;
+    const id = pts[i].r.id;
+    state.plotSel = state.plotSel === id ? null : id;
+    showSelected();
+  });
+}
+// highlight one category (by its value) and fade the rest; null clears
+function applyHighlight(v) {
+  if (!PLOT) return;
+  const ci = v == null ? -1 : PLOT.cats.findIndex(c => c.v === v);
+  $$('#plotWrap .dot').forEach(el => el.classList.toggle('fade', ci >= 0 && PLOT.pts[+el.dataset.i].c !== ci));
+}
+// nearest dot within reach of the pointer (ignoring faded ones); shows its tooltip and returns its index
+function hoverAt(e) {
+  const svg = $('#plotWrap svg'); if (!svg || !PLOT.pts.length) return null;
+  const b = svg.getBoundingClientRect(), mx = e.clientX - b.left, my = e.clientY - b.top;
+  const ci = state.plotLock == null ? -1 : PLOT.cats.findIndex(c => c.v === state.plotLock);
+  // a dot the pointer is actually over wins, topmost first (later in draw order); otherwise the nearest one
+  let best = null, bd = 18 * 18, over = null;
+  for (const i of PLOT.order) {
+    const p = PLOT.pts[i];
+    if (ci >= 0 && p.c !== ci) continue;
+    const d = (p.px - mx) ** 2 + (p.py - my) ** 2;
+    if (d <= 6 * 6) over = i;
+    if (d < bd) { bd = d; best = i; }
+  }
+  if (over != null) best = over;
+  if (best == null) { hideTip(); return null; }
+  showTip(best, e.pointerType === 'touch');
+  return best;
+}
+function hideTip() {
+  const t = $('#pTip'), h = $('#pHover');
+  if (t) t.hidden = true;
+  if (h) h.setAttribute('visibility', 'hidden');
+  if (PLOT) PLOT.hover = null;
+}
+function showTip(i, touch) {
+  const p = PLOT.pts[i], r = p.r, {X, Y, C, cats} = PLOT;
+  const ring = $('#pHover'), tip = $('#pTip');
+  ring.setAttribute('cx', p.px); ring.setAttribute('cy', p.py); ring.setAttribute('visibility', 'visible');
+  if (PLOT.hover === i) return;
+  PLOT.hover = i;
+  const ci = state.plotLock == null ? -1 : cats.findIndex(c => c.v === state.plotLock);
+  const here = PLOT.pts.filter(q => q !== p && Math.abs(q.px - p.px) < 3 && Math.abs(q.py - p.py) < 3 && (ci < 0 || q.c === ci));
+  const rows = [[X, p.x], [Y, p.y]].map(([A, v]) => `<dt>${esc(A.label)}</dt><dd>${esc(axVal(A, v))}${estMark(r, ...(A.est || []))}</dd>`);
+  if (X.k !== 'price' && Y.k !== 'price') rows.push(`<dt>Price</dt><dd>${fmtPrice(r) ? esc(fmtPrice(r)) : na}</dd>`);
+  if (C.k !== 'brand') { const v = C.get(r); rows.push(`<dt>${esc(C.label)}</dt><dd>${v == null ? na : esc(v)}</dd>`); }
+  const name = q => `${q.r.model} · ${q.r.engine} · ${fmtIn(q.r.track_length_in)}`;
+  tip.innerHTML = `${photo(r, 'tthumb', 96, 60, { lazy: false, decorative: true })}
+    <span class="sub"><span class="bdot" style="background:${BRAND_COLOR[r.brand] || 'var(--muted)'}"></span>${esc(r.brand)} · ${esc(SEG_LABEL[r.segment] || r.segment)}</span>
+    <b>${esc(r.model)}</b><span class="sub">${esc(r.engine)} · ${fmtIn(r.track_length_in)}${r.spring_only ? ' · spring order' : ''}</span>
+    <dl>${rows.join('')}</dl>
+    ${here.length ? `<div class="also">Same spot: ${here.length} more<ul>${here.slice(0, 4).map(q => `<li>${esc(name(q))}</li>`).join('')}</ul>${here.length > 4 ? `+${here.length - 4} more` : ''}</div>` : ''}
+    <p class="hint">${touch ? 'Tap' : 'Click'} for full specs</p>`;
+  tip.hidden = false;
+  const tw = tip.offsetWidth, th = tip.offsetHeight;
+  let left = p.px + 14;
+  if (left + tw > PLOT.W - 4) left = p.px - 14 - tw;
+  if (left < 4) left = Math.max(4, Math.min(PLOT.W - tw - 4, p.px - tw / 2));
+  const top = Math.max(4, Math.min(PLOT.H - th - 4, p.py - th / 2));
+  tip.style.left = `${left}px`; tip.style.top = `${top}px`;
+}
+// the clicked configuration's full specs below the chart
+function showSelected() {
+  const box = $('#plotDetail'), ring = $('#pSel'); if (!box || !PLOT) return;
+  const p = PLOT.pts.find(q => q.r.id === state.plotSel);
+  if (!p) { box.innerHTML = ''; ring?.setAttribute('visibility', 'hidden'); return; }
+  const r = p.r;
+  if (ring && p.px != null) { ring.setAttribute('cx', p.px); ring.setAttribute('cy', p.py); ring.setAttribute('visibility', 'visible'); }
+  box.innerHTML = `<div class="plot-detail"><div class="pd-head"><div><span class="sub"><span class="bdot" style="background:${BRAND_COLOR[r.brand] || 'var(--muted)'}"></span>${esc(r.brand)}</span><h3>${esc(r.model)}</h3><span class="sub">${esc(r.engine)} · ${fmtIn(r.track_length_in)}</span></div>
+    <label class="cmpl"><input type="checkbox" data-cmp="${esc(r.id)}" ${state.cmp.includes(r.id) ? 'checked' : ''}>Compare</label>
+    <button class="themebtn" type="button" data-pclose aria-label="Close details">✕</button></div>${detailHTML(r)}</div>`;
 }
 
 /* ---------- compare ---------- */
@@ -927,6 +1208,23 @@ function bind() {
     const b = e.target.closest('[data-view]'); if (!b || b.dataset.view === state.view) return;
     state.view = b.dataset.view; render();
   });
+  $('#layoutSeg').addEventListener('click', e => {
+    const b = e.target.closest('[data-layout]'); if (!b || b.dataset.layout === state.layout) return;
+    state.layout = b.dataset.layout; render();
+  });
+  // scatterplot controls
+  const res = $('#results');
+  res.addEventListener('change', e => {
+    const k = e.target.dataset.pax; if (!k) return;
+    state[k] = e.target.value;
+    if (k === 'pc') state.plotLock = null;
+    render();
+  });
+  const lgCat = e => { const b = e.target.closest('[data-lg]'); return b && PLOT ? PLOT.cats[+b.dataset.lg] : null; };
+  res.addEventListener('pointerover', e => { const c = lgCat(e); if (c) applyHighlight(c.v); });
+  res.addEventListener('pointerout', e => { if (lgCat(e)) applyHighlight(state.plotLock); });
+  res.addEventListener('focusin', e => { const c = lgCat(e); if (c) applyHighlight(c.v); });
+  res.addEventListener('focusout', e => { if (lgCat(e)) applyHighlight(state.plotLock); });
   $('#sortSel').addEventListener('change', e => { const [k, d] = e.target.value.split(':'); state.sort = k; state.dir = +d; render(); });
   $('#summary').addEventListener('click', e => {
     const c = e.target.closest('[data-chip]'); if (!c) return;
@@ -939,6 +1237,14 @@ function bind() {
   });
   $('#results').addEventListener('click', e => {
     if (e.target.closest('[data-reset]')) return resetAll();
+    if (e.target.closest('[data-pswap]')) { [state.px, state.py] = [state.py, state.px]; render(); return; }
+    if (e.target.closest('[data-pclose]')) { state.plotSel = null; showSelected(); return; }
+    const lg = lgCat(e);
+    if (lg) {
+      state.plotLock = state.plotLock === lg.v ? null : lg.v;
+      $$('#results [data-lg]').forEach(b => b.setAttribute('aria-pressed', PLOT.cats[+b.dataset.lg].v === state.plotLock));
+      hideTip(); applyHighlight(state.plotLock); return;
+    }
     const s = e.target.closest('[data-sort]');
     if (s) {
       const k = s.dataset.sort;
@@ -998,6 +1304,12 @@ function bind() {
   [$('#sheetClose'), $('#sheetApply'), scrim].forEach(el => el.addEventListener('click', () => setSheet(false)));
   document.addEventListener('keydown', e => { if (e.key === 'Escape') { setSheet(false); pop.classList.remove('open'); } });
   mq.addEventListener('change', render);
+  // redraw the scatterplot when its width changes
+  let lastW = 0;
+  new ResizeObserver(() => {
+    const w = $('#plotWrap')?.clientWidth;
+    if (state.layout === 'plot' && w && w !== lastW) { lastW = w; requestAnimationFrame(drawPlot); }
+  }).observe($('#results'));
 }
 
 /* ---------- go ---------- */
