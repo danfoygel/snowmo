@@ -111,6 +111,8 @@ legend+*{clear:both}
 .seg button{border:0;background:var(--surface);padding:2px 9px;font-size:.74rem;font-weight:600;cursor:pointer;color:var(--ink-2)}
 .seg button[aria-pressed="true"]{background:var(--data);color:#fff}
 .fnote{font-size:.76rem;color:var(--muted);margin:10px 0 0}
+.rider input{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:6px 8px;font-size:.88rem;font-variant-numeric:tabular-nums}
+.rider input:focus{outline:2px solid var(--data);outline-offset:-1px;border-color:transparent}
 
 /* filter sheet on small screens */
 .sheet-close,.sheet-apply{display:none}
@@ -324,7 +326,12 @@ footer p{max-width:900px}
       </div>
     </div>
     <div id="filterBody"></div>
-    <p class="fnote">Values marked <span class="est">est.</span> are estimates from independent reviews and tests where the brand doesn't publish a figure; they're included in sorts and filters. Narrowing a range hides sleds with no value at all. Prices are starting MSRP before freight, setup and taxes. Range is a full tank × estimated trail fuel economy (deep snow and hard riding cut it sharply), or the brand's figure for electric sleds.</p>
+    <fieldset class="rider"><legend>Ground pressure</legend>
+      <div class="rlabel"><label for="riderWt">Rider weight with gear <small>(<span id="riderUnit">lb</span>)</small></label></div>
+      <input type="number" inputmode="numeric" id="riderWt" min="10" max="700" step="5" value="200">
+      <p class="fnote" style="margin-top:6px">Used for the estimated ground pressure: sled, full fuel and rider, spread over the part of the track that touches the snow. Lower floats better in powder.</p>
+    </fieldset>
+    <p class="fnote">Values marked <span class="est">est.</span> are estimates from independent reviews and tests where the brand doesn't publish a figure; they're included in sorts and filters. Narrowing a range hides sleds with no value at all. Prices are starting MSRP before freight, setup and taxes. Range is a full tank × estimated trail fuel economy (deep snow and hard riding cut it sharply), or the brand's figure for electric sleds. Ground pressure is always an estimate (no brand publishes it); hover its <span class="est">est.</span> for the method.</p>
     <div class="sheet-apply"><button class="btn primary" id="sheetApply" type="button">Show results</button></div>
   </aside>
 
@@ -424,13 +431,30 @@ const rangeVal = r => r.range_mi == null ? null : metric() ? 5 * Math.round(r.ra
 const fmtRangeV = r => r.range_mi == null ? null : `${rangeVal(r)} ${metric() ? 'km' : 'mi'}`;
 const rangeTitle = r => r.engine_type === 'electric' ? 'Manufacturer range on a full charge, usually under ideal conditions; cold and deep snow cut it sharply.'
   : 'Full tank × estimated trail fuel economy. Deep snow, mountain riding, cold starts and idling cut it.';
+// Ground pressure: load on the track ÷ the track's footprint. Nobody publishes it, so it's always an estimate:
+// (dry weight + full fuel + rider) × the share carried by the track ÷ (track width × the part of the loop on the ground).
+// See models/SCHEMA.md "Ground pressure". The rider weight is the viewer's (state.rider, in lb).
+const GP = {fuelLbPerGal:6.1, trackShare:0.7, contactFrac:1 / 3, riderDefault:200, kpaPerPsi:6.895, kgPerLb:0.45359};
+const gpPsi = r => {
+  if (!r.dry_weight_lb || !r.track_width_in || !r.track_length_in) return null;
+  const load = (r.dry_weight_lb + (r.fuel_gal || 0) * GP.fuelLbPerGal + state.rider) * GP.trackShare;
+  return load / (r.track_width_in * r.track_length_in * GP.contactFrac);
+};
+const gpUnit = () => metric() ? 'kPa' : 'psi';
+const gpFmtN = v => metric() ? v.toFixed(1) : v.toFixed(2);
+const gpVal = r => { const p = gpPsi(r); return p == null ? null : +gpFmtN(metric() ? p * GP.kpaPerPsi : p); };
+const fmtGp = r => { const v = gpVal(r); return v == null ? null : `${gpFmtN(v)} ${gpUnit()}`; };
+const riderShown = () => metric() ? `${Math.round(state.rider * GP.kgPerLb)} kg` : `${state.rider} lb`;
+const gpNote = () => `Ground pressure: (dry weight + full fuel + ${riderShown()} rider) × ${GP.trackShare * 100}% carried by the track ÷ (track width × ⅓ of track length on the ground). For comparing sleds; real contact area changes with snow depth and suspension sag`;
+const GP_EST = ['gp', 'dry_weight_lb', 'fuel_gal'];
 
 /* ---------- estimates ---------- */
 const EST_LABEL = {hp:'Horsepower', dry_weight_lb:'Dry weight', displacement_cc:'Displacement', track_length_in:'Track length', track_width_in:'Track width', lug_height_in:'Lug height', ski_stance_in:'Ski stance', fuel_gal:'Fuel', mpg:'Fuel economy', range_mi:'Range'};
-const isEst = (r, k) => !!(r.estimated && r.estimated[k] && r[k] != null);
+// 'gp' (ground pressure) is computed on the page, so it is always an estimate
+const isEst = (r, k) => k === 'gp' || !!(r.estimated && r.estimated[k] && r[k] != null);
 // "est." badge; hover shows where each estimate came from
 const estMark = (r, ...ks) => {
-  const src = ks.filter(k => isEst(r, k)).map(k => `${EST_LABEL[k]}: ${r.estimated[k]}`);
+  const src = ks.filter(k => isEst(r, k)).map(k => k === 'gp' ? gpNote() : `${EST_LABEL[k]}: ${r.estimated[k]}`);
   return src.length ? `<span class="est" title="${esc('Estimate (not a manufacturer figure). ' + src.join(' · '))}">est.</span>` : '';
 };
 const withEst = (html, r, ...ks) => html == null ? null : html + estMark(r, ...ks);
@@ -461,6 +485,7 @@ const COLS = [
   {k:'ski_stance_in', label:'Stance', num:true, f:fmtNum, unit:'″', est:['ski_stance_in'], sort:r => r.ski_stance_in, cell:r => withEst(fmtIn(r.ski_stance_in), r, 'ski_stance_in'), hidden:true},
   {k:'dry_weight_lb', label:'Dry wt', num:true, f:v => v.toLocaleString('en-US'), unit:' lb', est:['dry_weight_lb'], sort:r => r.dry_weight_lb, cell:r => r.dry_weight_lb == null ? null : withEst(`${r.dry_weight_lb.toLocaleString('en-US')} lb`, r, 'dry_weight_lb')},
   {k:'lbhp', label:'lb / hp', num:true, f:v => v.toFixed(1), est:['hp', 'dry_weight_lb'], sort:lbPerHp, cell:r => { const v = lbPerHp(r); return v == null ? null : withEst(v.toFixed(1), r, 'hp', 'dry_weight_lb'); }, title:'Dry weight per horsepower. Lower is quicker.'},
+  {k:'gp', label:'Pressure', num:true, f:gpFmtN, unit:() => ` ${gpUnit()}`, est:GP_EST, sort:gpVal, cell:r => withEst(fmtGp(r), r, ...GP_EST), title:() => `Estimated ground pressure under the track with a ${riderShown()} rider and a full tank. Lower floats better in deep snow. Change the rider weight in Filters.`},
   {k:'fuel_gal', label:'Fuel', num:true, unit:' gal', est:['fuel_gal'], sort:r => r.fuel_gal, cell:r => r.fuel_gal == null ? null : withEst(`${r.fuel_gal} gal`, r, 'fuel_gal'), hidden:true},
   {k:'mpg', label:'Economy', num:true, unit:() => metric() ? ' L/100 km' : ' mpg', est:['mpg'], sort:econVal, cell:r => withEst(fmtEcon(r), r, 'mpg'), hidden:true, title:'Estimated fuel economy on groomed trail at a moderate pace, one rider.'},
   {k:'range_mi', label:'Range', num:true, unit:() => metric() ? ' km' : ' mi', est:['range_mi', 'mpg'], sort:rangeVal, cell:r => r.range_mi == null ? null : `<span title="${esc(rangeTitle(r))}">${fmtRangeV(r)}</span>` + estMark(r, 'range_mi', 'mpg'), title:'Distance on a full tank or charge. Gas: tank × estimated trail economy. Electric: manufacturer figure.'},
@@ -537,8 +562,10 @@ const RANGES = [
   {k:'wt', label:'Dry weight', unit:'lb', step:10, get:r => r.dry_weight_lb},
   {k:'stance', label:'Ski stance', unit:'in', step:0.5, get:r => r.ski_stance_in},
   {k:'range', label:'Range', unit:() => metric() ? 'km' : 'mi', step:10, get:rangeVal},
+  {k:'gp', label:'Ground pressure', unit:gpUnit, step:() => metric() ? 0.1 : 0.01, get:gpVal},
 ];
 const unitOf = r => typeof r.unit === 'function' ? r.unit() : r.unit;
+const stepOf = r => typeof r.step === 'function' ? r.step() : r.step;
 const TOGGLES = [
   {k:'turbo', label:'Turbo only', test:r => r.turbo},
   {k:'two', label:'Seats two', test:r => r.seats === 2},
@@ -549,7 +576,7 @@ const TOGGLES = [
 
 /* ---------- state (mirrored in the URL) ---------- */
 const state = {
-  q:'', geo:'US', sort:'price', dir:1, view:'config',
+  q:'', geo:'US', sort:'price', dir:1, view:'config', rider:GP.riderDefault,
   layout:'list', px:'hp', py:'price', pc:'brand', spread:false, plotSel:null, plotLock:null,
   facets:{brand:new Set(), seg:new Set(), eng:new Set()},
   ranges:{}, toggles:new Set(), cmp:[], cols:null, open:new Set(),
@@ -566,6 +593,10 @@ function readURL() {
   state.spread = p.get('spread') === '1';
   const g = (p.get('geo') || store.get('sled-geo') || 'US').toUpperCase();
   state.geo = REGIONS[g] ? g : 'US';
+  // a link's rider weight wins and is remembered (the URL drops it at the 200 lb default, so storage must agree)
+  const urlRider = riderLb(p.get('rider'));
+  if (urlRider != null) store.set('sled-rider', urlRider);
+  state.rider = urlRider ?? riderLb(store.get('sled-rider')) ?? GP.riderDefault;
   const s = (p.get('sort') || '').split(':');
   if (COL[s[0]]) { state.sort = s[0]; state.dir = s[1] === 'desc' ? -1 : 1; }
   for (const f of FACETS) state.facets[f.k] = new Set((p.get(f.k) || '').split(',').filter(v => f.opts.some(o => o[0] === v)));
@@ -590,6 +621,7 @@ function writeURL() {
     if (state.spread) p.set('spread', '1');
   }
   if (state.geo !== 'US') p.set('geo', state.geo.toLowerCase());
+  if (state.rider !== GP.riderDefault) p.set('rider', state.rider);
   if (state.sort !== 'price' || state.dir !== 1) p.set('sort', `${state.sort}:${state.dir < 0 ? 'desc' : 'asc'}`);
   for (const f of FACETS) if (state.facets[f.k].size) p.set(f.k, [...state.facets[f.k]].join(','));
   for (const [k, v] of Object.entries(state.ranges)) p.set(k, `${v.lo ?? ''}-${v.hi ?? ''}`);
@@ -599,6 +631,8 @@ function writeURL() {
   const qs = p.toString().replace(/%2C/g, ',').replace(/%3A/g, ':');
   history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
 }
+// rider weight in lb from a URL / storage / input value; null if it isn't a sensible weight
+function riderLb(v) { const n = Math.round(+v); return v != null && v !== '' && n >= 20 && n <= 700 ? n : null; }
 const visibleCols = () => COLS.filter(c => c.fixed || (state.cols ? state.cols.has(c.k) : !c.hidden));
 
 /* ---------- data ---------- */
@@ -672,7 +706,7 @@ function buildFilters() {
     const unit = r.k === 'price' ? REGIONS[state.geo].cur.toUpperCase() : unitOf(r);
     const ext = `<small>${lo == null ? 'no data' : `${fmtRange(r, lo)}–${fmtRange(r, hi)}`}</small>`;
     h += `<div class="rlabel"><span id="rl-${r.k}">${r.label}${unit ? ` <small>(${unit})</small>` : ''}</span>${ext}</div>
-      <div class="range" data-range="${r.k}"><input type="number" inputmode="decimal" step="${r.step}" data-end="lo" aria-labelledby="rl-${r.k}" aria-label="Minimum"><span>to</span><input type="number" inputmode="decimal" step="${r.step}" data-end="hi" aria-label="Maximum"></div>`;
+      <div class="range" data-range="${r.k}"><input type="number" inputmode="decimal" step="${stepOf(r)}" data-end="lo" aria-labelledby="rl-${r.k}" aria-label="Minimum"><span>to</span><input type="number" inputmode="decimal" step="${stepOf(r)}" data-end="hi" aria-label="Maximum"></div>`;
   }
   h += `</fieldset><fieldset><legend>Features</legend>` + TOGGLES.map(t =>
     `<label class="opt" data-toggle="${t.k}"><input type="checkbox" value="${t.k}">${t.label}<span class="ct"></span></label>`).join('') + `</fieldset>`;
@@ -759,6 +793,7 @@ function detailHTML(r) {
     ['Displacement', r.displacement_cc && `${r.displacement_cc} cc`, ['displacement_cc']], ['Horsepower', r.hp && `${r.hp}`, ['hp']],
     ['Track', [fmtIn(r.track_length_in), fmtIn(r.track_width_in), fmtIn(r.lug_height_in)].map(v => v ?? '?').join(' × '), ['track_length_in', 'track_width_in', 'lug_height_in']],
     ['Ski stance', fmtIn(r.ski_stance_in), ['ski_stance_in']], ['Dry weight', r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
+    [`Ground pressure (${riderShown()} rider)`, fmtGp(r), GP_EST],
     ['Fuel', r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']], ['Fuel economy', fmtEcon(r), ['mpg']], ['Range', fmtRangeV(r), ['range_mi', 'mpg']],
     ['Seats', r.seats], ['Reverse', r.reverse],
     ['Electric start', r.electric_start == null ? null : r.electric_start ? 'Standard' : 'Optional / not offered'],
@@ -776,7 +811,8 @@ function renderTable(rows) {
   const head = cols.map(c => {
     const sorted = state.sort === c.k;
     const arr = sorted ? (state.dir > 0 ? '▲' : '▼') : '↕';
-    return `<th scope="col" class="${c.num ? 'num' : ''}${c.fixed ? ' sticky-col' : ''}"${sorted ? ` aria-sort="${state.dir > 0 ? 'ascending' : 'descending'}"` : ''}${c.title ? ` title="${esc(c.title)}"` : ''}><button type="button" data-sort="${c.k}">${c.label}<span class="arr" aria-hidden="true">${arr}</span></button></th>`;
+    const title = typeof c.title === 'function' ? c.title() : c.title;
+    return `<th scope="col" class="${c.num ? 'num' : ''}${c.fixed ? ' sticky-col' : ''}"${sorted ? ` aria-sort="${state.dir > 0 ? 'ascending' : 'descending'}"` : ''}${title ? ` title="${esc(title)}"` : ''}><button type="button" data-sort="${c.k}">${c.label}<span class="arr" aria-hidden="true">${arr}</span></button></th>`;
   }).join('');
   const body = rows.map(r => {
     const open = state.open.has(r.id);
@@ -850,7 +886,7 @@ function renderSortSelect() {
   const opts = [];
   for (const c of COLS) {
     if (c.k === 'model') { opts.push([`model:1`, 'Name A–Z']); continue; }
-    const lab = c.label.replace('Dry wt', 'Weight').replace('MSRP', 'Price');
+    const lab = c.label.replace('Dry wt', 'Weight').replace('MSRP', 'Price').replace('Pressure', 'Ground pressure');
     if (c.num) { opts.push([`${c.k}:1`, `${lab}: low to high`], [`${c.k}:-1`, `${lab}: high to low`]); }
     else opts.push([`${c.k}:1`, `${lab} A–Z`]);
   }
@@ -926,6 +962,7 @@ const AXES = [
   {k:'fuel_gal', label:'Fuel capacity', unit:'gal', get:r => r.fuel_gal, est:['fuel_gal']},
   {k:'mpg', label:'Fuel economy', unit:() => metric() ? 'L/100 km' : 'mpg', get:econVal, est:['mpg']},
   {k:'range_mi', label:'Range', unit:() => metric() ? 'km' : 'mi', get:rangeVal, est:['range_mi', 'mpg']},
+  {k:'gp', label:'Ground pressure', unit:gpUnit, get:gpVal, fmt:v => `${gpFmtN(v)} ${gpUnit()}`, est:GP_EST},
 ];
 const AX = Object.fromEntries(AXES.map(a => [a.k, a]));
 const axVal = (A, v) => A.fmt ? A.fmt(v) : `${numFmt(v)} ${unitOf(A)}`;
@@ -1180,6 +1217,7 @@ function openCompare() {
     ['Horsepower', r => r.hp, 'max', r => r.hp == null ? null : `${r.hp}`, ['hp']],
     ['Dry weight', r => r.dry_weight_lb, 'min', r => r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
     ['lb per hp', lbPerHp, 'min', r => lbPerHp(r)?.toFixed(1), ['hp', 'dry_weight_lb']],
+    [`Ground pressure (${riderShown()} rider)`, gpVal, 'min', fmtGp, GP_EST],
     ['Track length', r => r.track_length_in, null, r => fmtIn(r.track_length_in), ['track_length_in']], ['Track width', r => r.track_width_in, null, r => fmtIn(r.track_width_in), ['track_width_in']],
     ['Lug height', r => r.lug_height_in, null, r => fmtIn(r.lug_height_in), ['lug_height_in']], ['Ski stance', r => r.ski_stance_in, null, r => fmtIn(r.ski_stance_in), ['ski_stance_in']],
     ['Fuel', r => r.fuel_gal, 'max', r => r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']],
@@ -1207,10 +1245,13 @@ function openCompare() {
 function downloadCSV() {
   const rows = sortRows(GEO_ROWS.filter(r => passes(r)));
   const cur = REGIONS[state.geo].cur;
-  const keys = ['brand','family','model','segment','engine','engine_type','turbo','displacement_cc','hp','track_length_in','track_width_in','lug_height_in','ski_stance_in','dry_weight_lb','fuel_gal','mpg','range_mi','seats','reverse','electric_start','display',`msrp_${cur}`,...(cur === 'eur' ? ['eur_from'] : []),'spring_only','markets','model_year','estimated','source_url','verified','notes'];
+  // ground pressure is computed here, so its column name carries the unit and the rider weight it assumes
+  const gpKey = `ground_pressure_${gpUnit().toLowerCase()}_est_${riderShown().replace(' ', '')}_rider`;
+  const calc = {[gpKey]: gpVal};
+  const keys = ['brand','family','model','segment','engine','engine_type','turbo','displacement_cc','hp','track_length_in','track_width_in','lug_height_in','ski_stance_in','dry_weight_lb',gpKey,'fuel_gal','mpg','range_mi','seats','reverse','electric_start','display',`msrp_${cur}`,...(cur === 'eur' ? ['eur_from'] : []),'spring_only','markets','model_year','estimated','source_url','verified','notes'];
   const cell = v => { if (v == null) return ''; if (Array.isArray(v)) v = v.join(' ');
     else if (typeof v === 'object') v = Object.entries(v).map(([k, src]) => `${k}: ${src}`).join(' | '); v = String(v); return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };
-  const csv = [keys.join(','), ...rows.map(r => keys.map(k => cell(r[k])).join(','))].join('\n');
+  const csv = [keys.join(','), ...rows.map(r => keys.map(k => cell(calc[k] ? calc[k](r) : r[k])).join(','))].join('\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([csv], {type:'text/csv'}));
   a.download = `snowmobiles-2027-${state.geo.toLowerCase()}${rows.length < GEO_ROWS.length ? '-filtered' : ''}.csv`;
@@ -1223,9 +1264,26 @@ function setGeo(g) {
   store.set('sled-geo', g);
   delete state.ranges.price;            // currency changed, old bounds are meaningless
   delete state.ranges.range;            // so may the distance unit
+  delete state.ranges.gp;               // and psi vs kPa
   state.cmp = state.cmp.filter(id => BY_ID[id]?.markets.includes(g));
   state.open.clear();
-  computeExtents(); buildFilters(); renderStats(); render();
+  computeExtents(); buildFilters(); syncRider(); renderStats(); render();
+}
+
+/* ---------- rider weight (ground pressure) ---------- */
+// shown in lb in the US and kg elsewhere; stored in lb
+function syncRider() {
+  $('#riderUnit').textContent = metric() ? 'kg' : 'lb';
+  const inp = $('#riderWt');
+  if (document.activeElement !== inp) inp.value = metric() ? Math.round(state.rider * GP.kgPerLb) : state.rider;
+  inp.step = metric() ? 1 : 5;
+}
+function setRider(v) {
+  const lb = riderLb(v === '' ? null : metric() ? +v / GP.kgPerLb : +v);
+  if (lb == null || lb === state.rider) return;
+  state.rider = lb;
+  store.set('sled-rider', lb);
+  computeExtents(); buildFilters(); render();
 }
 
 /* ---------- events ---------- */
@@ -1254,6 +1312,9 @@ function bind() {
       render();
     }, 250);
   });
+  let riderTimer;
+  $('#riderWt').addEventListener('input', e => { clearTimeout(riderTimer); riderTimer = setTimeout(() => setRider(e.target.value.trim()), 250); });
+  $('#riderWt').addEventListener('change', e => { clearTimeout(riderTimer); setRider(e.target.value.trim()); syncRider(); });
   let qTimer;
   $('#q').addEventListener('input', e => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 150); });
   $('#resetBtn').addEventListener('click', resetAll);
@@ -1372,6 +1433,7 @@ bind();
 load().then(() => {
   computeExtents();
   buildFilters();
+  syncRider();
   renderStats();
   render();
 }).catch(err => {
