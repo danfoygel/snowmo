@@ -37,6 +37,21 @@ Manufacturers rarely publish fuel economy (BRP's European spec books give best-c
 
 This is a trail number for comparing sleds, not a promise. Hard riding costs 20–30%, and deep-snow mountain riding is a different regime entirely: roughly 1 gal/hr and 25–60 miles a day, often 4–8 mpg. Electric ranges are the brand's figures, usually at low speed in ideal conditions; BRP warns they can fall 50% or more.
 
+## Ground pressure
+
+No brand publishes ground pressure, so the page computes it from the data rather than storing it: there is no field for it. It is always shown as an estimate.
+
+```
+pressure (psi) = (dry_weight_lb + fuel_gal × 6.1 + rider) × 0.70 ÷ (track_width_in × track_length_in ÷ 3)
+```
+
+- **Load:** dry weight, a full tank (gasoline ≈ 6.1 lb/gal; electric sleds have no fuel) and the viewer's rider weight with gear. The rider defaults to 200 lb; the Filters panel changes it (lb in the US, kg elsewhere), and it's kept in the URL (`rider=`, always in lb) and the browser.
+- **Share on the track:** 70%. The skis carry the rest when the rider is seated; the same split is used for every sled, snow bikes included.
+- **Footprint:** `track_length_in` is the whole belt loop, but only the run under the rear suspension rails touches the snow. A third of the loop (about 45" of a 137" track) approximates that flat run on firm snow; in deep powder more of it engages.
+- Canada and Europe show kPa (1 psi = 6.895 kPa).
+
+The absolute number is rough (perhaps ±25%), but every sled gets the same assumptions, so the ranking is what to read. This differs from the buyer's guide's "flotation index", which divides total weight by the full track length × width and so comes out several times lower.
+
 ## Photos
 
 Each model has one studio photo in `models/img/`, taken from the manufacturer's own site: a front three-quarter view on a transparent background (Ski-Doo and Lynx "34F" studio shots, Polaris vehicle-card renders, Arctic Cat "3-4" shots, Taiga's 315° render). Every file is normalized to the same 640×400 transparent WebP: trimmed to the sled, scaled to fit with a 16 px margin, centered, and standing on a common ground line. Where a brand doesn't publish a three-quarter view the closest studio angle is used (Arctic Cat ZR 200 and ENVO Moonbike: side profile). Arctic Cat's three-quarter shots face front-left while the other brands face front-right; they are left as published rather than mirrored, so decals read correctly. `models/img/sources.json` records the official URL each file came from.
