@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sled Catalog</title>
-<meta name="description" content="Every 2027 model-year snowmobile from Ski-Doo, Lynx, Polaris, Arctic Cat and Taiga in one sortable, filterable table: engines, horsepower, tracks, weights and prices.">
+<meta name="description" content="Every 2027 model-year snowmobile from Ski-Doo, Lynx, Polaris, Arctic Cat, Taiga and ENVO (Moonbike) in one sortable, filterable table: engines, horsepower, tracks, weights and prices.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -392,9 +392,9 @@ $('#themeBtn').addEventListener('click', () => {
 });
 
 /* ---------- vocab ---------- */
-const BRANDS = ['Ski-Doo', 'Lynx', 'Polaris', 'Arctic Cat', 'Taiga'];
-const BRAND_COLOR = {'Ski-Doo':'#f2b705', 'Lynx':'#d9480f', 'Polaris':'#2a6fb0', 'Arctic Cat':'#1f7a4d', 'Taiga':'#7c5cd6'};
-const SEGMENTS = [['trail','Trail'],['crossover','Crossover'],['mountain','Mountain'],['utility','Utility'],['touring','Touring'],['youth','Youth'],['stand-up','Stand-up']];
+const BRANDS = ['Ski-Doo', 'Lynx', 'Polaris', 'Arctic Cat', 'Taiga', 'ENVO'];
+const BRAND_COLOR = {'Ski-Doo':'#f2b705', 'Lynx':'#d9480f', 'Polaris':'#2a6fb0', 'Arctic Cat':'#1f7a4d', 'Taiga':'#7c5cd6', 'ENVO':'#c2417a'};
+const SEGMENTS = [['trail','Trail'],['crossover','Crossover'],['mountain','Mountain'],['utility','Utility'],['touring','Touring'],['youth','Youth'],['stand-up','Stand-up'],['snow-bike','Snow bike']];
 const SEG_LABEL = Object.fromEntries(SEGMENTS);
 const ENGINES = [['2-stroke','2-stroke'],['4-stroke','4-stroke'],['electric','Electric']];
 const REGIONS = {
@@ -421,7 +421,7 @@ const rangeTitle = r => r.engine_type === 'electric' ? 'Manufacturer range on a 
   : 'Full tank × estimated trail fuel economy. Deep snow, mountain riding, cold starts and idling cut it.';
 
 /* ---------- estimates ---------- */
-const EST_LABEL = {hp:'Horsepower', dry_weight_lb:'Dry weight', displacement_cc:'Displacement', track_width_in:'Track width', lug_height_in:'Lug height', ski_stance_in:'Ski stance', fuel_gal:'Fuel', mpg:'Fuel economy', range_mi:'Range'};
+const EST_LABEL = {hp:'Horsepower', dry_weight_lb:'Dry weight', displacement_cc:'Displacement', track_length_in:'Track length', track_width_in:'Track width', lug_height_in:'Lug height', ski_stance_in:'Ski stance', fuel_gal:'Fuel', mpg:'Fuel economy', range_mi:'Range'};
 const isEst = (r, k) => !!(r.estimated && r.estimated[k] && r[k] != null);
 // "est." badge; hover shows where each estimate came from
 const estMark = (r, ...ks) => {
@@ -450,7 +450,7 @@ const COLS = [
       return `<span title="${esc(engs.join('\n'))}">${shown.map(esc).join('<br>')}</span>${engs.length > shown.length ? `<div class="sub">+${engs.length - shown.length} more</div>` : ''}<div class="sub">${esc(types)}${turbo}</div>`;
     }},
   {k:'hp', label:'HP', num:true, est:['hp'], sort:r => r.hp, cell:r => r.hp == null ? null : withEst(String(r.hp), r, 'hp')},
-  {k:'track_length_in', label:'Track', num:true, f:fmtNum, unit:'″', sort:r => r.track_length_in, cell:r => fmtIn(r.track_length_in)},
+  {k:'track_length_in', label:'Track', num:true, f:fmtNum, unit:'″', est:['track_length_in'], sort:r => r.track_length_in, cell:r => withEst(fmtIn(r.track_length_in), r, 'track_length_in')},
   {k:'track_width_in', label:'Width', num:true, f:fmtNum, unit:'″', est:['track_width_in'], sort:r => r.track_width_in, cell:r => withEst(fmtIn(r.track_width_in), r, 'track_width_in')},
   {k:'lug_height_in', label:'Lug', num:true, f:fmtNum, unit:'″', est:['lug_height_in'], sort:r => r.lug_height_in, cell:r => withEst(fmtIn(r.lug_height_in), r, 'lug_height_in')},
   {k:'ski_stance_in', label:'Stance', num:true, f:fmtNum, unit:'″', est:['ski_stance_in'], sort:r => r.ski_stance_in, cell:r => withEst(fmtIn(r.ski_stance_in), r, 'ski_stance_in'), hidden:true},
@@ -750,7 +750,7 @@ function detailHTML(r) {
   const items = [
     ['Family', r.family], ['Segment', SEG_LABEL[r.segment]], ['Engine', `${r.engine} (${r.engine_type}${r.turbo ? ', turbo' : ''})`],
     ['Displacement', r.displacement_cc && `${r.displacement_cc} cc`, ['displacement_cc']], ['Horsepower', r.hp && `${r.hp}`, ['hp']],
-    ['Track', [fmtIn(r.track_length_in), fmtIn(r.track_width_in), fmtIn(r.lug_height_in)].map(v => v ?? '?').join(' × '), ['track_width_in', 'lug_height_in']],
+    ['Track', [fmtIn(r.track_length_in), fmtIn(r.track_width_in), fmtIn(r.lug_height_in)].map(v => v ?? '?').join(' × '), ['track_length_in', 'track_width_in', 'lug_height_in']],
     ['Ski stance', fmtIn(r.ski_stance_in), ['ski_stance_in']], ['Dry weight', r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
     ['Fuel', r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']], ['Fuel economy', fmtEcon(r), ['mpg']], ['Range', fmtRangeV(r), ['range_mi', 'mpg']],
     ['Seats', r.seats], ['Reverse', r.reverse],
@@ -762,7 +762,7 @@ function detailHTML(r) {
   return `<div class="dhead">${photo(r, 'dphoto', 256, 160, { lazy: false })}<div class="dgrid">${items.map(([k, v, ek]) => `<div><span>${k}</span>${v == null || v === '' ? na : esc(v) + (ek ? estMark(r, ...ek) : '')}</div>`).join('')}</div></div>
     ${r.notes ? `<p class="dnotes">${esc(r.notes)}</p>` : ''}
     ${ests.length ? `<div class="dnotes small"><b>Estimated values</b> (not published by ${esc(r.brand)}):<ul class="estlist">${ests.map(k => `<li>${EST_LABEL[k]}: ${linkify(r.estimated[k])}</li>`).join('')}</ul></div>` : ''}
-    <p class="dnotes small muted">Source: <a href="${esc(r.source_url)}" target="_blank" rel="noopener">${esc(new URL(r.source_url).hostname.replace(/^www\./, ''))}</a> · checked ${esc(r.verified)}${r.image ? ` · photo © ${esc(r.brand === 'Ski-Doo' || r.brand === 'Lynx' ? 'BRP' : r.brand === 'Arctic Cat' ? 'Arctic Cat' : r.brand === 'Polaris' ? 'Polaris' : 'Taiga Motors')}, shows one color/configuration` : ''}</p>`;
+    <p class="dnotes small muted">Source: <a href="${esc(r.source_url)}" target="_blank" rel="noopener">${esc(new URL(r.source_url).hostname.replace(/^www\./, ''))}</a> · checked ${esc(r.verified)}${r.image ? ` · photo © ${esc(r.brand === 'Ski-Doo' || r.brand === 'Lynx' ? 'BRP' : r.brand === 'Arctic Cat' ? 'Arctic Cat' : r.brand === 'Polaris' ? 'Polaris' : r.brand === 'ENVO' ? 'ENVO Drive Systems' : 'Taiga Motors')}, shows one color/configuration` : ''}</p>`;
 }
 function renderTable(rows) {
   const cols = visibleCols();
@@ -910,7 +910,7 @@ const AXES = [
     fmt:v => fmtMoney(v, REGIONS[state.geo].cur), tick:v => { const s = SYM[REGIONS[state.geo].cur]; return Math.abs(v) >= 1000 ? `${s}${numFmt(v / 1000)}k` : `${s}${numFmt(v)}`; }},
   {k:'hp', label:'Horsepower', unit:'hp', get:r => r.hp, est:['hp']},
   {k:'displacement_cc', label:'Displacement', unit:'cc', get:r => r.displacement_cc, est:['displacement_cc']},
-  {k:'track_length_in', label:'Track length', unit:'in', get:r => r.track_length_in},
+  {k:'track_length_in', label:'Track length', unit:'in', get:r => r.track_length_in, est:['track_length_in']},
   {k:'track_width_in', label:'Track width', unit:'in', get:r => r.track_width_in, est:['track_width_in']},
   {k:'lug_height_in', label:'Lug height', unit:'in', get:r => r.lug_height_in, est:['lug_height_in']},
   {k:'ski_stance_in', label:'Ski stance', unit:'in', get:r => r.ski_stance_in, est:['ski_stance_in']},
@@ -1127,7 +1127,7 @@ function openCompare() {
     ['Horsepower', r => r.hp, 'max', r => r.hp == null ? null : `${r.hp}`, ['hp']],
     ['Dry weight', r => r.dry_weight_lb, 'min', r => r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
     ['lb per hp', lbPerHp, 'min', r => lbPerHp(r)?.toFixed(1), ['hp', 'dry_weight_lb']],
-    ['Track length', r => r.track_length_in, null, r => fmtIn(r.track_length_in)], ['Track width', r => r.track_width_in, null, r => fmtIn(r.track_width_in), ['track_width_in']],
+    ['Track length', r => r.track_length_in, null, r => fmtIn(r.track_length_in), ['track_length_in']], ['Track width', r => r.track_width_in, null, r => fmtIn(r.track_width_in), ['track_width_in']],
     ['Lug height', r => r.lug_height_in, null, r => fmtIn(r.lug_height_in), ['lug_height_in']], ['Ski stance', r => r.ski_stance_in, null, r => fmtIn(r.ski_stance_in), ['ski_stance_in']],
     ['Fuel', r => r.fuel_gal, 'max', r => r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']],
     ['Fuel economy', econVal, metric() ? 'min' : 'max', fmtEcon, ['mpg']], ['Range', rangeVal, 'max', fmtRangeV, ['range_mi', 'mpg']], ['Seats', r => r.seats],

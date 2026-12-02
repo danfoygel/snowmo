@@ -1,6 +1,6 @@
 # Model catalog data format
 
-Each brand has one file in `models/data/`: `ski-doo.json`, `lynx.json`, `polaris.json`, `arctic-cat.json`, `taiga.json`. Each file is a JSON array of rows. The page loads every file listed in `models/data/index.json`.
+Each brand has one file in `models/data/`: `ski-doo.json`, `lynx.json`, `polaris.json`, `arctic-cat.json`, `taiga.json`, `envo.json`. Each file is a JSON array of rows. The page loads every file listed in `models/data/index.json`.
 
 **One row = one configuration a buyer can order**: model + trim/package + engine + track length. If a trim is offered with two engines and three track lengths, that's up to six rows (only the combinations the brand actually sells). Color-only differences are not separate rows. Option packages that change the price but not the engine/track (e.g. a "Competition Package") get their own row only when the brand prices and names them as a separate model; otherwise use the base price and mention the package in `notes`.
 
@@ -39,17 +39,17 @@ This is a trail number for comparing sleds, not a promise. Hard riding costs 20�
 
 ## Photos
 
-Each model has one studio photo in `models/img/`, taken from the manufacturer's own site: a front three-quarter view on a transparent background (Ski-Doo and Lynx "34F" studio shots, Polaris vehicle-card renders, Arctic Cat "3-4" shots, Taiga's 315° render). Every file is normalized to the same 640×400 transparent WebP: trimmed to the sled, scaled to fit with a 16 px margin, centered, and standing on a common ground line. Where a brand doesn't publish a three-quarter view the closest studio angle is used (Arctic Cat ZR 200: side profile). Arctic Cat's three-quarter shots face front-left while the other brands face front-right; they are left as published rather than mirrored, so decals read correctly. `models/img/sources.json` records the official URL each file came from.
+Each model has one studio photo in `models/img/`, taken from the manufacturer's own site: a front three-quarter view on a transparent background (Ski-Doo and Lynx "34F" studio shots, Polaris vehicle-card renders, Arctic Cat "3-4" shots, Taiga's 315° render). Every file is normalized to the same 640×400 transparent WebP: trimmed to the sled, scaled to fit with a 16 px margin, centered, and standing on a common ground line. Where a brand doesn't publish a three-quarter view the closest studio angle is used (Arctic Cat ZR 200 and ENVO Moonbike: side profile). Arctic Cat's three-quarter shots face front-left while the other brands face front-right; they are left as published rather than mirrored, so decals read correctly. `models/img/sources.json` records the official URL each file came from.
 
 ## Fields
 
 | Field | Type | Required | Notes |
 |---|---|---|---|
 | `id` | string | yes | Unique, lowercase slug: `brand-family-trim-engine-track`, e.g. `skidoo-mxz-xrs-850-137`. |
-| `brand` | string | yes | One of `Ski-Doo`, `Lynx`, `Polaris`, `Arctic Cat`, `Taiga`. |
+| `brand` | string | yes | One of `Ski-Doo`, `Lynx`, `Polaris`, `Arctic Cat`, `Taiga`, `ENVO` (maker of the Moonbike). |
 | `family` | string | yes | Model line as the brand names it: `MXZ`, `Summit`, `INDY`, `RMK`, `Riot`, `Rave`, `Nomad`… |
 | `model` | string | yes | Full model/trim name as the brand writes it, without the engine and track, e.g. `MXZ X-RS`, `Switchback Assault`, `Catalyst ZR 9000 RR`. |
-| `segment` | string | yes | One of `trail`, `crossover`, `mountain`, `utility`, `touring`, `youth`, `stand-up`. Use the brand's own category where it maps; `utility` covers work/wide-track/sport-utility sleds; `touring` is two-up comfort trail sleds; `stand-up` is for sleds ridden standing (no seat; set `seats` to 1). |
+| `segment` | string | yes | One of `trail`, `crossover`, `mountain`, `utility`, `touring`, `youth`, `stand-up`, `snow-bike`. Use the brand's own category where it maps; `utility` covers work/wide-track/sport-utility sleds; `touring` is two-up comfort trail sleds; `stand-up` is for sleds ridden standing (no seat; set `seats` to 1); `snow-bike` is for complete seated machines with one front ski and one track, ridden like a motorbike (not kits that convert a dirt bike or e-bike; those have no configuration to list). |
 | `engine` | string | yes | Engine name as marketed: `Rotax 850 E-TEC Turbo R`, `Patriot 9R`, `C-TEC4 600`, `Electric 150 kW`. |
 | `engine_type` | string | yes | `2-stroke`, `4-stroke`, or `electric`. |
 | `turbo` | boolean | yes | `true` for turbocharged engines. |
