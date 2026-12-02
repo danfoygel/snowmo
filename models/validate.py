@@ -13,8 +13,8 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent / "data"
 
-BRANDS = {"Ski-Doo", "Lynx", "Polaris", "Arctic Cat", "Taiga"}
-SEGMENTS = {"trail", "crossover", "mountain", "utility", "touring", "youth", "stand-up"}
+BRANDS = {"Ski-Doo", "Lynx", "Polaris", "Arctic Cat", "Taiga", "ENVO"}
+SEGMENTS = {"trail", "crossover", "mountain", "utility", "touring", "youth", "stand-up", "snow-bike"}
 ENGINE_TYPES = {"2-stroke", "4-stroke", "electric"}
 REVERSE = {"electronic", "mechanical", "none", None}
 MARKETS = {"US", "CA", "EU"}
@@ -59,7 +59,7 @@ FIELDS = {
 }
 
 # fields that may carry an estimate (see SCHEMA.md); prices are never estimated
-ESTIMABLE = {"hp", "dry_weight_lb", "displacement_cc", "track_width_in", "lug_height_in", "ski_stance_in", "fuel_gal", "mpg", "range_mi"}
+ESTIMABLE = {"hp", "dry_weight_lb", "displacement_cc", "track_length_in", "track_width_in", "lug_height_in", "ski_stance_in", "fuel_gal", "mpg", "range_mi"}
 
 # field: (min, max) sanity ranges; outside is an error
 RANGES = {

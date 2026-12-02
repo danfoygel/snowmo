@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "files": [
     "ski-doo.json",
     "lynx.json",
     "polaris.json",
     "arctic-cat.json",
-    "taiga.json"
+    "taiga.json",
+    "envo.json"
   ]
 }
