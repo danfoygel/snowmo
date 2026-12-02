@@ -269,6 +269,11 @@ dialog::backdrop{background:rgba(5,12,21,.55)}
 .plot-wrap .dot.fade{opacity:.12}
 .plot-wrap .ring{fill:none;stroke:var(--ink);stroke-width:2;pointer-events:none}
 .plot-wrap .ring.sel{stroke:var(--accent)}
+.plot-wrap .tether{pointer-events:none}
+.plot-wrap .tether line{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 2}
+.plot-wrap .tether circle{fill:var(--ink);stroke:var(--surface);stroke-width:1}
+.plotbar label.pchk{font-size:.82rem;font-weight:500;text-transform:none;letter-spacing:0;cursor:pointer}
+.plotbar .pchk input{accent-color:var(--accent);width:16px;height:16px;margin:0}
 .ptip{position:absolute;z-index:5;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 28px rgba(5,12,21,.18);padding:10px 12px;font-size:.82rem;width:max-content;max-width:290px;line-height:1.4}
 .ptip .tthumb{width:96px;height:60px;margin:0 0 6px}
 .ptip b{display:block;font-weight:600;font-size:.9rem}
@@ -572,7 +577,7 @@ const TOGGLES = [
 /* ---------- state (mirrored in the URL) ---------- */
 const state = {
   q:'', geo:'US', sort:'price', dir:1, view:'config', rider:GP.riderDefault,
-  layout:'list', px:'hp', py:'price', pc:'brand', plotSel:null, plotLock:null,
+  layout:'list', px:'hp', py:'price', pc:'brand', spread:false, plotSel:null, plotLock:null,
   facets:{brand:new Set(), seg:new Set(), eng:new Set()},
   ranges:{}, toggles:new Set(), cmp:[], cols:null, open:new Set(),
 };
@@ -585,6 +590,7 @@ function readURL() {
   if (AX[p.get('x')]) state.px = p.get('x');
   if (AX[p.get('y')]) state.py = p.get('y');
   if (CLR[p.get('color')]) state.pc = p.get('color');
+  state.spread = p.get('spread') === '1';
   const g = (p.get('geo') || store.get('sled-geo') || 'US').toUpperCase();
   state.geo = REGIONS[g] ? g : 'US';
   // a link's rider weight wins and is remembered (the URL drops it at the 200 lb default, so storage must agree)
@@ -612,6 +618,7 @@ function writeURL() {
     if (state.px !== 'hp') p.set('x', state.px);
     if (state.py !== 'price') p.set('y', state.py);
     if (state.pc !== 'brand') p.set('color', state.pc);
+    if (state.spread) p.set('spread', '1');
   }
   if (state.geo !== 'US') p.set('geo', state.geo.toLowerCase());
   if (state.rider !== GP.riderDefault) p.set('rider', state.rider);
@@ -1029,11 +1036,12 @@ function renderPlot(cfg) {
       <button class="swap" type="button" data-pswap title="Swap X and Y" aria-label="Swap X and Y axes">⇅</button>
       <label>X axis ${sel('px', AXES, state.px)}</label>
       <label>Color by ${sel('pc', COLORS, state.pc)}</label>
+      <label class="pchk" title="Draw every configuration as its own dot, nudged just far enough from its true spot that no two dots overlap"><input type="checkbox" data-pspread ${state.spread ? 'checked' : ''}>Show each configuration separately</label>
     </div>
     <div class="legend" role="group" aria-label="Legend: ${esc(C.label)}"><span class="lt">${esc(C.label)}</span>${cats.map((c, i) =>
       `<button class="lg" type="button" data-lg="${i}" aria-pressed="${state.plotLock === c.v}"${c.title ? ` title="${esc(c.title)}"` : ''}><i style="background:${c.color}${c.hollow ? ';box-shadow:inset 0 0 0 1.5px var(--muted)' : ''}"></i>${esc(c.label)} <small>${c.n}</small></button>`).join('')}</div>
     <div class="plot-wrap" id="plotWrap"></div>
-    <p class="plot-note">${missing}Hover or tap a dot for details; click it to open full specs below. Click a legend entry to highlight that group. Values marked <span class="est">est.</span> in the details are estimates.</p>
+    <p class="plot-note">${missing}${state.spread ? 'Dots that would overlap are nudged to the nearest open space, so their positions are approximate; hover one to see where it really sits. ' : ''}Hover or tap a dot for details; click it to open full specs below. Click a legend entry to highlight that group. Values marked <span class="est">est.</span> in the details are estimates.</p>
     <div id="plotDetail"></div>
   </div>`;
 }
@@ -1056,7 +1064,8 @@ function drawPlot() {
   const pad = 10, x0 = m.l + pad, x1 = W - m.r - pad, y0 = H - m.b - pad, y1 = m.t + pad;
   const sx = v => x0 + (v - xt[0]) / (xt.at(-1) - xt[0]) * (x1 - x0);
   const sy = v => y0 - (v - yt[0]) / (yt.at(-1) - yt[0]) * (y0 - y1);
-  pts.forEach(p => { p.px = sx(p.x); p.py = sy(p.y); });
+  pts.forEach(p => { p.px = p.tx = sx(p.x); p.py = p.ty = sy(p.y); });
+  if (state.spread) spreadDots(pts, m.l + 6, W - m.r - 6, m.t + 6, H - m.b - 6);
   Object.assign(PLOT, {W, H});
   // big groups first so small ones sit on top; "Other" and unlisted at the bottom
   const rank = c => (cats[c].v === OTHER || cats[c].v === UNKNOWN) ? -1 : 1e6 - cats[c].n;
@@ -1071,6 +1080,7 @@ function drawPlot() {
     <text class="axl" x="${(m.l + W - m.r) / 2}" y="${H - 8}" text-anchor="middle">${esc(axTitle(X))}</text>
     <text class="axl" transform="translate(14 ${(m.t + H - m.b) / 2}) rotate(-90)" text-anchor="middle">${esc(axTitle(Y))}</text>
     <g class="dots">${dots}</g>
+    <g class="tether" id="pTrue" visibility="hidden"><line/><circle r="2.5"/></g>
     <circle class="ring sel" id="pSel" r="8" visibility="hidden"/><circle class="ring" id="pHover" r="8" visibility="hidden"/>
   </svg><div class="ptip" id="pTip" hidden></div>`;
   applyHighlight(state.plotLock);
@@ -1085,6 +1095,38 @@ function drawPlot() {
     state.plotSel = state.plotSel === id ? null : id;
     showSelected();
   });
+}
+// "Show each configuration separately": move dots apart so no two overlap. A dot whose true spot is free stays exactly
+// there; the others, taken group by group, each go to the nearest free spot (searched outward in rings) inside the plot area.
+const DOT_GAP = 10.5; // center-to-center distance for two dots (r 4.5 + stroke) to just not overlap
+let RINGS = null;
+function ringOffsets() {
+  if (RINGS) return RINGS;
+  RINGS = [];
+  for (let d = 1; d <= 200; d++) {
+    const n = Math.max(6, Math.round(2 * Math.PI * d / 1.5));
+    for (let k = 0; k < n; k++) { const a = -Math.PI / 2 + k / n * 2 * Math.PI; RINGS.push([d * Math.cos(a), d * Math.sin(a)]); }
+  }
+  return RINGS;
+}
+function spreadDots(pts, xa, xb, ya, yb) {
+  const grid = new Map(), cell = DOT_GAP, key = (cx, cy) => cx * 65536 + cy;
+  const free = (x, y) => {
+    if (x < xa || x > xb || y < ya || y > yb) return false;
+    const cx = Math.floor(x / cell), cy = Math.floor(y / cell);
+    for (let i = cx - 1; i <= cx + 1; i++) for (let j = cy - 1; j <= cy + 1; j++)
+      for (const q of grid.get(key(i, j)) || []) if ((q.px - x) ** 2 + (q.py - y) ** 2 < DOT_GAP * DOT_GAP - 0.01) return false;
+    return true;
+  };
+  const put = p => { const k = key(Math.floor(p.px / cell), Math.floor(p.py / cell)); (grid.get(k) || grid.set(k, []).get(k)).push(p); };
+  const byName = (a, b) => a.c - b.c || (a.r.model < b.r.model ? -1 : a.r.model > b.r.model ? 1 : 0) || (a.r.id < b.r.id ? -1 : 1);
+  const later = [];
+  for (const p of [...pts].sort(byName)) if (free(p.tx, p.ty)) put(p); else later.push(p);
+  const offs = ringOffsets();
+  for (const p of later) {
+    for (const [dx, dy] of offs) if (free(p.tx + dx, p.ty + dy)) { p.px = p.tx + dx; p.py = p.ty + dy; break; }
+    put(p);
+  }
 }
 // highlight one category (by its value) and fade the rest; null clears
 function applyHighlight(v) {
@@ -1112,19 +1154,30 @@ function hoverAt(e) {
   return best;
 }
 function hideTip() {
-  const t = $('#pTip'), h = $('#pHover');
+  const t = $('#pTip'), h = $('#pHover'), tt = $('#pTrue');
   if (t) t.hidden = true;
   if (h) h.setAttribute('visibility', 'hidden');
+  if (tt) tt.setAttribute('visibility', 'hidden');
   if (PLOT) PLOT.hover = null;
 }
 function showTip(i, touch) {
   const p = PLOT.pts[i], r = p.r, {X, Y, C, cats} = PLOT;
   const ring = $('#pHover'), tip = $('#pTip');
   ring.setAttribute('cx', p.px); ring.setAttribute('cy', p.py); ring.setAttribute('visibility', 'visible');
+  // a nudged dot gets a dashed line back to its true position
+  const tt = $('#pTrue'), moved = Math.hypot(p.px - p.tx, p.py - p.ty) > 0.5;
+  if (tt) {
+    if (moved) {
+      const [ln, c] = tt.children, k = Math.max(0, 1 - 8 / Math.hypot(p.px - p.tx, p.py - p.ty));
+      Object.entries({x1:p.tx, y1:p.ty, x2:p.tx + (p.px - p.tx) * k, y2:p.ty + (p.py - p.ty) * k}).forEach(([a, v]) => ln.setAttribute(a, v));
+      c.setAttribute('cx', p.tx); c.setAttribute('cy', p.ty);
+    }
+    tt.setAttribute('visibility', moved ? 'visible' : 'hidden');
+  }
   if (PLOT.hover === i) return;
   PLOT.hover = i;
   const ci = state.plotLock == null ? -1 : cats.findIndex(c => c.v === state.plotLock);
-  const here = PLOT.pts.filter(q => q !== p && Math.abs(q.px - p.px) < 3 && Math.abs(q.py - p.py) < 3 && (ci < 0 || q.c === ci));
+  const here = state.spread ? [] : PLOT.pts.filter(q => q !== p && Math.abs(q.px - p.px) < 3 && Math.abs(q.py - p.py) < 3 && (ci < 0 || q.c === ci));
   const rows = [[X, p.x], [Y, p.y]].map(([A, v]) => `<dt>${esc(A.label)}</dt><dd>${esc(axVal(A, v))}${estMark(r, ...(A.est || []))}</dd>`);
   if (X.k !== 'price' && Y.k !== 'price') rows.push(`<dt>Price</dt><dd>${fmtPrice(r) ? esc(fmtPrice(r)) : na}</dd>`);
   if (C.k !== 'brand') { const v = C.get(r); rows.push(`<dt>${esc(C.label)}</dt><dd>${v == null ? na : esc(v)}</dd>`); }
@@ -1276,6 +1329,7 @@ function bind() {
   // scatterplot controls
   const res = $('#results');
   res.addEventListener('change', e => {
+    if (e.target.matches('[data-pspread]')) { state.spread = e.target.checked; render(); return; }
     const k = e.target.dataset.pax; if (!k) return;
     state[k] = e.target.value;
     if (k === 'pc') state.plotLock = null;
