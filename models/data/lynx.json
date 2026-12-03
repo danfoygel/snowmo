@@ -18,6 +18,7 @@
     "fuel_gal": 9.5,
     "mpg": 16.5,
     "range_mi": 155,
+    "top_speed_mph": 90,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -34,7 +35,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 16.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 16.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/trail/rave.html",
     "image": "img/lynx-rave-re.webp",
@@ -60,6 +62,7 @@
     "fuel_gal": 9.5,
     "mpg": 14,
     "range_mi": 135,
+    "top_speed_mph": 105,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -77,7 +80,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/trail/rave.html",
     "image": "img/lynx-rave-re.webp",
@@ -103,6 +107,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -120,7 +125,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/trail/rave.html",
     "image": "img/lynx-rave-re.webp",
@@ -146,6 +152,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -163,7 +170,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-ds.webp",
@@ -189,6 +197,7 @@
     "fuel_gal": 9.5,
     "mpg": 10.5,
     "range_mi": 100,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -206,7 +215,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.85 (2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-ds.webp",
@@ -232,6 +242,7 @@
     "fuel_gal": 9.5,
     "mpg": 9,
     "range_mi": 85,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -249,7 +260,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 9 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 9 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.80 (163\"+ with 2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-ds.webp",
@@ -275,6 +287,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -292,7 +305,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-re.webp",
@@ -318,6 +332,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -335,7 +350,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-re.webp",
@@ -361,6 +377,7 @@
     "fuel_gal": 9.5,
     "mpg": 10.5,
     "range_mi": 100,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -378,7 +395,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.85 (2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-re.webp",
@@ -404,6 +422,7 @@
     "fuel_gal": 9.5,
     "mpg": 10.5,
     "range_mi": 100,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -421,7 +440,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.85 (2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/deep-snow/shredder.html",
     "image": "img/lynx-shredder-re.webp",
@@ -447,6 +467,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -464,7 +485,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.85 (2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/brutal.html",
     "image": "img/lynx-brutal-re.webp",
@@ -490,6 +512,7 @@
     "fuel_gal": 11.1,
     "mpg": 13,
     "range_mi": 145,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -507,7 +530,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/brutal.html",
     "image": "img/lynx-brutal-re-500-mm.webp",
@@ -533,6 +557,7 @@
     "fuel_gal": 11.1,
     "mpg": 13,
     "range_mi": 145,
+    "top_speed_mph": 105,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -550,7 +575,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.92 (2–2.5\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/brutal.html",
     "image": "img/lynx-brutal-re-500-mm.webp",
@@ -576,6 +602,7 @@
     "fuel_gal": 11.1,
     "mpg": 13,
     "range_mi": 145,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -593,7 +620,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/commander.html",
     "image": "img/lynx-commander-re.webp",
@@ -619,6 +647,7 @@
     "fuel_gal": 9.5,
     "mpg": 14,
     "range_mi": 135,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -636,7 +665,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/xterrain.html",
     "image": "img/lynx-xterrain-re.webp",
@@ -662,6 +692,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -679,7 +710,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.92 (2–2.5\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/xterrain.html",
     "image": "img/lynx-xterrain-re.webp",
@@ -705,6 +737,7 @@
     "fuel_gal": 9.5,
     "mpg": 14,
     "range_mi": 135,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -721,7 +754,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/ca/en/models/snowmobiles/crossover/xterrain.html",
     "image": "img/lynx-xterrain-re.webp",
@@ -747,6 +781,7 @@
     "fuel_gal": 9.8,
     "mpg": 16.5,
     "range_mi": 160,
+    "top_speed_mph": 90,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -762,7 +797,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 16.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 16.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Rave-RE-SPEC-ENEMEA.pdf",
     "image": "img/lynx-rave-re.webp",
@@ -788,6 +824,7 @@
     "fuel_gal": 9.8,
     "mpg": 16.5,
     "range_mi": 160,
+    "top_speed_mph": 90,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -803,7 +840,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 16.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 16.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Rave-RE-SPEC-ENEMEA.pdf",
     "image": "img/lynx-rave-re.webp",
@@ -829,6 +867,7 @@
     "fuel_gal": 9.8,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 80,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -844,7 +883,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Shredder-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-shredder-core.webp",
@@ -870,6 +910,7 @@
     "fuel_gal": 9.8,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 80,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -885,7 +926,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Shredder-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-shredder-core.webp",
@@ -911,6 +953,7 @@
     "fuel_gal": 9.8,
     "mpg": 12,
     "range_mi": 120,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -926,7 +969,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Brutal-RE-SPEC-ENEMEA.pdf",
     "image": "img/lynx-brutal-re.webp",
@@ -952,6 +996,7 @@
     "fuel_gal": 11.1,
     "mpg": 15.5,
     "range_mi": 170,
+    "top_speed_mph": 90,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -967,7 +1012,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-core.webp",
@@ -993,6 +1039,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 80,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1008,7 +1055,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-core.webp",
@@ -1034,6 +1082,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 80,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1049,7 +1098,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-limited.webp",
@@ -1075,6 +1125,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 80,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1090,7 +1141,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-limited.webp",
@@ -1116,6 +1168,7 @@
     "fuel_gal": 11.1,
     "mpg": 14.5,
     "range_mi": 160,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1131,7 +1184,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-limited.webp",
@@ -1157,6 +1211,7 @@
     "fuel_gal": 11.1,
     "mpg": 14.5,
     "range_mi": 160,
+    "top_speed_mph": 95,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1172,7 +1227,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-limited.webp",
@@ -1198,6 +1254,7 @@
     "fuel_gal": 11.1,
     "mpg": 13,
     "range_mi": 145,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1213,7 +1270,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-limited.webp",
@@ -1239,6 +1297,7 @@
     "fuel_gal": 11.1,
     "mpg": 13,
     "range_mi": 145,
+    "top_speed_mph": 110,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1254,7 +1313,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Commander-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-commander-limited.webp",
@@ -1280,6 +1340,7 @@
     "fuel_gal": 9.8,
     "mpg": 14,
     "range_mi": 135,
+    "top_speed_mph": 105,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1295,7 +1356,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 14 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 14 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.92 (2–2.5\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Xterrain-RE-SPEC-ENEMEA.pdf",
     "image": "img/lynx-xterrain-re.webp",
@@ -1321,6 +1383,7 @@
     "fuel_gal": 9.8,
     "mpg": 16.5,
     "range_mi": 160,
+    "top_speed_mph": 85,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1336,7 +1399,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 16.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 16.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Xterrain-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-xterrain-limited.webp",
@@ -1362,6 +1426,7 @@
     "fuel_gal": 9.8,
     "mpg": 15.5,
     "range_mi": 150,
+    "top_speed_mph": 90,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1377,7 +1442,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 15.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 15.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Xterrain-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-xterrain-limited.webp",
@@ -1403,6 +1469,7 @@
     "fuel_gal": 9.8,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 75,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1418,7 +1485,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Xterrain-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-xterrain-core.webp",
@@ -1444,6 +1512,7 @@
     "fuel_gal": 9.8,
     "mpg": 21,
     "range_mi": 205,
+    "top_speed_mph": 70,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1459,7 +1528,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 21 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 21 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 70 mph on a 137\" trail sled (60 hp; owners report 70–75 mph stock on GPS (https://www.dootalk.com/threads/85-mph-600-ace.1607813/); Snow Goer: 'enough to exceed 60 mph') × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Xterrain-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-xterrain-core.webp",
@@ -1485,6 +1555,7 @@
     "fuel_gal": 9.8,
     "mpg": 23,
     "range_mi": 225,
+    "top_speed_mph": 70,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1500,7 +1571,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html.",
-      "range_mi": "Full tank (9.8 gal) × estimated 23 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 23 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 70 mph on a 137\" trail sled (60 hp; owners report 70–75 mph stock on GPS (https://www.dootalk.com/threads/85-mph-600-ace.1607813/); Snow Goer: 'enough to exceed 60 mph') × 1.00 (trail track), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Adventure-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-adventure-core.webp",
@@ -1526,6 +1598,7 @@
     "fuel_gal": 9.8,
     "mpg": 19,
     "range_mi": 185,
+    "top_speed_mph": 85,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1541,7 +1614,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO).",
-      "range_mi": "Full tank (9.8 gal) × estimated 19 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 19 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Adventure-Limited-SPEC-ENEMEA.pdf",
     "image": "img/lynx-adventure-limited.webp",
@@ -1567,6 +1641,7 @@
     "fuel_gal": null,
     "mpg": null,
     "range_mi": 31,
+    "top_speed_mph": 37,
     "seats": 2,
     "reverse": null,
     "electric_start": true,
@@ -1580,7 +1655,9 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "top_speed_mph": "Rotax E-Power is speed-capped by key: about 37 mph (60 km/h) with the guide key, 25 mph (40 km/h) with the standard key, per GearJunkie's Grand Touring Electric review (https://gearjunkie.com/motors/ski-doo-grand-touring-electric-snowmobile-review) Motoneiges.ca and The Autopian (https://theautopian.com/this-new-electric-ski-doo-snowmobile-seems-like-a-tour-operators-dream-but-a-massive-compromise-for-anyone-else); BRP's range figures assume 25 km/h; same Rotax E-Power drivetrain as the Grand Touring Electric, assumed to share its cap"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Adventure-Electric-SPEC-ENEMEA.pdf",
     "image": "img/lynx-adventure-electric.webp",
     "verified": "2026-12-01",
@@ -1605,6 +1682,7 @@
     "fuel_gal": null,
     "mpg": null,
     "range_mi": 19,
+    "top_speed_mph": 37,
     "seats": 2,
     "reverse": null,
     "electric_start": true,
@@ -1618,7 +1696,9 @@
       "EU"
     ],
     "model_year": 2027,
-    "estimated": {},
+    "estimated": {
+      "top_speed_mph": "Rotax E-Power is speed-capped by key: about 37 mph (60 km/h) with the guide key, 25 mph (40 km/h) with the standard key, per GearJunkie's Grand Touring Electric review (https://gearjunkie.com/motors/ski-doo-grand-touring-electric-snowmobile-review) Motoneiges.ca and The Autopian (https://theautopian.com/this-new-electric-ski-doo-snowmobile-seems-like-a-tour-operators-dream-but-a-massive-compromise-for-anyone-else); BRP's range figures assume 25 km/h; same Rotax E-Power drivetrain as the Grand Touring Electric, assumed to share its cap"
+    },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Adventure-Electric-SPEC-ENEMEA.pdf",
     "image": "img/lynx-adventure-electric.webp",
     "verified": "2026-12-01",
@@ -1643,6 +1723,7 @@
     "fuel_gal": 9.8,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 70,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1658,7 +1739,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.85 (utility gearing), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-49-Ranger-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-49-ranger-core.webp",
@@ -1684,6 +1766,7 @@
     "fuel_gal": 9.8,
     "mpg": 21,
     "range_mi": 205,
+    "top_speed_mph": 60,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1699,7 +1782,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 21 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 21 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 70 mph on a 137\" trail sled (60 hp; owners report 70–75 mph stock on GPS (https://www.dootalk.com/threads/85-mph-600-ace.1607813/); Snow Goer: 'enough to exceed 60 mph') × 0.85 (utility gearing), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-49-Ranger-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-49-ranger-core.webp",
@@ -1725,6 +1809,7 @@
     "fuel_gal": 9.8,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 80,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1740,7 +1825,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-49-Ranger-PRO-SPEC-ENEMEA.pdf",
     "image": "img/lynx-49-ranger-pro.webp",
@@ -1766,6 +1852,7 @@
     "fuel_gal": 9.8,
     "mpg": 12,
     "range_mi": 120,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1781,7 +1868,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.8 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.8 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-49-Ranger-PRO-SPEC-ENEMEA.pdf",
     "image": "img/lynx-49-ranger-pro.webp",
@@ -1807,6 +1895,7 @@
     "fuel_gal": 11.1,
     "mpg": 13.5,
     "range_mi": 150,
+    "top_speed_mph": 60,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1822,7 +1911,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-59-Ranger-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-59-ranger-core.webp",
@@ -1848,6 +1938,7 @@
     "fuel_gal": 11.1,
     "mpg": 19.5,
     "range_mi": 215,
+    "top_speed_mph": 50,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1863,7 +1954,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 19.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 19.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 70 mph on a 137\" trail sled (60 hp; owners report 70–75 mph stock on GPS (https://www.dootalk.com/threads/85-mph-600-ace.1607813/); Snow Goer: 'enough to exceed 60 mph') × 0.75 (utility, 20\"+ wide), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-59-Ranger-Core-SPEC-ENEMEA.pdf",
     "image": "img/lynx-59-ranger-core.webp",
@@ -1889,6 +1981,7 @@
     "fuel_gal": 11.1,
     "mpg": 19.5,
     "range_mi": 215,
+    "top_speed_mph": 50,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1904,7 +1997,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 19.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 19.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 70 mph on a 137\" trail sled (60 hp; owners report 70–75 mph stock on GPS (https://www.dootalk.com/threads/85-mph-600-ace.1607813/); Snow Goer: 'enough to exceed 60 mph') × 0.75 (utility, 20\"+ wide), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-59-Ranger-PRO-SPEC-ENEMEA.pdf",
     "image": "img/lynx-59-ranger-pro.webp",
@@ -1930,6 +2024,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 65,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1945,7 +2040,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-59-Ranger-Alpine-SPEC-ENEMEA.pdf",
     "image": "img/lynx-59-ranger-alpine.webp",
@@ -1971,6 +2067,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 65,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1986,7 +2083,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 23.6\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-69-Ranger-PRO-SPEC-ENEMEA.pdf",
     "image": "img/lynx-69-ranger-pro.webp",
@@ -2012,6 +2110,7 @@
     "fuel_gal": 11.1,
     "mpg": 14.5,
     "range_mi": 160,
+    "top_speed_mph": 75,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2027,7 +2126,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 23.6\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-69-Ranger-PRO-SPEC-ENEMEA.pdf",
     "image": "img/lynx-69-ranger-pro.webp",
@@ -2053,6 +2153,7 @@
     "fuel_gal": 11.1,
     "mpg": 13,
     "range_mi": 145,
+    "top_speed_mph": 85,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2068,7 +2169,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 23.6\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.75 (utility, 20\"+ wide), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-69-Ranger-PRO-SPEC-ENEMEA.pdf",
     "image": "img/lynx-69-ranger-pro.webp",
@@ -2094,6 +2196,7 @@
     "fuel_gal": 11.1,
     "mpg": 14.5,
     "range_mi": 160,
+    "top_speed_mph": 75,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2109,7 +2212,8 @@
     "model_year": 2027,
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 23.6\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-69-Ranger-Alpine-SPEC-ENEMEA.pdf",
     "image": "img/lynx-69-ranger-alpine.webp",
@@ -2135,6 +2239,7 @@
     "fuel_gal": 2.2,
     "mpg": 25,
     "range_mi": 55,
+    "top_speed_mph": 30,
     "seats": 1,
     "reverse": null,
     "electric_start": true,
@@ -2151,7 +2256,8 @@
     "estimated": {
       "hp": "Sibling model, same air-cooled 192 cc Rotax 4-stroke (70x50 mm): BRP lists 9 hp for the 2027 Ski-Doo MXZ 200 (https://ski-doo.brp.com/us/en/models/youth/mxz-200.html)",
       "mpg": "No published figure for any youth sled. Derived: about 0.4–0.5 gal/hr at a ~12 mph average.",
-      "range_mi": "Full tank (2.2 gal) × estimated 25 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (2.2 gal) × estimated 25 mpg, rounded to 5 mi",
+      "top_speed_mph": "Governed youth sled; no published figure. 200cc youth class: Arctic Cat ZR 200 30 mph out of the box (SuperTrax, via https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); Snowmobile.com expected 'upper 20s to low 30s' for the 200s (https://snowmobile.com/blog/2017/07/snowmobilings-new-200s.html). Governor is adult-adjustable"
     },
     "source_url": "https://www.brplynx.com/content/dam/global/emea/lynx/my27/specheets/en/LYNX-MY27-Rave-200-SPEC-ENEMEA.pdf",
     "image": "img/lynx-rave-200.webp",
