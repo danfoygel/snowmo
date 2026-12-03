@@ -52,6 +52,27 @@ pressure (psi) = (dry_weight_lb + fuel_gal × 6.1 + rider) × 0.70 ÷ (track_wid
 
 The absolute number is rough (perhaps ±25%), but every sled gets the same assumptions, so the ranking is what to read. This differs from the buyer's guide's "flotation index", which divides total weight by the full track length × width and so comes out several times lower.
 
+## Top speed
+
+Only governed youth sleds and a few electrics have a published top speed (Polaris's 30 mph youth governor, ENVO's 42 km/h Moonbike), so `top_speed_mph` is nearly always estimated, the same way as fuel economy:
+
+1. **Engine reference figure.** One top speed per engine for a stock 129–137" × ~1.25" trail sled on flat hardpack, rounded to 5 mph. Anchored on measured runs where they exist (Snow Goer's 1,000 ft NY Shoot-Out radar runs, Sled Magazine's 118 mph Patriot Boost test, owner GPS runs), then speedometer-based ranges (PowerSportsGuide; speedometers read 5–10% high), then horsepower class. Roughly: 60 hp ≈ 70 mph, 90 hp ≈ 85, 130 hp ≈ 95–100, 165 hp ≈ 110, 180 hp turbo ≈ 115–120.
+2. **Track factor.** Tall lugs and long tracks add drag and are often geared lower; utility sleds are geared for pulling. Take the lowest that applies:
+
+| Track | Factor |
+|---|---|
+| Up to 137" with lugs under 1.5" | 1.00 |
+| 146"+ or 1.5–2" lugs | 0.97 |
+| 2–2.5" lugs | 0.92 |
+| 2.5"+ lugs | 0.85 |
+| 163"+ with 2.5"+ lugs | 0.80 |
+| Utility, under 20" wide | 0.85 |
+| Utility, 20"+ wide | 0.75 |
+
+`top_speed_mph` is the engine figure × the factor, rounded to 5. The `estimated` entry gives the engine figure, its source and the factor. Youth sleds use their governor setting (adult-adjustable), BRP's Rotax E-Power sleds their guide-key cap (37 mph; the standard key limits them to 25 mph), and Taiga the earlier Nomad's quoted 120 km/h, scaled for the lower-powered Pro.
+
+This is for comparing sleds, not a promise: elevation, snow, temperature, rider weight, clutching and studs all move it 10 mph or more, and on a trail you rarely use it.
+
 ## Photos
 
 Each model has one studio photo in `models/img/`, taken from the manufacturer's own site: a front three-quarter view on a transparent background (Ski-Doo and Lynx "34F" studio shots, Polaris vehicle-card renders, Arctic Cat "3-4" shots, Taiga's 315° render). Every file is normalized to the same 640×400 transparent WebP: trimmed to the sled, scaled to fit with a 16 px margin, centered, and standing on a common ground line. Where a brand doesn't publish a three-quarter view the closest studio angle is used (Arctic Cat ZR 200 and ENVO Moonbike: side profile). Arctic Cat's three-quarter shots face front-left while the other brands face front-right; they are left as published rather than mirrored, so decals read correctly. `models/img/sources.json` records the official URL each file came from.
@@ -78,6 +99,7 @@ Each model has one studio photo in `models/img/`, taken from the manufacturer's 
 | `fuel_gal` | number or null | yes | US gallons. Convert litres (÷ 3.785) and round to 0.1. |
 | `mpg` | number or null | yes | US miles per gallon on groomed trail at a moderate pace, one rider (see "Fuel economy and range"). Brands rarely publish it, so it's nearly always estimated. Null for electric. |
 | `range_mi` | integer or null | yes | Miles on a full tank or charge. Gas: `fuel_gal × mpg` rounded to the nearest 5, and listed in `estimated` whenever `mpg` is. Electric: the brand's quoted range converted to miles (km ÷ 1.609, rounded to the nearest mile); null if not published. |
+| `top_speed_mph` | integer or null | yes | Top speed in mph, stock, on flat hardpack (see "Top speed"). Rarely published, so nearly always estimated. Governed youth sleds: the factory governor setting. Key-limited electrics: the highest key. |
 | `seats` | integer | yes | `1` or `2`. |
 | `reverse` | string or null | yes | `electronic`, `mechanical`, `none`, or null if unknown. Standard equipment only. |
 | `electric_start` | boolean or null | yes | Standard equipment only (`false` if optional). |
@@ -93,4 +115,4 @@ Each model has one studio photo in `models/img/`, taken from the manufacturer's 
 | `image` | string or null | yes | Studio photo of this model, relative to `models/`: `img/<brand>-<model>.webp`. All rows of the same model share one image. See "Photos" below. |
 | `verified` | string | yes | Date checked, `YYYY-MM-DD`. |
 | `notes` | string or null | yes | Anything a buyer should know that doesn't fit a field. Keep it short. |
-| `estimated` | object | yes | Which values are estimates rather than manufacturer figures. Keys are field names, values say where the estimate came from, e.g. `{"hp": "SnowGoer dyno test, Oct 2026: https://…", "dry_weight_lb": "2026 official spec (unchanged chassis)"}`. Use `{}` when everything is official. Estimable fields: `hp`, `dry_weight_lb`, `displacement_cc`, `track_width_in`, `lug_height_in`, `ski_stance_in`, `fuel_gal`, `mpg`, `range_mi`. Never estimate prices. |
+| `estimated` | object | yes | Which values are estimates rather than manufacturer figures. Keys are field names, values say where the estimate came from, e.g. `{"hp": "SnowGoer dyno test, Oct 2026: https://…", "dry_weight_lb": "2026 official spec (unchanged chassis)"}`. Use `{}` when everything is official. Estimable fields: `hp`, `dry_weight_lb`, `displacement_cc`, `track_width_in`, `lug_height_in`, `ski_stance_in`, `fuel_gal`, `mpg`, `range_mi`, `top_speed_mph`. Never estimate prices. |
