@@ -52,6 +52,22 @@ pressure (psi) = (dry_weight_lb + fuel_gal × 6.1 + rider) × 0.70 ÷ (track_wid
 
 The absolute number is rough (perhaps ±25%), but every sled gets the same assumptions, so the ranking is what to read. This differs from the buyer's guide's "flotation index", which divides total weight by the full track length × width and so comes out several times lower.
 
+## Deep-snow index
+
+Nobody can honestly publish a "maximum fresh snow depth" for a sled. In bottomless powder a stopped sled always sinks; a moving one stays on top by planing, so speed, snow density and the rider matter as much as the machine, and what decides high-centering (belly clearance) isn't in the data. Instead the page computes a relative 0–100 deep-snow index from three things the catalog has, each scaled between fixed anchors and clamped to 0–1:
+
+| Part | Weight | 0 at | 1 at |
+|---|---|---|---|
+| Flotation: ground pressure (above), with the viewer's rider | 30% | 1.0 psi | 0.5 psi |
+| Grip: `lug_height_in` | 40% | 0.75" | 3" |
+| Power to stay on top: `hp` per 100 lb of dry weight, full fuel and rider | 30% | 5 | 25 |
+
+`index = round(100 × Σ weight × part)`. Like ground pressure it isn't stored, is always shown as an estimate, and follows the rider weight. It is null when a sled has no lug height, horsepower or dry weight.
+
+Bands: **75+ bottomless powder**, **55–74 deep powder**, **40–54 light powder**, **below 40 packed trail**.
+
+Ground pressure alone doesn't rank deep-snow ability: 20–24" utility tracks float as well as mountain sleds but lack the lugs and power, so lug height carries the most weight. The weights and anchors are judgment, like the mpg track factors. They were checked against the brands' own segments, which are not an input: with a 200 lb rider every mountain sled scores 43–96 (median 87), crossovers 33–76 (53), utility 28–73 (46), trail 20–52 (43), touring 7–40 (30) and youth sleds under 10. The low mountain scores are the learner sleds (Summit Neo, M 400); the high crossover and utility scores are the deep-snow ones (Backcountry, Brutal RE, Expedition Xtreme, 49 Ranger Pro). Read it as a ranking, not a promise.
+
 ## Photos
 
 Each model has one studio photo in `models/img/`, taken from the manufacturer's own site: a front three-quarter view on a transparent background (Ski-Doo and Lynx "34F" studio shots, Polaris vehicle-card renders, Arctic Cat "3-4" shots, Taiga's 315° render). Every file is normalized to the same 640×400 transparent WebP: trimmed to the sled, scaled to fit with a 16 px margin, centered, and standing on a common ground line. Where a brand doesn't publish a three-quarter view the closest studio angle is used (Arctic Cat ZR 200 and ENVO Moonbike: side profile). Arctic Cat's three-quarter shots face front-left while the other brands face front-right; they are left as published rather than mirrored, so decals read correctly. `models/img/sources.json` records the official URL each file came from.
