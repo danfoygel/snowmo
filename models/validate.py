@@ -40,6 +40,7 @@ FIELDS = {
     "fuel_gal": (NUM, True),
     "mpg": (NUM, True),
     "range_mi": (int, True),
+    "top_speed_mph": (int, True),
     "seats": (int, False),
     "reverse": (str, True),
     "electric_start": (bool, True),
@@ -59,7 +60,7 @@ FIELDS = {
 }
 
 # fields that may carry an estimate (see SCHEMA.md); prices are never estimated
-ESTIMABLE = {"hp", "dry_weight_lb", "displacement_cc", "track_length_in", "track_width_in", "lug_height_in", "ski_stance_in", "fuel_gal", "mpg", "range_mi"}
+ESTIMABLE = {"hp", "dry_weight_lb", "displacement_cc", "track_length_in", "track_width_in", "lug_height_in", "ski_stance_in", "fuel_gal", "mpg", "range_mi", "top_speed_mph"}
 
 # field: (min, max) sanity ranges; outside is an error
 RANGES = {
@@ -73,6 +74,7 @@ RANGES = {
     "fuel_gal": (0.3, 15),
     "mpg": (5, 60),
     "range_mi": (5, 400),
+    "top_speed_mph": (5, 150),
     "msrp_usd": (2500, 40000),
     "msrp_cad": (3000, 50000),
     "msrp_eur": (3000, 50000),
@@ -156,6 +158,8 @@ def check_row(row, where, errors, warnings):
             warnings.append(f"{where}: displacement_cc is null for a combustion engine")
         if g("mpg") is None:
             warnings.append(f"{where}: mpg is null for a combustion engine")
+    if g("top_speed_mph") is None:
+        warnings.append(f"{where}: top_speed_mph is null")
         fuel, mpg, rng = g("fuel_gal"), g("mpg"), g("range_mi")
         if all(isinstance(v, NUM) and not isinstance(v, bool) for v in (fuel, mpg)):
             want = 5 * round(fuel * mpg / 5)

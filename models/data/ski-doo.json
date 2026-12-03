@@ -18,6 +18,7 @@
     "fuel_gal": 9.5,
     "mpg": 18,
     "range_mi": 170,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -38,7 +39,8 @@
     "notes": "Spring pre-order only. 20th Anniversary Circuit Yellow only. Manual start. RipSaw II 2-ply track. 10.25\" touchscreen optional.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
-      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -60,6 +62,7 @@
     "fuel_gal": 9.5,
     "mpg": 13,
     "range_mi": 125,
+    "top_speed_mph": 120,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -80,7 +83,8 @@
     "notes": "Spring pre-order only. Price is Black; 20th Anniversary yellow +$400 US. SHOT battery-less electric start. Ice Ripper XT 1.5 in. track optional.",
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/.",
-      "range_mi": "Full tank (9.5 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -102,6 +106,7 @@
     "fuel_gal": 9.5,
     "mpg": 18,
     "range_mi": 170,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -122,7 +127,8 @@
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper XT and Smart-Shox optional. 10.25\" touchscreen optional.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
-      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -144,6 +150,7 @@
     "fuel_gal": 9.5,
     "mpg": 18,
     "range_mi": 170,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -164,7 +171,8 @@
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper XT and Smart-Shox optional. 10.25\" touchscreen optional.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
-      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -186,6 +194,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -206,7 +215,8 @@
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper XT and Smart-Shox optional. 10.25\" touchscreen optional.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -228,6 +238,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -248,7 +259,8 @@
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper XT and Smart-Shox optional. 10.25\" touchscreen optional.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -270,6 +282,7 @@
     "fuel_gal": 9.5,
     "mpg": 18,
     "range_mi": 170,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -290,7 +303,8 @@
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper options available. 10.25\" touchscreen optional.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
-      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -312,6 +326,7 @@
     "fuel_gal": 9.5,
     "mpg": 18,
     "range_mi": 170,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -332,7 +347,8 @@
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper options available. 10.25\" touchscreen optional.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
-      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -354,6 +370,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -374,7 +391,8 @@
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper options available. 10.25\" touchscreen optional.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -396,6 +414,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -416,7 +435,8 @@
     "notes": "Spring pre-order only. RipSaw track; Ice Ripper options available. 10.25\" touchscreen optional.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -438,6 +458,7 @@
     "fuel_gal": 9.5,
     "mpg": 18,
     "range_mi": 170,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -458,7 +479,8 @@
     "notes": "Studded track: Ice Ripper XT (129) / Silent Ice Ripper (137).",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
-      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -480,6 +502,7 @@
     "fuel_gal": 9.5,
     "mpg": 18,
     "range_mi": 170,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -500,7 +523,8 @@
     "notes": "Studded track: Ice Ripper XT (129) / Silent Ice Ripper (137).",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
-      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -522,6 +546,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -542,7 +567,8 @@
     "notes": "Studded track: Ice Ripper XT (129) / Silent Ice Ripper (137).",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -564,6 +590,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -584,7 +611,8 @@
     "notes": "Studded track: Ice Ripper XT (129) / Silent Ice Ripper (137).",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -606,6 +634,7 @@
     "fuel_gal": 9.5,
     "mpg": 18,
     "range_mi": 170,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -626,7 +655,8 @@
     "notes": "Price is Black; Arctic Desert +$300 US.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
-      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -648,6 +678,7 @@
     "fuel_gal": 9.5,
     "mpg": 18,
     "range_mi": 170,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -668,7 +699,8 @@
     "notes": "Price is Black; Arctic Desert +$300 US.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
-      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -690,6 +722,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -710,7 +743,8 @@
     "notes": "Price is Black; Arctic Desert +$300 US.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -732,6 +766,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -752,7 +787,8 @@
     "notes": "Price is Black; Arctic Desert +$300 US.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -774,6 +810,7 @@
     "fuel_gal": 9.5,
     "mpg": 16,
     "range_mi": 150,
+    "top_speed_mph": 80,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -794,7 +831,8 @@
     "notes": null,
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg).",
-      "range_mi": "Full tank (9.5 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -816,6 +854,7 @@
     "fuel_gal": 9.5,
     "mpg": 16,
     "range_mi": 150,
+    "top_speed_mph": 80,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -836,7 +875,8 @@
     "notes": null,
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg).",
-      "range_mi": "Full tank (9.5 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -858,6 +898,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -878,7 +919,8 @@
     "notes": "Spring pre-order only. Electro-mechanical (push-button) reverse. Price is Black; 20th Anniversary yellow +$400 US. Ice Ripper XT, Smart-Shox and 10.25\" touchscreen optional.",
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test.",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -900,6 +942,7 @@
     "fuel_gal": 9.5,
     "mpg": 17,
     "range_mi": 160,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -920,7 +963,8 @@
     "notes": "Spring pre-order only. Electro-mechanical (push-button) reverse. Price is Black; Orange Crush +$300 US. 10.25\" touchscreen optional.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO).",
-      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -942,6 +986,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -962,7 +1007,8 @@
     "notes": "Spring pre-order only. Electro-mechanical (push-button) reverse. Price is Black; Orange Crush +$300 US. 10.25\" touchscreen optional.",
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test.",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -984,6 +1030,7 @@
     "fuel_gal": 9.5,
     "mpg": 18,
     "range_mi": 170,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1004,7 +1051,8 @@
     "notes": "Ice Ripper XT studded track; ACS air rear shock.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R).",
-      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 18 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -1026,6 +1074,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1046,7 +1095,8 @@
     "notes": "Ice Ripper XT studded track; ACS air rear shock.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg).",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -1068,6 +1118,7 @@
     "fuel_gal": 9.5,
     "mpg": 19,
     "range_mi": 180,
+    "top_speed_mph": 85,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1088,7 +1139,8 @@
     "notes": "Electro-mechanical (push-button) reverse. Ice Ripper XT studded track; ACS air rear shock.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO).",
-      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -1110,6 +1162,7 @@
     "fuel_gal": 9.5,
     "mpg": 17,
     "range_mi": 160,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1130,7 +1183,8 @@
     "notes": "Electro-mechanical (push-button) reverse. Ice Ripper XT studded track; ACS air rear shock.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO).",
-      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -1152,6 +1206,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1172,7 +1227,8 @@
     "notes": "Electro-mechanical (push-button) reverse. Ice Ripper XT studded track; ACS air rear shock.",
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test.",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -1194,6 +1250,7 @@
     "fuel_gal": 9.5,
     "mpg": 19,
     "range_mi": 180,
+    "top_speed_mph": 85,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1214,7 +1271,8 @@
     "notes": "Price is Black; Arctic Desert +$300 US.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO).",
-      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -1236,6 +1294,7 @@
     "fuel_gal": 9.5,
     "mpg": 17,
     "range_mi": 160,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1256,7 +1315,8 @@
     "notes": "Price is Black; Arctic Desert +$300 US.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO).",
-      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -1278,6 +1338,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1298,7 +1359,8 @@
     "notes": "Electro-mechanical (push-button) reverse. Price is Black; Arctic Desert +$300 US.",
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test.",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -1320,6 +1382,7 @@
     "fuel_gal": 9.5,
     "mpg": 23,
     "range_mi": 220,
+    "top_speed_mph": 70,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -1340,7 +1403,8 @@
     "notes": null,
     "estimated": {
       "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html.",
-      "range_mi": "Full tank (9.5 gal) × estimated 23 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 23 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 70 mph on a 137\" trail sled (60 hp; owners report 70–75 mph stock on GPS (https://www.dootalk.com/threads/85-mph-600-ace.1607813/); Snow Goer: 'enough to exceed 60 mph') × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -1362,6 +1426,7 @@
     "fuel_gal": 9.5,
     "mpg": 14,
     "range_mi": 135,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1382,7 +1447,8 @@
     "notes": "Spring pre-order only. 10.25\" touchscreen optional. Dry weight published per engine/length, not per ski stance. Price is Black; 20th Anniversary yellow +$400 US.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     }
   },
   {
@@ -1404,6 +1470,7 @@
     "fuel_gal": 9.5,
     "mpg": 14,
     "range_mi": 135,
+    "top_speed_mph": 105,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1424,7 +1491,8 @@
     "notes": "Spring pre-order only. 10.25\" touchscreen optional. Dry weight published per engine/length, not per ski stance. Price is Black; 20th Anniversary yellow +$400 US.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -1446,6 +1514,7 @@
     "fuel_gal": 9.5,
     "mpg": 14,
     "range_mi": 135,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1466,7 +1535,8 @@
     "notes": "Spring pre-order only. 154 in. requires the 10.25 in. touchscreen. PowderMax II 2.5 in. lug optional. Dry weight published per engine/length, not per ski stance. Price is Black; 20th Anniversary yellow +$400 US.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     }
   },
   {
@@ -1488,6 +1558,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1508,7 +1579,8 @@
     "notes": "Spring pre-order only. SHOT battery-less electric start. Dry weight published per engine/length, not per ski stance. Price is Black; 20th Anniversary yellow +$400 US.",
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.92 (2–2.5\" lugs), rounded to 5"
     }
   },
   {
@@ -1530,6 +1602,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 115,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1550,7 +1623,8 @@
     "notes": "Spring pre-order only. SHOT battery-less electric start. Dry weight published per engine/length, not per ski stance. Price is Black; 20th Anniversary yellow +$400 US.",
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -1572,6 +1646,7 @@
     "fuel_gal": 9.5,
     "mpg": 14,
     "range_mi": 135,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1592,7 +1667,8 @@
     "notes": "Spring pre-order only. Price is Black; Orange Crush +$300 US. 10.25\" touchscreen optional. Dry weight published per engine/length, not per ski stance.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     }
   },
   {
@@ -1614,6 +1690,7 @@
     "fuel_gal": 9.5,
     "mpg": 14,
     "range_mi": 135,
+    "top_speed_mph": 105,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1634,7 +1711,8 @@
     "notes": "Spring pre-order only. Price is Black; Orange Crush +$300 US. 10.25\" touchscreen optional. Dry weight published per engine/length, not per ski stance.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -1656,6 +1734,7 @@
     "fuel_gal": 9.5,
     "mpg": 16.5,
     "range_mi": 155,
+    "top_speed_mph": 85,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1676,7 +1755,8 @@
     "notes": "Price is Black; Arctic Desert +$300 US. Dry weight published per engine/length, not per ski stance.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 16.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 16.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     }
   },
   {
@@ -1698,6 +1778,7 @@
     "fuel_gal": 9.5,
     "mpg": 16.5,
     "range_mi": 155,
+    "top_speed_mph": 90,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1718,7 +1799,8 @@
     "notes": "Price is Black; Arctic Desert +$300 US. Dry weight published per engine/length, not per ski stance.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 16.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 16.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -1740,6 +1822,7 @@
     "fuel_gal": 9.5,
     "mpg": 14,
     "range_mi": 135,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1760,7 +1843,8 @@
     "notes": "Price is Black; Arctic Desert +$300 US. Dry weight published per engine/length, not per ski stance.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     }
   },
   {
@@ -1782,6 +1866,7 @@
     "fuel_gal": 9.5,
     "mpg": 14,
     "range_mi": 135,
+    "top_speed_mph": 105,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1802,7 +1887,8 @@
     "notes": "Price is Black; Arctic Desert +$300 US. Dry weight published per engine/length, not per ski stance.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -1824,6 +1910,7 @@
     "fuel_gal": 9.5,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 75,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1844,7 +1931,8 @@
     "notes": "Dry weight published per engine/length, not per ski stance.",
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     }
   },
   {
@@ -1866,6 +1954,7 @@
     "fuel_gal": 9.5,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 80,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -1886,7 +1975,8 @@
     "notes": "Dry weight published per engine/length, not per ski stance.",
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -1908,6 +1998,7 @@
     "fuel_gal": 9.5,
     "mpg": 19,
     "range_mi": 180,
+    "top_speed_mph": 85,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -1928,7 +2019,8 @@
     "notes": "Electro-mechanical (push-button) reverse. Silent Ice Ripper studded track; ACS air rear suspension.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO).",
-      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -1950,6 +2042,7 @@
     "fuel_gal": 9.5,
     "mpg": 17,
     "range_mi": 160,
+    "top_speed_mph": 100,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -1970,7 +2063,8 @@
     "notes": "Electro-mechanical (push-button) reverse. Silent Ice Ripper studded track; ACS air rear suspension.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO).",
-      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -1992,6 +2086,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 115,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -2012,7 +2107,8 @@
     "notes": "Electro-mechanical (push-button) reverse. Silent Ice Ripper studded track; ACS air rear suspension.",
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test.",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -2034,6 +2130,7 @@
     "fuel_gal": 9.5,
     "mpg": 19,
     "range_mi": 180,
+    "top_speed_mph": 85,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -2054,7 +2151,8 @@
     "notes": "Electro-mechanical (push-button) reverse. ACS air rear suspension. Track: spec sheet says Silent Ice Ripper, configurator says Silent RipSaw.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO).",
-      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -2076,6 +2174,7 @@
     "fuel_gal": 9.5,
     "mpg": 17,
     "range_mi": 160,
+    "top_speed_mph": 100,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -2096,7 +2195,8 @@
     "notes": "Electro-mechanical (push-button) reverse. ACS air rear suspension. Track: spec sheet says Silent Ice Ripper, configurator says Silent RipSaw.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO).",
-      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 17 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -2118,6 +2218,7 @@
     "fuel_gal": 9.5,
     "mpg": 15,
     "range_mi": 140,
+    "top_speed_mph": 115,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -2138,7 +2239,8 @@
     "notes": "Electro-mechanical (push-button) reverse. ACS air rear suspension. Track: spec sheet says Silent Ice Ripper, configurator says Silent RipSaw.",
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test.",
-      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 15 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -2160,6 +2262,7 @@
     "fuel_gal": 9.5,
     "mpg": 23,
     "range_mi": 220,
+    "top_speed_mph": 70,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2180,7 +2283,8 @@
     "notes": "Silent RipSaw track.",
     "estimated": {
       "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html.",
-      "range_mi": "Full tank (9.5 gal) × estimated 23 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 23 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 70 mph on a 137\" trail sled (60 hp; owners report 70–75 mph stock on GPS (https://www.dootalk.com/threads/85-mph-600-ace.1607813/); Snow Goer: 'enough to exceed 60 mph') × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -2202,6 +2306,7 @@
     "fuel_gal": 9.5,
     "mpg": 19,
     "range_mi": 180,
+    "top_speed_mph": 85,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2222,7 +2327,8 @@
     "notes": "Silent RipSaw track.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO).",
-      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 19 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -2244,6 +2350,7 @@
     "fuel_gal": null,
     "mpg": null,
     "range_mi": 31,
+    "top_speed_mph": 37,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -2263,7 +2370,8 @@
     "verified": "2026-12-01",
     "notes": "Built for guided-tour/commercial use. Power output not published. Range up to 50 km at a 25 km/h max speed (BRP).",
     "estimated": {
-      "hp": "Same Rotax E-POWER powertrain as the Lynx Adventure Electric, which BRP rates at 35 kW (47 hp) on its Lynx Rotax engines page; Ski-Doo doesn't publish a figure"
+      "hp": "Same Rotax E-POWER powertrain as the Lynx Adventure Electric, which BRP rates at 35 kW (47 hp) on its Lynx Rotax engines page; Ski-Doo doesn't publish a figure",
+      "top_speed_mph": "Rotax E-Power is speed-capped by key: about 37 mph (60 km/h) with the guide key, 25 mph (40 km/h) with the standard key, per GearJunkie's Grand Touring Electric review (https://gearjunkie.com/motors/ski-doo-grand-touring-electric-snowmobile-review) Motoneiges.ca and The Autopian (https://theautopian.com/this-new-electric-ski-doo-snowmobile-seems-like-a-tour-operators-dream-but-a-massive-compromise-for-anyone-else); BRP's range figures assume 25 km/h"
     }
   },
   {
@@ -2285,6 +2393,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2305,7 +2414,8 @@
     "notes": "Sea-level calibration, PowderMax Light 2.5 track. E-TEC SHOT push-button starter.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2327,6 +2437,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2348,7 +2459,8 @@
     "notes": "High-altitude calibration, PowderMax X-Light 3.0 track. E-TEC SHOT push-button starter. EUR is the Summit Expert package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2370,6 +2482,7 @@
     "fuel_gal": 9.5,
     "mpg": 10.5,
     "range_mi": 100,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2391,7 +2504,8 @@
     "notes": "High-altitude calibration, PowderMax X-Light 3.0 track. E-TEC SHOT push-button starter. EUR is the Summit Expert package from-price on BRP's Finnish site; EU-spec equipment may differ. 180 hp is BRP's rating up to 8,000 ft.",
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2413,6 +2527,7 @@
     "fuel_gal": 9.5,
     "mpg": 9,
     "range_mi": 85,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2434,7 +2549,8 @@
     "notes": "High-altitude calibration, PowderMax X-Light 3.0 track. E-TEC SHOT push-button starter. EUR is the Summit Expert package from-price on BRP's Finnish site; EU-spec equipment may differ. 180 hp is BRP's rating up to 8,000 ft.",
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 9 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 9 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.80 (163\"+ with 2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2456,6 +2572,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": false,
@@ -2477,7 +2594,8 @@
     "notes": "High-altitude calibration, PowderMax Ultra-Light 3.0 FlexEdge track. Manual start standard; E-TEC SHOT starter optional (+$600 US). Ski stance adjustable. EUR is the Summit X package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2499,6 +2617,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2519,7 +2638,8 @@
     "notes": "Sea-level calibration, PowderMax Light 2.5 FlexEdge track; offered with E-TEC SHOT starter. Ski stance adjustable.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2541,6 +2661,7 @@
     "fuel_gal": 9.5,
     "mpg": 10.5,
     "range_mi": 100,
+    "top_speed_mph": 90,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2561,7 +2682,8 @@
     "notes": "High-altitude calibration, PowderMax X-Light 3.0 FlexEdge track; E-TEC SHOT starter. Ski stance adjustable.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.80 (163\"+ with 2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2583,6 +2705,7 @@
     "fuel_gal": 9.5,
     "mpg": 10.5,
     "range_mi": 100,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2604,7 +2727,8 @@
     "notes": "PowderMax Ultra-Light 3.0 FlexEdge track; E-TEC SHOT starter. Ski stance adjustable. EUR is the Summit X package from-price on BRP's Finnish site; EU-spec equipment may differ. 180 hp is BRP's rating up to 8,000 ft.",
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2626,6 +2750,7 @@
     "fuel_gal": 9.5,
     "mpg": 9,
     "range_mi": 85,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2646,7 +2771,8 @@
     "notes": "PowderMax X-Light 3.0 FlexEdge track; E-TEC SHOT starter. Ski stance adjustable. 180 hp is BRP's rating up to 8,000 ft.",
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 9 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 9 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.80 (163\"+ with 2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2668,6 +2794,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2688,7 +2815,8 @@
     "notes": "PowderMax Light 2.5 track; E-TEC SHOT starter; ski stance adjustable. Spec sheet gives one 154 in. dry weight for both lug options.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2710,6 +2838,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2730,7 +2859,8 @@
     "notes": "PowderMax X-Light 3.0 track; E-TEC SHOT starter; ski stance adjustable. Spec sheet gives one 154 in. dry weight for both lug options.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2752,6 +2882,7 @@
     "fuel_gal": 9.5,
     "mpg": 10.5,
     "range_mi": 100,
+    "top_speed_mph": 90,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2772,7 +2903,8 @@
     "notes": "PowderMax X-Light 3.0 track; E-TEC SHOT starter; ski stance adjustable.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.80 (163\"+ with 2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2794,6 +2926,7 @@
     "fuel_gal": 9.5,
     "mpg": 10.5,
     "range_mi": 100,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2814,7 +2947,8 @@
     "notes": "PowderMax X-Light 3.0 track; E-TEC SHOT starter; ski stance adjustable. 180 hp is BRP's rating up to 8,000 ft.",
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2836,6 +2970,7 @@
     "fuel_gal": 9.5,
     "mpg": 9,
     "range_mi": 85,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2856,7 +2991,8 @@
     "notes": "PowderMax X-Light 3.0 track; E-TEC SHOT starter; ski stance adjustable. 180 hp is BRP's rating up to 8,000 ft.",
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 9 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 9 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.80 (163\"+ with 2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2878,6 +3014,7 @@
     "fuel_gal": 9.5,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 80,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2900,7 +3037,8 @@
     "estimated": {
       "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)",
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2922,6 +3060,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2944,7 +3083,8 @@
     "estimated": {
       "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)",
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -2966,6 +3106,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -2987,7 +3128,8 @@
     "estimated": {
       "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)",
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -3009,6 +3151,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3030,7 +3173,8 @@
     "estimated": {
       "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)",
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -3052,6 +3196,7 @@
     "fuel_gal": 9.5,
     "mpg": 10.5,
     "range_mi": 100,
+    "top_speed_mph": 90,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3073,7 +3218,8 @@
     "estimated": {
       "ski_stance_in": "BRP 2027 spec sheet (34 in., adjustable); conflicts with BRP Build & Price, which shows 36 in. (adjustable)",
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.70 for 163\"+ track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.80 (163\"+ with 2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -3095,6 +3241,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3115,7 +3262,8 @@
     "notes": "Hill Climb Edition. PowderMax X-Light 3.0 full-rod track; E-TEC SHOT starter; ski stance adjustable.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -3137,6 +3285,7 @@
     "fuel_gal": 9.5,
     "mpg": 10.5,
     "range_mi": 100,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3157,7 +3306,8 @@
     "notes": "Hill Climb Edition. PowderMax X-Light 3.0 full-rod track; E-TEC SHOT starter; ski stance adjustable. 180 hp is BRP's rating up to 8,000 ft.",
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -3179,6 +3329,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3200,7 +3351,8 @@
     "notes": "Sea-level calibration, PowderMax 2.5 track. E-TEC SHOT starter; ski stance adjustable. EUR is the Freeride package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -3222,6 +3374,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3242,7 +3395,8 @@
     "notes": "High-altitude calibration, PowderMax X-Light 3.0 track. E-TEC SHOT starter; ski stance adjustable.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -3264,6 +3418,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3284,7 +3439,8 @@
     "notes": "Sea-level calibration, PowderMax 2.5 track. E-TEC SHOT starter; ski stance adjustable. Spec sheet gives a single 154 in. dry weight for both lug options.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -3306,6 +3462,7 @@
     "fuel_gal": 9.5,
     "mpg": 12,
     "range_mi": 115,
+    "top_speed_mph": 95,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3327,7 +3484,8 @@
     "notes": "High-altitude calibration, PowderMax X-Light 3.0 track. E-TEC SHOT starter; ski stance adjustable. Spec sheet gives a single 154 in. dry weight for both lug options. EUR is the Freeride package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 12 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -3349,6 +3507,7 @@
     "fuel_gal": 9.5,
     "mpg": 10.5,
     "range_mi": 100,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3370,7 +3529,8 @@
     "notes": "PowderMax X-Light 3.0 track. E-TEC SHOT starter; ski stance adjustable. EUR is the Freeride package from-price on BRP's Finnish site; EU-spec equipment may differ. 180 hp is BRP's rating up to 8,000 ft.",
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -3392,6 +3552,7 @@
     "fuel_gal": 9.5,
     "mpg": 10.5,
     "range_mi": 100,
+    "top_speed_mph": 100,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3413,7 +3574,8 @@
     "notes": "PowderMax X-Light 3.0 track. E-TEC SHOT starter; ski stance adjustable. EUR is the Freeride package from-price on BRP's Finnish site; EU-spec equipment may differ. 180 hp is BRP's rating up to 8,000 ft.",
     "estimated": {
       "mpg": "No measured figure published. Derived: 850 E-TEC trail figure less ~15%, consistent with Snow Goer's 2025 ride where a Backcountry 850 Turbo R used noticeably more fuel than an MXZ 850: http://snowgoer.com/news/first-ride-of-the-new-season-on-two-2025-ski-doo-snowmobiles/32963/. Trail figure 13 mpg × 0.80 for 146–155\" track with 2.5\"+ lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 10.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 120 mph on a 137\" trail sled (180 hp turbo 2-stroke, same class as the Patriot Boost (118 mph on a 146 in Sled Magazine's test, SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/)); SnowTrax video claims 128 mph for an MXZ Turbo R) × 0.85 (2.5\"+ lugs), rounded to 5"
     }
   },
   {
@@ -3435,6 +3597,7 @@
     "fuel_gal": 9.5,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 80,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3456,7 +3619,8 @@
     "notes": "Mid-sized/entry deep-snow sled. Hurricane FlexEdge track; ski stance adjustable. EUR is the Summit Neo+ package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -3478,6 +3642,7 @@
     "fuel_gal": 9.5,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 65,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3498,7 +3663,8 @@
     "notes": "Mid-sized/entry deep-snow sled with 55 hp detuned engine. Cobra FlexEdge track; ski stance adjustable.",
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 65 mph on a 137\" trail sled (55 hp derate of the 600 EFI; derived from the 85 hp version and the 60 hp 600 ACE) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -3520,6 +3686,7 @@
     "fuel_gal": 9.5,
     "mpg": 16,
     "range_mi": 150,
+    "top_speed_mph": 65,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3541,7 +3708,8 @@
     "notes": "Mid-sized/entry trail sled with 55 hp detuned engine. RipSaw track; ski stance adjustable. EUR is the MXZ Neo+ package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg).",
-      "range_mi": "Full tank (9.5 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 65 mph on a 137\" trail sled (55 hp derate of the 600 EFI; derived from the 85 hp version and the 60 hp 600 ACE) × 1.00 (trail track), rounded to 5"
     }
   },
   {
@@ -3563,6 +3731,7 @@
     "fuel_gal": 2.2,
     "mpg": 25,
     "range_mi": 55,
+    "top_speed_mph": 30,
     "seats": 1,
     "reverse": null,
     "electric_start": true,
@@ -3584,7 +3753,8 @@
     "notes": "Youth sled, air-cooled 192 cc 4-stroke, CVT. Cobra track; adjustable ski stance; safety tether. Reverse not listed in specs. EUR is the MXZ 200 package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "No published figure for any youth sled. Derived: about 0.4–0.5 gal/hr at a ~12 mph average.",
-      "range_mi": "Full tank (2.2 gal) × estimated 25 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (2.2 gal) × estimated 25 mpg, rounded to 5 mi",
+      "top_speed_mph": "Governed youth sled; no published figure. 200cc youth class: Arctic Cat ZR 200 30 mph out of the box (SuperTrax, via https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); Snowmobile.com expected 'upper 20s to low 30s' for the 200s (https://snowmobile.com/blog/2017/07/snowmobilings-new-200s.html). Governor is adult-adjustable"
     }
   },
   {
@@ -3606,6 +3776,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 80,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3626,7 +3797,8 @@
     "notes": "Crosscut 1.5 track (Ice Crosscut 1.5 studded track also offered). 2-up WideTrack seat; electro-mechanical reverse; ski stance adjustable.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -3648,6 +3820,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 80,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3668,7 +3841,8 @@
     "notes": "Silent Cobra WT 1.8 track. 2-up WideTrack seat; electro-mechanical reverse; ski stance adjustable.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -3690,6 +3864,7 @@
     "fuel_gal": 11.1,
     "mpg": 14.5,
     "range_mi": 160,
+    "top_speed_mph": 95,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3710,7 +3885,8 @@
     "notes": "Crosscut 1.5 track (Ice Crosscut 1.5 studded track also offered). 2-up WideTrack seat; electro-mechanical reverse; ski stance adjustable.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -3732,6 +3908,7 @@
     "fuel_gal": 11.1,
     "mpg": 14.5,
     "range_mi": 160,
+    "top_speed_mph": 95,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3752,7 +3929,8 @@
     "notes": "Silent Cobra WT 1.8 track. 2-up WideTrack seat; electro-mechanical reverse; ski stance adjustable.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -3774,6 +3952,7 @@
     "fuel_gal": 11.1,
     "mpg": 13,
     "range_mi": 145,
+    "top_speed_mph": 110,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3795,7 +3974,8 @@
     "notes": "Crosscut 1.5 track (Ice Crosscut 1.5 studded track also offered). 2-up WideTrack seat; electro-mechanical reverse; ski stance adjustable. EUR is the Expedition SE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -3817,6 +3997,7 @@
     "fuel_gal": 11.1,
     "mpg": 13,
     "range_mi": 145,
+    "top_speed_mph": 110,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3838,7 +4019,8 @@
     "notes": "Silent Cobra WT 1.8 track. 2-up WideTrack seat; electro-mechanical reverse; ski stance adjustable. EUR is the Expedition SE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -3860,6 +4042,7 @@
     "fuel_gal": 11.1,
     "mpg": 13,
     "range_mi": 145,
+    "top_speed_mph": 105,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3881,7 +4064,8 @@
     "notes": "Cobra WT 1.8 track; 1-up WideTrack seat; electric starter; ski stance adjustable. EUR is the Expedition Xtreme package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 850 E-TEC, 14.7–18.1 mpg: https://sledmagazine.com/end-of-season-review-2022-ski-doo-renegade-x-rs-850-e-tec/; SnoWest long-term MXZ X 850 averaged 11.6 mpg (BRP claims 19.1 mpg). Trail figure 15 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 110 mph on a 137\" trail sled (165 hp 850 class: 105–115 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/); a stock Renegade 850 crested 100 mph by 1,000 ft in Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -3903,6 +4087,7 @@
     "fuel_gal": 11.1,
     "mpg": 13,
     "range_mi": 145,
+    "top_speed_mph": 110,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -3924,7 +4109,8 @@
     "notes": "Cobra WT 1.8 track; 1-up WideTrack seat; electro-mechanical reverse; ski stance adjustable. EUR is the Expedition Xtreme package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -3946,6 +4132,7 @@
     "fuel_gal": 9.5,
     "mpg": 17.5,
     "range_mi": 165,
+    "top_speed_mph": 80,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -3967,7 +4154,8 @@
     "notes": "PowderMax 2.0 track; trail-wide 2-up seat; electro-mechanical reverse. Ski stance adjustable. EUR is the Expedition LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 17.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 17.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     }
   },
   {
@@ -3989,6 +4177,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 80,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4010,7 +4199,8 @@
     "notes": "Crosscut 1.5 track; WideTrack 2-up seat; electro-mechanical reverse. Ski stance adjustable. EUR is the Expedition LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -4032,6 +4222,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 80,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4053,7 +4244,8 @@
     "notes": "Silent Cobra SWT 1.5 track; WideTrack 2-up seat; electro-mechanical reverse. Ski stance adjustable. EUR is the Expedition LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 24\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -4075,6 +4267,7 @@
     "fuel_gal": 9.5,
     "mpg": 16.5,
     "range_mi": 155,
+    "top_speed_mph": 85,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4095,7 +4288,8 @@
     "notes": "PowderMax 2.0 track; trail-wide 2-up seat. Ski stance adjustable.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 16.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 16.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.92 (2–2.5\" lugs), rounded to 5"
     }
   },
   {
@@ -4117,6 +4311,7 @@
     "fuel_gal": 11.1,
     "mpg": 15.5,
     "range_mi": 170,
+    "top_speed_mph": 90,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4137,7 +4332,8 @@
     "notes": "Crosscut 1.5 track; WideTrack 2-up seat. Ski stance adjustable.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -4159,6 +4355,7 @@
     "fuel_gal": 11.1,
     "mpg": 15.5,
     "range_mi": 170,
+    "top_speed_mph": 90,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4179,7 +4376,8 @@
     "notes": "Silent Cobra SWT 1.5 track; WideTrack 2-up seat. Ski stance adjustable.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.85 for 24\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -4201,6 +4399,7 @@
     "fuel_gal": 11.1,
     "mpg": 14.5,
     "range_mi": 160,
+    "top_speed_mph": 95,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4222,7 +4421,8 @@
     "notes": "Crosscut 1.5 track; WideTrack 2-up seat; electro-mechanical reverse. Ski stance adjustable. EUR is the Expedition LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -4244,6 +4444,7 @@
     "fuel_gal": 11.1,
     "mpg": 14.5,
     "range_mi": 160,
+    "top_speed_mph": 95,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4265,7 +4466,8 @@
     "notes": "Silent Cobra SWT 1.5 track; WideTrack 2-up seat; electro-mechanical reverse. Ski stance adjustable. EUR is the Expedition LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 900 ACE Turbo, 14–20 mpg depending on mode: https://sledmagazine.com/2019-grand-touring-limited-900-ace-turbo-final-review/ (BRP claims 19.4 mpg in ECO). Trail figure 17 mpg × 0.85 for 24\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 100 mph on a 137\" trail sled (130 hp; Renegade 900 ACE Turbo 9.35–9.56 s at 1,000 ft, close behind 850 2-strokes, in Snow Goer NY Shoot-Out 2019, 1,000 ft radar (https://snowgoer.com/news/exclusive-ny-shootout-results-see-which-sleds-have-the-speed/28241/) and Snow Goer NY Shoot-Out 2021 sleds, 1,000 ft (https://snowgoer.com/news/new-york-shoot-out-results-first-runs-on-the-2021s/29047/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -4287,6 +4489,7 @@
     "fuel_gal": 11.1,
     "mpg": 13,
     "range_mi": 145,
+    "top_speed_mph": 110,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4307,7 +4510,8 @@
     "notes": "Crosscut 1.5 track; WideTrack 2-up seat; electro-mechanical reverse. Ski stance adjustable.",
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -4329,6 +4533,7 @@
     "fuel_gal": 11.1,
     "mpg": 13,
     "range_mi": 145,
+    "top_speed_mph": 110,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4349,7 +4554,8 @@
     "notes": "Silent Cobra SWT 1.5 track; WideTrack 2-up seat; electro-mechanical reverse. Ski stance adjustable.",
     "estimated": {
       "mpg": "4Riders 2023 Renegade Adrenaline 900 ACE Turbo R: ~19.6 mpg gentle ECO riding, under 10 mpg hard in Sport: https://4ridersmag.com/2023-ski-doo-renegade-adrenaline-900-ace-turbo-r-test. Trail figure 15 mpg × 0.85 for 24\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 115 mph on a 137\" trail sled (180 hp but ~100 lb heavier than the 2-stroke Turbo R; between the 900 ACE Turbo and the 120 mph turbo 2-strokes (SlashGear top-speed roundup citing Sled Magazine's 118 mph Patriot Boost Switchback Assault 146 test (https://www.slashgear.com/1755031/snowmobile-worlds-fastest-top-speed/))) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -4371,6 +4577,7 @@
     "fuel_gal": 9.5,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 80,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4391,7 +4598,8 @@
     "notes": "Charger 1.5 track; trail-wide 2-up seat; ski stance adjustable.",
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -4413,6 +4621,7 @@
     "fuel_gal": 9.5,
     "mpg": 21,
     "range_mi": 200,
+    "top_speed_mph": 70,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -4433,7 +4642,8 @@
     "notes": "Charger 1.5 track; trail-wide 2-up seat; ski stance adjustable.",
     "estimated": {
       "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 21 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 21 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 70 mph on a 137\" trail sled (60 hp; owners report 70–75 mph stock on GPS (https://www.dootalk.com/threads/85-mph-600-ace.1607813/); Snow Goer: 'enough to exceed 60 mph') × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -4455,6 +4665,7 @@
     "fuel_gal": 9.5,
     "mpg": 17.5,
     "range_mi": 165,
+    "top_speed_mph": 80,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -4476,7 +4687,8 @@
     "notes": "Charger 1.5 track; trail-wide 2-up seat; ski stance adjustable. EUR is the Expedition Sport package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 17.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 17.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.97 (146\"+ track or 1.5–2\" lugs), rounded to 5"
     }
   },
   {
@@ -4498,6 +4710,7 @@
     "fuel_gal": null,
     "mpg": null,
     "range_mi": 19,
+    "top_speed_mph": 37,
     "seats": 2,
     "reverse": "mechanical",
     "electric_start": true,
@@ -4517,7 +4730,8 @@
     "verified": "2026-12-01",
     "notes": "Rotax E-Power motor with integrated lithium-ion battery; BRP does not publish motor output; BRP quotes about 30 km (19 mi) estimated range under ideal conditions and about 90 min Level 2 charging. Cobra 1.6 track; 2-up seat; ski stance adjustable.",
     "estimated": {
-      "hp": "Same Rotax E-POWER powertrain as the Lynx Adventure Electric, which BRP rates at 35 kW (47 hp) on its Lynx Rotax engines page; Ski-Doo doesn't publish a figure"
+      "hp": "Same Rotax E-POWER powertrain as the Lynx Adventure Electric, which BRP rates at 35 kW (47 hp) on its Lynx Rotax engines page; Ski-Doo doesn't publish a figure",
+      "top_speed_mph": "Rotax E-Power is speed-capped by key: about 37 mph (60 km/h) with the guide key, 25 mph (40 km/h) with the standard key, per GearJunkie's Grand Touring Electric review (https://gearjunkie.com/motors/ski-doo-grand-touring-electric-snowmobile-review) Motoneiges.ca and The Autopian (https://theautopian.com/this-new-electric-ski-doo-snowmobile-seems-like-a-tour-operators-dream-but-a-massive-compromise-for-anyone-else); BRP's range figures assume 25 km/h; same Rotax E-Power drivetrain as the Grand Touring Electric, assumed to share its cap"
     }
   },
   {
@@ -4539,6 +4753,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 65,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4559,7 +4774,8 @@
     "notes": "Cobra WT 1.8 track; 2-up WideTrack seat; electro-mechanical reverse.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     }
   },
   {
@@ -4581,6 +4797,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 65,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4601,7 +4818,8 @@
     "notes": "Ice Crosscut 1.5 studded track; 2-up WideTrack seat; electro-mechanical reverse.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     }
   },
   {
@@ -4623,6 +4841,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 65,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4643,7 +4862,8 @@
     "notes": "Silent Cobra SWT 1.5 track (Silent Ice Cobra SWT 1.5 also offered); 2-up WideTrack seat; electro-mechanical reverse.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 24\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     }
   },
   {
@@ -4665,6 +4885,7 @@
     "fuel_gal": 11.1,
     "mpg": 13.5,
     "range_mi": 150,
+    "top_speed_mph": 60,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4685,7 +4906,8 @@
     "notes": "Crosscut 1.5 track; 2-up WideTrack seat.",
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     }
   },
   {
@@ -4707,6 +4929,7 @@
     "fuel_gal": 11.1,
     "mpg": 19.5,
     "range_mi": 215,
+    "top_speed_mph": 50,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4727,7 +4950,8 @@
     "notes": "Crosscut 1.5 track; 2-up WideTrack seat; electro-mechanical reverse.",
     "estimated": {
       "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 19.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 19.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 70 mph on a 137\" trail sled (60 hp; owners report 70–75 mph stock on GPS (https://www.dootalk.com/threads/85-mph-600-ace.1607813/); Snow Goer: 'enough to exceed 60 mph') × 0.75 (utility, 20\"+ wide), rounded to 5"
     }
   },
   {
@@ -4749,6 +4973,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 65,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4770,7 +4995,8 @@
     "notes": "Crosscut 1.5 track; 2-up WideTrack seat; electro-mechanical reverse. EUR is the Skandic LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     }
   },
   {
@@ -4792,6 +5018,7 @@
     "fuel_gal": 11.1,
     "mpg": 16,
     "range_mi": 180,
+    "top_speed_mph": 65,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4813,7 +5040,8 @@
     "notes": "Silent Cobra SWT 1.5 track; 2-up WideTrack seat; electro-mechanical reverse. EUR is the Skandic LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Snow Goer full-season test, 2015 GSX 900 ACE: 19.7 mpg over 710 mi: https://snowgoer.com/snowmobiles/full-season-test-2015-ski-doo-gsx-le-900-ace/23723/ (BRP claims 21.8 mpg in ECO). Trail figure 19 mpg × 0.85 for 24\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 16 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 85 mph on a 137\" trail sled (90–95 hp: Renegade/Grand Touring 900 ACE 80–90 mph on speedometers in PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     }
   },
   {
@@ -4835,6 +5063,7 @@
     "fuel_gal": 11.1,
     "mpg": 15.5,
     "range_mi": 170,
+    "top_speed_mph": 70,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4855,7 +5084,8 @@
     "notes": "Crosscut 1.5 track; 2-up WideTrack seat.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     }
   },
   {
@@ -4877,6 +5107,7 @@
     "fuel_gal": 11.1,
     "mpg": 15.5,
     "range_mi": 170,
+    "top_speed_mph": 70,
     "seats": 2,
     "reverse": "electronic",
     "electric_start": true,
@@ -4897,7 +5128,8 @@
     "notes": "Silent Cobra SWT 1.5 track; 2-up WideTrack seat.",
     "estimated": {
       "mpg": "Sled Magazine season tests of the 600R E-TEC (predecessor), 17–21 mpg: https://sledmagazine.com/end-of-season-review-2020-renegade-x-600r/ (BRP claims 20.8 mpg for the 600R). Trail figure 18 mpg × 0.85 for 24\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 15.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 95 mph on a 137\" trail sled (130 hp 600 class: 95–105 mph on speedometers (5–10% optimistic), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     }
   },
   {
@@ -4919,6 +5151,7 @@
     "fuel_gal": 11.1,
     "mpg": 13.5,
     "range_mi": 150,
+    "top_speed_mph": 60,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -4940,7 +5173,8 @@
     "notes": "Utility WT 1.25 track; 1-up WideTrack seat. EUR is the Skandic Sport package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.85 for 20\"-wide track.",
-      "range_mi": "Full tank (11.1 gal) × estimated 13.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (11.1 gal) × estimated 13.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.75 (utility, 20\"+ wide), rounded to 5"
     }
   },
   {
@@ -4962,6 +5196,7 @@
     "fuel_gal": 9.5,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 70,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -4983,7 +5218,8 @@
     "notes": "Charger 1.5 track; narrow compact seat. EUR is the Tundra LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.85 (utility gearing), rounded to 5"
     }
   },
   {
@@ -5005,6 +5241,7 @@
     "fuel_gal": 9.5,
     "mpg": 21,
     "range_mi": 200,
+    "top_speed_mph": 60,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -5026,7 +5263,8 @@
     "notes": "Charger 1.5 track; narrow compact seat. EUR is the Tundra LE package from-price on BRP's Finnish site; EU-spec equipment may differ.",
     "estimated": {
       "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 21 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 21 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 70 mph on a 137\" trail sled (60 hp; owners report 70–75 mph stock on GPS (https://www.dootalk.com/threads/85-mph-600-ace.1607813/); Snow Goer: 'enough to exceed 60 mph') × 0.85 (utility gearing), rounded to 5"
     }
   },
   {
@@ -5048,6 +5286,7 @@
     "fuel_gal": 9.5,
     "mpg": 14.5,
     "range_mi": 140,
+    "top_speed_mph": 70,
     "seats": 1,
     "reverse": "electronic",
     "electric_start": true,
@@ -5068,7 +5307,8 @@
     "notes": "Cobra 1.6 track; narrow compact seat.",
     "estimated": {
       "mpg": "Sled Magazine 2021 Backcountry Sport 600 EFI: 13–15 mpg on trail ridden hard: https://sledmagazine.com/ski-doo-backcountry-sport-600-efi-2021-final-review/ (BRP claims 17.7 mpg). Trail figure 16 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 14.5 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 80 mph on a 137\" trail sled (85 hp class; between 60 hp 4-strokes (~70) and 125 hp 600s (~95), PowerSportsGuide speedometer-range charts (https://powersportsguide.com/ski-doo-top-speed-chart, https://powersportsguide.com/polaris-snowmobile-top-speed/, https://powersportsguide.com/arctic-cat-snowmobile-top-speed/)) × 0.85 (utility gearing), rounded to 5"
     }
   },
   {
@@ -5090,6 +5330,7 @@
     "fuel_gal": 9.5,
     "mpg": 21,
     "range_mi": 200,
+    "top_speed_mph": 60,
     "seats": 1,
     "reverse": "mechanical",
     "electric_start": true,
@@ -5110,7 +5351,8 @@
     "notes": "Cobra 1.6 track; narrow compact seat.",
     "estimated": {
       "mpg": "BRP claims 8 L/100 km (29 mpg) in ECO mode from internal trail testing; owner reports run 22–25 mpg, so ~80% of the claim: https://ski-doo.brp.com/us/en/discover-ski-doo/technologies/rotax-engines.html. Trail figure 23 mpg × 0.92 for longer track or 1.5–2\" lugs.",
-      "range_mi": "Full tank (9.5 gal) × estimated 21 mpg, rounded to 5 mi"
+      "range_mi": "Full tank (9.5 gal) × estimated 21 mpg, rounded to 5 mi",
+      "top_speed_mph": "Not published. Engine reference 70 mph on a 137\" trail sled (60 hp; owners report 70–75 mph stock on GPS (https://www.dootalk.com/threads/85-mph-600-ace.1607813/); Snow Goer: 'enough to exceed 60 mph') × 0.85 (utility gearing), rounded to 5"
     }
   }
 ]

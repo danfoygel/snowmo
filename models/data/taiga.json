@@ -18,6 +18,7 @@
     "fuel_gal": null,
     "mpg": null,
     "range_mi": 62,
+    "top_speed_mph": 70,
     "seats": 1,
     "reverse": null,
     "electric_start": true,
@@ -35,7 +36,8 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Taiga's listed weight (355 kg / 783 lb, not labelled dry or wet) used as dry weight: electric sled carries no fuel or oil (only a sealed coolant loop), so dry and wet are nearly the same; The Drive reported the earlier Nomad's Taiga figures as 'curb weight' (https://www.thedrive.com/new-cars/44588/driving-an-electric-snowmobile-is-a-blast-but-range-could-be-a-dealbreaker) and GearJunkie lists an unlabelled 341 kg (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review)",
-      "ski_stance_in": "GearJunkie Nomad review spec, May 2022: ski stance 1,072 mm / 42.3 in (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review); The Drive lists the same 42.3 in front track. Earlier wide-stance Nomad on the same 154x15x1.6 track; MY27 Pro/Performance expand the existing Nomad platform"
+      "ski_stance_in": "GearJunkie Nomad review spec, May 2022: ski stance 1,072 mm / 42.3 in (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review); The Drive lists the same 42.3 in front track. Earlier wide-stance Nomad on the same 154x15x1.6 track; MY27 Pro/Performance expand the existing Nomad platform",
+      "top_speed_mph": "Taiga quoted 120 km/h (75 mph) for the earlier 90 kW Nomad (https://www.motorcyclepowersportsnews.com/taiga-unveils-electric-snowmobiles-for-production/; also https://www.cleanrider.com/actus/taiga-nomad-une-motoneige-electrique-qui-grimpe-a-120-km-h-et-qui-defie-les-marques-historiques/); no MY27 figure. Scaled for 67 kW by the cube root of power (75 × (67/90)^⅓ ≈ 68), rounded to 5"
     },
     "source_url": "https://www.taigamotors.com/en/products/nomad-pro/",
     "image": "img/taiga-nomad-pro.webp",
@@ -61,6 +63,7 @@
     "fuel_gal": null,
     "mpg": null,
     "range_mi": 62,
+    "top_speed_mph": 75,
     "seats": 1,
     "reverse": null,
     "electric_start": true,
@@ -78,7 +81,8 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Taiga's listed weight (355 kg / 783 lb, not labelled dry or wet) used as dry weight: electric sled carries no fuel or oil (only a sealed coolant loop), so dry and wet are nearly the same; The Drive reported the earlier Nomad's Taiga figures as 'curb weight' (https://www.thedrive.com/new-cars/44588/driving-an-electric-snowmobile-is-a-blast-but-range-could-be-a-dealbreaker) and GearJunkie lists an unlabelled 341 kg (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review)",
-      "ski_stance_in": "GearJunkie Nomad review spec, May 2022: ski stance 1,072 mm / 42.3 in (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review); The Drive lists the same 42.3 in front track. Earlier wide-stance Nomad on the same 154x15x1.6 track; MY27 Pro/Performance expand the existing Nomad platform"
+      "ski_stance_in": "GearJunkie Nomad review spec, May 2022: ski stance 1,072 mm / 42.3 in (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review); The Drive lists the same 42.3 in front track. Earlier wide-stance Nomad on the same 154x15x1.6 track; MY27 Pro/Performance expand the existing Nomad platform",
+      "top_speed_mph": "Taiga quoted 120 km/h (75 mph) for the earlier 90 kW Nomad (https://www.motorcyclepowersportsnews.com/taiga-unveils-electric-snowmobiles-for-production/; also https://www.cleanrider.com/actus/taiga-nomad-une-motoneige-electrique-qui-grimpe-a-120-km-h-et-qui-defie-les-marques-historiques/); no MY27 figure. The 120 kW unit is assumed geared the same, so no faster"
     },
     "source_url": "https://www.taigamotors.com/en/products/nomad-performance/",
     "image": "img/taiga-nomad-performance.webp",
@@ -104,6 +108,7 @@
     "fuel_gal": null,
     "mpg": null,
     "range_mi": 62,
+    "top_speed_mph": 75,
     "seats": 1,
     "reverse": null,
     "electric_start": true,
@@ -120,7 +125,8 @@
     ],
     "model_year": 2027,
     "estimated": {
-      "dry_weight_lb": "Taiga's listed weight (344 kg / 758 lb, not labelled dry or wet) used as dry weight: electric sled carries no fuel or oil (only a sealed coolant loop), so dry and wet are nearly the same; The Drive reported the earlier Nomad's Taiga figures as 'curb weight' (https://www.thedrive.com/new-cars/44588/driving-an-electric-snowmobile-is-a-blast-but-range-could-be-a-dealbreaker) and GearJunkie lists an unlabelled 341 kg (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review)"
+      "dry_weight_lb": "Taiga's listed weight (344 kg / 758 lb, not labelled dry or wet) used as dry weight: electric sled carries no fuel or oil (only a sealed coolant loop), so dry and wet are nearly the same; The Drive reported the earlier Nomad's Taiga figures as 'curb weight' (https://www.thedrive.com/new-cars/44588/driving-an-electric-snowmobile-is-a-blast-but-range-could-be-a-dealbreaker) and GearJunkie lists an unlabelled 341 kg (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review)",
+      "top_speed_mph": "Taiga quoted 120 km/h (75 mph) for the earlier 90 kW Nomad (https://www.motorcyclepowersportsnews.com/taiga-unveils-electric-snowmobiles-for-production/; also https://www.cleanrider.com/actus/taiga-nomad-une-motoneige-electrique-qui-grimpe-a-120-km-h-et-qui-defie-les-marques-historiques/); no MY27 figure. The 120 kW unit is assumed geared the same, so no faster"
     },
     "source_url": "https://www.taigamotors.com/en/products/nomad-scout/",
     "image": "img/taiga-nomad-scout.webp",

@@ -331,7 +331,7 @@ footer p{max-width:900px}
       <input type="number" inputmode="numeric" id="riderWt" min="10" max="700" step="5" value="200">
       <p class="fnote" style="margin-top:6px">Used for the estimated ground pressure (sled, full fuel and rider, spread over the part of the track that touches the snow; lower floats better in powder) and the deep-snow index.</p>
     </fieldset>
-    <p class="fnote">Values marked <span class="est">est.</span> are estimates from independent reviews and tests where the brand doesn't publish a figure; they're included in sorts and filters. Narrowing a range hides sleds with no value at all. Prices are starting MSRP before freight, setup and taxes. Range is a full tank × estimated trail fuel economy (deep snow and hard riding cut it sharply), or the brand's figure for electric sleds. Ground pressure and the deep-snow index are always estimates (no brand publishes them); hover their <span class="est">est.</span> for the method.</p>
+    <p class="fnote">Values marked <span class="est">est.</span> are estimates from independent reviews and tests where the brand doesn't publish a figure; they're included in sorts and filters. Narrowing a range hides sleds with no value at all. Prices are starting MSRP before freight, setup and taxes. Range is a full tank × estimated trail fuel economy (deep snow and hard riding cut it sharply), or the brand's figure for electric sleds. Ground pressure and the deep-snow index are always estimates (no brand publishes them); hover their <span class="est">est.</span> for the method. Top speed is stock on flat hardpack; few brands publish it, so it's usually estimated from the engine and track.</p>
     <div class="sheet-apply"><button class="btn primary" id="sheetApply" type="button">Show results</button></div>
   </aside>
 
@@ -429,6 +429,11 @@ const econVal = r => r.mpg == null ? null : metric() ? +(235.21 / r.mpg).toFixed
 const fmtEcon = r => r.mpg == null ? null : metric() ? `${econVal(r)} L/100 km` : `${r.mpg} mpg`;
 const rangeVal = r => r.range_mi == null ? null : metric() ? 5 * Math.round(r.range_mi * 1.609 / 5) : r.range_mi;
 const fmtRangeV = r => r.range_mi == null ? null : `${rangeVal(r)} ${metric() ? 'km' : 'mi'}`;
+// top speed: mph in the US, km/h elsewhere. Estimates are rounded to 5 mph, so they're shown to 5 km/h; published figures to 1 km/h.
+const speedVal = r => r.top_speed_mph == null ? null : !metric() ? r.top_speed_mph
+  : isEst(r, 'top_speed_mph') ? 5 * Math.round(r.top_speed_mph * 1.609 / 5) : Math.round(r.top_speed_mph * 1.609);
+const speedUnit = () => metric() ? 'km/h' : 'mph';
+const fmtSpeed = r => { const v = speedVal(r); return v == null ? null : `${v} ${speedUnit()}`; };
 const rangeTitle = r => r.engine_type === 'electric' ? 'Manufacturer range on a full charge, usually under ideal conditions; cold and deep snow cut it sharply.'
   : 'Full tank × estimated trail fuel economy. Deep snow, mountain riding, cold starts and idling cut it.';
 // Ground pressure: load on the track ÷ the track's footprint. Nobody publishes it, so it's always an estimate:
@@ -479,7 +484,7 @@ const dsNote = () => `Deep-snow index: ${DS.parts.map(p => `${p.label.toLowerCas
 const DS_EST = ['ds', 'hp', 'dry_weight_lb', 'fuel_gal', 'lug_height_in'];
 
 /* ---------- estimates ---------- */
-const EST_LABEL = {hp:'Horsepower', dry_weight_lb:'Dry weight', displacement_cc:'Displacement', track_length_in:'Track length', track_width_in:'Track width', lug_height_in:'Lug height', ski_stance_in:'Ski stance', fuel_gal:'Fuel', mpg:'Fuel economy', range_mi:'Range'};
+const EST_LABEL = {hp:'Horsepower', dry_weight_lb:'Dry weight', displacement_cc:'Displacement', track_length_in:'Track length', track_width_in:'Track width', lug_height_in:'Lug height', ski_stance_in:'Ski stance', fuel_gal:'Fuel', mpg:'Fuel economy', range_mi:'Range', top_speed_mph:'Top speed'};
 // 'gp' (ground pressure) and 'ds' (deep-snow index) are computed on the page, so they are always estimates
 const CALC_NOTE = {gp:() => gpNote(), ds:() => dsNote()};
 const isEst = (r, k) => !!CALC_NOTE[k] || !!(r.estimated && r.estimated[k] && r[k] != null);
@@ -516,6 +521,7 @@ const COLS = [
   {k:'ski_stance_in', label:'Stance', num:true, f:fmtNum, unit:'″', est:['ski_stance_in'], sort:r => r.ski_stance_in, cell:r => withEst(fmtIn(r.ski_stance_in), r, 'ski_stance_in'), hidden:true},
   {k:'dry_weight_lb', label:'Dry wt', num:true, f:v => v.toLocaleString('en-US'), unit:' lb', est:['dry_weight_lb'], sort:r => r.dry_weight_lb, cell:r => r.dry_weight_lb == null ? null : withEst(`${r.dry_weight_lb.toLocaleString('en-US')} lb`, r, 'dry_weight_lb')},
   {k:'lbhp', label:'lb / hp', num:true, f:v => v.toFixed(1), est:['hp', 'dry_weight_lb'], sort:lbPerHp, cell:r => { const v = lbPerHp(r); return v == null ? null : withEst(v.toFixed(1), r, 'hp', 'dry_weight_lb'); }, title:'Dry weight per horsepower. Lower is quicker.'},
+  {k:'top_speed_mph', label:'Top speed', num:true, unit:() => ` ${speedUnit()}`, est:['top_speed_mph'], sort:speedVal, cell:r => withEst(fmtSpeed(r), r, 'top_speed_mph'), title:'Top speed, stock, on flat hardpack. Rarely published, so usually estimated from the engine and track; hover est. for the source.'},
   {k:'gp', label:'Pressure', num:true, f:gpFmtN, unit:() => ` ${gpUnit()}`, est:GP_EST, sort:gpVal, cell:r => withEst(fmtGp(r), r, ...GP_EST), title:() => `Estimated ground pressure under the track with a ${riderShown()} rider and a full tank. Lower floats better in deep snow. Change the rider weight in Filters.`},
   {k:'ds', label:'Deep snow', num:true, est:DS_EST, sort:dsVal, cell:r => { const v = dsVal(r); return v == null ? null : withEst(`<span title="${esc(dsBand(v))}">${v}</span>`, r, ...DS_EST); }, title:() => `Estimated deep-snow index, 0–100, with a ${riderShown()} rider: flotation, lug height and power to weight. Higher handles deeper fresh snow. 75+ bottomless powder, 55+ deep powder, 40+ light powder, below 40 packed trail. A relative rating, not a depth.`},
   {k:'fuel_gal', label:'Fuel', num:true, unit:' gal', est:['fuel_gal'], sort:r => r.fuel_gal, cell:r => r.fuel_gal == null ? null : withEst(`${r.fuel_gal} gal`, r, 'fuel_gal'), hidden:true},
@@ -594,6 +600,7 @@ const RANGES = [
   {k:'wt', label:'Dry weight', unit:'lb', step:10, get:r => r.dry_weight_lb},
   {k:'stance', label:'Ski stance', unit:'in', step:0.5, get:r => r.ski_stance_in},
   {k:'range', label:'Range', unit:() => metric() ? 'km' : 'mi', step:10, get:rangeVal},
+  {k:'speed', label:'Top speed', unit:speedUnit, step:5, get:speedVal},
   {k:'gp', label:'Ground pressure', unit:gpUnit, step:() => metric() ? 0.1 : 0.01, get:gpVal},
   {k:'ds', label:'Deep-snow index', unit:'', step:1, get:dsVal},
 ];
@@ -826,7 +833,7 @@ function detailHTML(r) {
     ['Displacement', r.displacement_cc && `${r.displacement_cc} cc`, ['displacement_cc']], ['Horsepower', r.hp && `${r.hp}`, ['hp']],
     ['Track', [fmtIn(r.track_length_in), fmtIn(r.track_width_in), fmtIn(r.lug_height_in)].map(v => v ?? '?').join(' × '), ['track_length_in', 'track_width_in', 'lug_height_in']],
     ['Ski stance', fmtIn(r.ski_stance_in), ['ski_stance_in']], ['Dry weight', r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
-    [`Ground pressure (${riderShown()} rider)`, fmtGp(r), GP_EST],
+    ['Top speed', fmtSpeed(r), ['top_speed_mph']], [`Ground pressure (${riderShown()} rider)`, fmtGp(r), GP_EST],
     [`Deep-snow index (${riderShown()} rider)`, fmtDs(r), DS_EST],
     ['Fuel', r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']], ['Fuel economy', fmtEcon(r), ['mpg']], ['Range', fmtRangeV(r), ['range_mi', 'mpg']],
     ['Seats', r.seats], ['Reverse', r.reverse],
@@ -993,6 +1000,7 @@ const AXES = [
   {k:'ski_stance_in', label:'Ski stance', unit:'in', get:r => r.ski_stance_in, est:['ski_stance_in']},
   {k:'dry_weight_lb', label:'Dry weight', unit:'lb', get:r => r.dry_weight_lb, est:['dry_weight_lb']},
   {k:'lbhp', label:'Weight per hp', unit:'lb/hp', get:lbPerHp, fmt:v => v.toFixed(1), est:['hp', 'dry_weight_lb']},
+  {k:'top_speed_mph', label:'Top speed', unit:speedUnit, get:speedVal, est:['top_speed_mph']},
   {k:'fuel_gal', label:'Fuel capacity', unit:'gal', get:r => r.fuel_gal, est:['fuel_gal']},
   {k:'mpg', label:'Fuel economy', unit:() => metric() ? 'L/100 km' : 'mpg', get:econVal, est:['mpg']},
   {k:'range_mi', label:'Range', unit:() => metric() ? 'km' : 'mi', get:rangeVal, est:['range_mi', 'mpg']},
@@ -1253,6 +1261,7 @@ function openCompare() {
     ['Horsepower', r => r.hp, 'max', r => r.hp == null ? null : `${r.hp}`, ['hp']],
     ['Dry weight', r => r.dry_weight_lb, 'min', r => r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
     ['lb per hp', lbPerHp, 'min', r => lbPerHp(r)?.toFixed(1), ['hp', 'dry_weight_lb']],
+    ['Top speed', speedVal, 'max', fmtSpeed, ['top_speed_mph']],
     [`Ground pressure (${riderShown()} rider)`, gpVal, 'min', fmtGp, GP_EST],
     [`Deep-snow index (${riderShown()} rider)`, dsVal, 'max', fmtDs, DS_EST],
     ['Track length', r => r.track_length_in, null, r => fmtIn(r.track_length_in), ['track_length_in']], ['Track width', r => r.track_width_in, null, r => fmtIn(r.track_width_in), ['track_width_in']],
@@ -1284,9 +1293,10 @@ function downloadCSV() {
   const cur = REGIONS[state.geo].cur;
   // ground pressure is computed here, so its column name carries the unit and the rider weight it assumes
   const gpKey = `ground_pressure_${gpUnit().toLowerCase()}_est_${riderShown().replace(' ', '')}_rider`;
+  const speedKey = metric() ? 'top_speed_kmh' : 'top_speed_mph';
   const dsKey = `deep_snow_index_est_${riderShown().replace(' ', '')}_rider`;
-  const calc = {[gpKey]: gpVal, [dsKey]: dsVal, deep_snow_band_est: r => dsBand(dsVal(r))};
-  const keys = ['brand','family','model','segment','engine','engine_type','turbo','displacement_cc','hp','track_length_in','track_width_in','lug_height_in','ski_stance_in','dry_weight_lb',gpKey,dsKey,'deep_snow_band_est','fuel_gal','mpg','range_mi','seats','reverse','electric_start','display',`msrp_${cur}`,...(cur === 'eur' ? ['eur_from'] : []),'spring_only','markets','model_year','estimated','source_url','verified','notes'];
+  const calc = {[gpKey]: gpVal, [dsKey]: dsVal, deep_snow_band_est: r => dsBand(dsVal(r)), [speedKey]: speedVal};
+  const keys = ['brand','family','model','segment','engine','engine_type','turbo','displacement_cc','hp','track_length_in','track_width_in','lug_height_in','ski_stance_in','dry_weight_lb',gpKey,dsKey,'deep_snow_band_est','fuel_gal','mpg','range_mi',speedKey,'seats','reverse','electric_start','display',`msrp_${cur}`,...(cur === 'eur' ? ['eur_from'] : []),'spring_only','markets','model_year','estimated','source_url','verified','notes'];
   const cell = v => { if (v == null) return ''; if (Array.isArray(v)) v = v.join(' ');
     else if (typeof v === 'object') v = Object.entries(v).map(([k, src]) => `${k}: ${src}`).join(' | '); v = String(v); return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };
   const csv = [keys.join(','), ...rows.map(r => keys.map(k => cell(calc[k] ? calc[k](r) : r[k])).join(','))].join('\n');
@@ -1303,6 +1313,7 @@ function setGeo(g) {
   delete state.ranges.price;            // currency changed, old bounds are meaningless
   delete state.ranges.range;            // so may the distance unit
   delete state.ranges.gp;               // and psi vs kPa
+  delete state.ranges.speed;            // and mph vs km/h
   state.cmp = state.cmp.filter(id => BY_ID[id]?.markets.includes(g));
   state.open.clear();
   computeExtents(); buildFilters(); syncRider(); renderStats(); render();
