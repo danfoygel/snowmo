@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sled School</title>
-<meta name="description" content="A visual, interactive guide to snowmobiles for first-time buyers: machine types, riding conditions, rider weight, engines, power, brands, reliability, maintenance, prices, and buying new vs. used.">
+<meta name="description" content="A visual, interactive guide to snowmobiles for first-time buyers: machine types, riding conditions, rider weight, engines, power, brands, reliability, maintenance, prices, buying new vs. used, and trailers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -143,6 +143,9 @@ td:first-child{font-weight:600}
 .typecard .ex{margin-top:auto;font-size:.84rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:10px}
 .typeicon{height:56px;margin:-4px 0 6px}
 .typeicon svg{height:100%;width:auto}
+.trailericon{background:var(--bg);border-radius:10px;padding:6px 8px;margin:-4px 0 12px}
+.trailericon svg{display:block;width:100%;height:auto}
+.typecard .pro{margin-top:2px}
 
 /* track profiles */
 .tracks{display:grid;gap:14px}
@@ -314,7 +317,7 @@ footer ul{padding-left:1.1em}
   <div class="wrap">
     <a class="brand" href="#top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2 2.5M12 2l2 2.5M12 22l-2-2.5M12 22l2-2.5"/></svg>Sled School</a>
     <div class="navlinks" id="navlinks">
-      <a href="#start">Start</a><a href="#anatomy">Anatomy</a><a href="#types">Types</a><a href="#riding">Riding</a><a href="#weight">Weight</a><a href="#engines">Engines</a><a href="#noise">Noise &amp; emissions</a><a href="#power">Power</a><a href="#brands">Brands</a><a href="#reliability">Reliability</a><a href="#maintenance">Maintenance</a><a href="#prices">Prices</a><a href="#newused">New vs used</a><a href="#cost">True cost</a><a href="#gear">Gear &amp; safety</a><a href="#finder">Sled finder</a><a href="#glossary">Glossary</a><a href="models/" style="color:var(--accent);font-weight:600">Model catalog →</a>
+      <a href="#start">Start</a><a href="#anatomy">Anatomy</a><a href="#types">Types</a><a href="#riding">Riding</a><a href="#weight">Weight</a><a href="#engines">Engines</a><a href="#noise">Noise &amp; emissions</a><a href="#power">Power</a><a href="#brands">Brands</a><a href="#reliability">Reliability</a><a href="#maintenance">Maintenance</a><a href="#prices">Prices</a><a href="#newused">New vs used</a><a href="#cost">True cost</a><a href="#gear">Gear &amp; safety</a><a href="#trailers">Trailers</a><a href="#finder">Sled finder</a><a href="#glossary">Glossary</a><a href="models/" style="color:var(--accent);font-weight:600">Model catalog →</a>
     </div>
     <button class="themebtn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
   </div>
@@ -982,7 +985,7 @@ footer ul{padding-left:1.1em}
     <div class="grid g3">
       <div class="card"><h4>🪖 Riding gear <span class="pill">$800–$2,500</span></h4><ul class="tight small"><li><b>Helmet:</b> DOT/ECE certified. A modular helmet with a heated (electric) shield for trail riding, or an MX-style helmet with goggles for mountain riding.</li><li><b>Jacket and bibs:</b> insulated for trail riding, a waterproof shell plus layers for mountain riding.</li><li><b>Base and mid layers:</b> synthetic or wool. No cotton.</li><li><b>Boots</b> rated for the cold, <b>gloves and mitts</b> (bring two pairs), a <b>balaclava</b>.</li></ul></div>
       <div class="card"><h4>🧰 Trail kit</h4><ul class="tight small"><li>Spare belt and belt tool, spark plugs and a plug wrench</li><li>Tow strap, multi-tool, zip ties, tape</li><li>Headlamp, first aid kit, fire starter, emergency blanket</li><li>Phone in a warm pocket, plus a <b>satellite messenger</b> where there's no cell coverage</li><li>Snacks, water, hand warmers</li></ul></div>
-      <div class="card"><h4>🚚 Hauling <span class="pill">$1.5k–$20k</span></h4><ul class="tight small"><li><b>Open tilt trailer</b>, 1- or 2-place: the cheapest option</li><li><b>Enclosed inline trailer</b>: protects the sleds and doubles as a warming room, but costs much more</li><li><b>Truck deck</b>: an alternative for pickup owners</li><li>Some riders skip the trailer and ride from home on trail systems</li></ul></div>
+      <div class="card"><h4>🚚 Hauling <span class="pill">$1.5k–$20k</span></h4><ul class="tight small"><li><b>Open trailer</b>, tilt-bed or drive-on/drive-off: the cheapest option</li><li><b>Enclosed trailer</b>: protects the sleds and doubles as a warming room, but costs much more</li><li><b>Truck deck</b>: an alternative for pickup owners</li><li>Some riders skip the trailer and ride from home on trail systems</li></ul><p class="small" style="margin:0">Compare the five trailer styles in <a href="#trailers">Trailers</a>.</p></div>
       <div class="card"><h4>📋 Registration &amp; permits</h4><p class="small">Most snowbelt states and provinces require <b>registration</b>, and riding on club trails needs a <b>trail permit/pass</b>. Costs run from about $30 to $300+ a season depending on where you ride, and Canadian permits are at the higher end. Those fees pay the volunteer clubs that groom trails, so join one.</p></div>
       <div class="card"><h4>🎓 Safety training</h4><p class="small">Many states and provinces <b>require a safety course</b> for youth riders or for adults born after a certain year. Even where it's optional, take one, since many are online. Learn the hand signals and trail etiquette: stay right, slow in corners, stay on marked trails, respect landowners.</p></div>
       <div class="card"><h4>🛡️ Insurance</h4><p class="small">Liability coverage is <b>required</b> in many places. Comprehensive and collision protect a financed sled. Expect very roughly <b>$100–$500 a year</b> depending on the sled, your age, and your driving record.</p></div>
@@ -995,11 +998,69 @@ footer ul{padding-left:1.1em}
   </div>
 </section>
 
+<!-- ============ TRAILERS ============ -->
+<section class="chapter" id="trailers">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">16 · TRAILERS</span>
+      <h2>Hauling two sleds</h2>
+      <p>Most riders buy a <b>2-place trailer</b>. It carries your sled plus a friend's or a spouse's, and it's the easiest size to tow, park, and store. The five main styles differ in three ways: whether the sleds ride <b>side by side or nose to tail</b>, whether you can <b>drive straight through</b> or have to back off, and how much they <b>protect the sleds</b> from road salt and slush.</p>
+    </div>
+
+    <div class="grid g3" id="trailerCards"></div>
+
+    <div class="card" style="margin-top:22px">
+      <div class="charthead"><h3>New 2-place trailer prices by style (USD)</h3><button class="viewtoggle" data-table="tblTrailer">Show table</button></div>
+      <div class="rchart" id="trailerChart"></div>
+      <div class="datatable" id="tblTrailer"></div>
+      <p class="small" style="margin:12px 0 0">Typical dealer prices for new trailers in late 2026, before tax, title, and registration. Hover a bar for example listings. Snowmobile trailers have no national MSRP, and the same model can vary by $1,000 or more between dealers and options (wheel size, salt shield, ramps, brakes, interior). <b>Used:</b> open aluminum 2-places commonly sell for about $1,200–$3,000. Used enclosed trailers run about $4,000–$9,000. Aluminum trailers hold their value well.</p>
+    </div>
+
+    <h3 style="margin-top:40px">Sizing it to your sleds</h3>
+    <div class="grid g2">
+      <div class="table-wrap">
+        <table style="min-width:0">
+          <thead><tr><th>Your sleds' track</th><th>Sled length*</th><th>Side-by-side deck</th><th>Inline enclosed</th></tr></thead>
+          <tbody>
+            <tr><td>121–137" (trail)</td><td>~9.5–10 ft</td><td>10–12 ft</td><td>7×16 + V-nose</td></tr>
+            <tr><td>146" (crossover, utility)</td><td>~10.5 ft</td><td>12 ft</td><td>7×18 + V-nose</td></tr>
+            <tr><td>154–165" (mountain)</td><td>~11–11.5 ft</td><td>12–14 ft</td><td>7×20 + V-nose</td></tr>
+            <tr><td>175"+ (mountain)</td><td>~12 ft</td><td>14 ft</td><td>7×22+ or 8.5 wide</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <p class="small" style="margin-top:0">*Approximate overall length, ski tip to rear bumper. Measure your own sleds. <a href="#types">Track lengths by type</a> are in Chapter 3.</p>
+        <ul class="tight small">
+          <li><b>Width:</b> a 2-place side-by-side deck is about <b>101"</b> (8'5") wide, so the trailer fits under the usual <b>102"</b> road-width limit in the U.S. and Canada. Wide utility sleds with 20–24" tracks and touring sleds with 43" stances can make two-across tight, so measure the outside edges of the skis.</li>
+          <li><b>Length:</b> buy one size longer than you need if you'll ever own a longer-track sled. A sled that hangs off the back of the deck strains the tie-downs and catches road spray.</li>
+          <li><b>Weight:</b> two sleds with fuel weigh about <b>1,000–1,300 lb</b>, plus gear. Add the trailer's empty weight and check the total against the trailer's GVWR and your vehicle's tow rating.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="margin-top:40px">What to check on any trailer</h3>
+    <div class="grid g3">
+      <div class="card"><h4>🧂 Aluminum vs. steel</h4><p class="small">Road salt eats steel frames, floors, and fasteners. Most open sled trailers are now <b>aluminum</b>, and it's worth the extra cost: it's lighter, doesn't rust, and resells better. On a steel trailer, look for galvanized or powder-coated parts and rinse the trailer after salty drives. Even on aluminum trailers, the axle, springs, and coupler are usually steel.</p></div>
+      <div class="card"><h4>⚖️ Axle, GVWR &amp; brakes</h4><p class="small">Open 2-places usually ride on a single 2,200–3,500 lb <b>torsion axle</b>, which gives a smoother ride than leaf springs. Enclosed trailers often have a 3,500 lb axle or two. Many states and provinces require <b>trailer brakes</b> above a gross weight, commonly between 1,500 and 3,000 lb. Check your local rule, since a loaded enclosed trailer often needs them.</p></div>
+      <div class="card"><h4>🛷 Deck surface &amp; ski guides</h4><p class="small">Carbides and studs shred plain wood and slip on bare aluminum. Look for a <b>plastic grate or traction-mat deck</b> (such as a Nudo floor or snap-together plastic grate tiles), <b>ski guides</b> that center the skis as you drive on, and ski clamps or <b>tie-down rails</b> with sliding anchors.</p></div>
+      <div class="card"><h4>🛡️ Salt shield &amp; covers</h4><p class="small">A <b>front salt shield or nose cone</b> on an open trailer blocks most of the spray from the tow vehicle's tires. On an open trailer, you'll still want a <b>trailerable sled cover</b> ($100–$400 each) with straps that don't flap against the windshield and hood.</p></div>
+      <div class="card"><h4>📐 Ramps &amp; loading angle</h4><p class="small">Lowered sleds and long-track mountain sleds can scrape on steep ramps. A long, tapered ramp or a <b>low-angle tilt bed</b> helps. Drive-through trailers need a clear lane in front of the trailer to unload, which can be a problem in a tight motel lot.</p></div>
+      <div class="card"><h4>💡 Tires, lights &amp; bearings</h4><p class="small">Larger <b>13–15" wheels</b> run cooler and turn slower than 8–12" ones, and they're better for long highway trips. Get a <b>spare tire</b> and sealed LED lights. Grease the wheel bearings (or use bearing protectors) every season, since salt water and sitting all summer are what wear them out.</p></div>
+    </div>
+
+    <div class="grid g2" style="margin-top:20px">
+      <div class="callout" style="margin:0"><p><b>⚠️ Never run a sled inside an enclosed trailer.</b> Engine exhaust builds up dangerous carbon monoxide in seconds in a closed box. Drive it out (or drive it on) with the doors open, and shut it off before you close up. Don't use a fuel-burning heater in a trailer without ventilation and a CO alarm. See <a href="#noise">Noise &amp; emissions</a>.</p></div>
+      <div class="callout info" style="margin:0"><p><b>📋 Paperwork:</b> trailers need their own <b>title or registration and a plate</b> in most U.S. states and Canadian provinces. Some places issue permanent plates for small trailers. Add the trailer to your auto policy for liability, or to your sled policy for theft and damage. Lock the coupler (and the doors on an enclosed trailer) when you leave it at a trailhead.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FINDER ============ -->
 <section class="chapter" id="finder">
   <div class="wrap">
     <div class="chapter-head">
-      <span class="num">16 · PUT IT TOGETHER</span>
+      <span class="num">17 · PUT IT TOGETHER</span>
       <h2>Sled Finder</h2>
       <p>Answer the questions from Chapter 1 and get a starting-point recommendation for type, track, engine class, and example models. Use it as a shortlist to take to a dealer and a test ride.</p>
     </div>
@@ -1020,7 +1081,7 @@ footer ul{padding-left:1.1em}
 <section class="chapter" id="glossary">
   <div class="wrap">
     <div class="chapter-head">
-      <span class="num">17 · GLOSSARY</span>
+      <span class="num">18 · GLOSSARY</span>
       <h2>Talk like a sledder</h2>
     </div>
     <input type="search" class="gloss-search" id="glossQ" placeholder="Search terms (e.g. hyfax, boondocking)…" aria-label="Search glossary" style="width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink)">
@@ -1046,6 +1107,7 @@ footer ul{padding-left:1.1em}
         <li><a href="https://saemobilus.sae.org/standards/j192_202001-maximum-exterior-sound-level-snowmobiles">SAE J192 sound standard</a> · <a href="https://regulations.justia.com/states/new-york/title-9/subtitle-i/chapter-v/subchapter-b/part-459/section-459-4">NY snowmobile sound rule</a> · <a href="https://www.law.cornell.edu/cfr/text/40/1051.103">40 CFR 1051.103 (EPA)</a> · <a href="https://www.nps.gov/yell/planyourvisit/ncgsap-logistics.htm">Yellowstone BAT requirements</a> · <a href="https://digscholarship.unco.edu/capstones/2">Snowmobiler noise-exposure study</a></li>
         <li><a href="https://www.arcticcat.com/snowmobile/youth">Arctic Cat youth</a> · <a href="https://polaris.com/en-us/snowmobiles/indy/indy-200/">Polaris INDY 200</a> · <a href="https://ski-doo.brp.com/us/en/models/snowmobiles/youth/mxz-200.html">Ski-Doo MXZ 200</a> · <a href="https://www.michigan.gov/dnr/things-to-do/snowmobiling/age-restrictions">Michigan DNR age rules (example)</a></li>
         <li><a href="https://avalanche.org">avalanche.org</a> · <a href="https://avalanche.ca">avalanche.ca</a></li>
+        <li>Trailers: <a href="https://alumaklm.com/recreational/snowmobile">Aluma snowmobile trailers</a> · <a href="https://snowgoer.com/products/snowmobile-towing/testing-tritons-2-place-elite-snowmobile-trailer-2/22914/">Snow Goer: Triton 2-place Elite test</a> · <a href="https://snowgoer.com/products/product-reviews/canvasworks-snocap-trailer-enclosure-review/19361/">Snow Goer: SnoCap review</a> · <a href="https://powersportsguide.com/snowmobile-trailer-prices">PowerSportsGuide trailer prices</a> · prices from late-2026 U.S. and Canadian dealer listings</li>
       </ul>
     </div>
   </div>
@@ -1376,6 +1438,84 @@ rangeChart($('#usedChart'), [
   {label:'15+ yrs / carbureted', lo:1000, hi:3500}
 ], {max:20000, ticks:[0,5000,10000,15000,20000], fmt:v=>'$'+(v/1000).toFixed(v%1000?1:0)+'k'});
 
+/* ---------- trailers ---------- */
+// Top-view diagram: front of the trailer at left, roughly to scale (8 px per foot).
+function sledTop(x, cy, L){
+  return `<g transform="translate(${x} ${cy}) scale(${L/80})"><rect x="0" y="-15.5" width="30" height="3.5" rx="1.75" fill="var(--ink-2)"/><rect x="0" y="12" width="30" height="3.5" rx="1.75" fill="var(--ink-2)"/><path d="M8 -2 Q12 -12 26 -12 L40 -10 L40 10 L26 12 Q12 12 8 2Z" fill="var(--accent)"/><rect x="38" y="-6" width="42" height="12" rx="2" fill="var(--ink-2)"/><rect x="44" y="-5" width="26" height="10" rx="4" fill="var(--ink)"/></g>`;
+}
+function tArrow(x1, x2, y, dashed, both){
+  const d = x2 > x1 ? 1 : -1, c = 'var(--good)';
+  const head = (x, dir) => `<path d="M${x} ${y} L${x-dir*7} ${y-5} L${x-dir*7} ${y+5}Z" fill="${c}"/>`;
+  return `<line x1="${both ? x1+d*5 : x1}" y1="${y}" x2="${x2-d*5}" y2="${y}" stroke="${c}" stroke-width="2.5" stroke-linecap="round"${dashed ? ' stroke-dasharray="4 4"' : ''}/>${head(x2, d)}${both ? head(x1, -d) : ''}`;
+}
+function trailerIcon(o){
+  const cy = 48, side = o.layout === 'side', W = side ? 67 : 56;
+  const x0 = side ? 58 : 50, x1 = x0 + o.len * 8, top = cy - W/2, bot = cy + W/2;
+  const rows = side ? [cy-17, cy+17] : [cy];
+  const enc = o.box === 'enclosed';
+  let s = `<svg viewBox="0 0 240 96" role="img" aria-label="Top view diagram">`;
+  s += `<path d="M14 ${cy} L${x0} ${top+4} M14 ${cy} L${x0} ${bot-4}" stroke="var(--ink-2)" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="12" cy="${cy}" r="4.5" fill="var(--ink)"/>`;
+  const wx = (x0 + x1)/2;
+  s += `<rect x="${wx-13}" y="${top-5}" width="26" height="5" rx="2" fill="var(--ink)"/><rect x="${wx-13}" y="${bot}" width="26" height="5" rx="2" fill="var(--ink)"/>`;
+  s += `<rect x="${x0}" y="${top}" width="${x1-x0}" height="${W}" rx="${enc ? 3 : 2}" fill="var(--surface-2)" stroke="${enc ? 'var(--ink)' : 'var(--ink-2)'}" stroke-width="${enc ? 3 : 1.5}"/>`;
+  if (o.vnose) s += `<path d="M${x0+1} ${top} L${x0-20} ${cy} L${x0+1} ${bot}" fill="var(--surface-2)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>`;
+  if (o.tilt) s += `<line x1="${wx}" y1="${top+3}" x2="${wx}" y2="${bot-3}" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="3 3"/>`;
+  if (o.rearRamp) s += `<rect x="${x1}" y="${top+5}" width="14" height="${W-10}" rx="2" fill="var(--data-soft)" stroke="var(--data)" stroke-width="1.5"/>`;
+  if (o.frontRamp === 'yes' && enc) s += `<rect x="${x0-14}" y="${top+5}" width="14" height="${W-10}" rx="2" fill="var(--data-soft)" stroke="var(--data)" stroke-width="1.5"/>`;
+  if (o.shield) s += `<path d="M${x0+3} ${top+3} L${x0-9} ${cy} L${x0+3} ${bot-3}" fill="none" stroke="var(--data)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>`;
+  const L = side ? 80 : 74;
+  if (side) rows.forEach(y => { s += sledTop(x0 + 6, y, L); });
+  else { s += sledTop(x0 - 14, cy, L); s += sledTop(x0 - 14 + L - 8, cy, L); }
+  if (o.box === 'clam') s += `<rect x="${x0+2}" y="${top+2}" width="${x1-x0-4}" height="${W-4}" rx="12" fill="var(--data)" fill-opacity=".14" stroke="var(--data)" stroke-width="1.5" stroke-dasharray="5 3"/>`;
+  const rx = x1 + (o.rearRamp ? 18 : 6);
+  rows.forEach(y => {
+    s += (o.frontRamp === 'yes' || o.frontRamp === 'some') ? tArrow(rx + 30, rx, y) : tArrow(rx, rx + 30, y, false, true);
+    if (o.frontRamp) s += tArrow(x0 - (enc ? 18 : 12), x0 - (enc ? 50 : 44), y + (side ? 0 : 0), o.frontRamp === 'some');
+  });
+  return s + '</svg>';
+}
+const trailers = [
+  {n:'Open tilt-bed', tag:'Side by side · the bed tilts to load', price:'$1.8k–$6k',
+   ic:{layout:'side', len:12, box:'open', tilt:true},
+   size:'101" wide × 10–12 ft deck', wt:'~450–700 lb', load:'Drive on at the rear, back off', tow:'Almost anything with a hitch',
+   pros:['The cheapest way to haul two sleds','Light and low, so it tows easily behind a small SUV and barely affects fuel economy','Simple, with little to break; easy to store and easy to resell'],
+   cons:['You have to back the sleds off, often onto ice or a snowbank','The sleds are fully exposed to salt, slush, and stones, so they need covers','No room for gear, and the tilt latch and pivot can freeze'],
+   brands:'Triton XT-101 tilt series · Aluma 8610T / 8612T · Karavan (steel and aluminum) · Floe · Mission'},
+  {n:'Open drive-on / drive-off', tag:'Side by side · drive straight through', price:'$3.5k–$7k',
+   ic:{layout:'side', len:12, box:'open', shield:true, frontRamp:'yes', rearRamp:true},
+   size:'101" wide × 12–14 ft deck', wt:'~600–900 lb', load:'On at the rear ramp, off over the front shield', tow:'Most SUVs and pickups',
+   pros:['No backing off: ride on, ride off','A front salt shield blocks most road spray','Still light and fairly affordable. It\'s the most popular style with trail riders'],
+   cons:['The sleds are still exposed from the sides and top, so covers are still a good idea','You need a clear lane in front of the trailer to unload','Costs $1k–$2k more than a similar tilt-bed'],
+   brands:'Aluma 8612D / 8612DH · Triton XT-QP ramp models · Floe VersaMax snowmobile · Mission MFS 101×12 · Karavan'},
+  {n:'Clamshell &amp; hybrid', tag:'Side by side · low hard or soft top', price:'$5.5k–$9.5k',
+   ic:{layout:'side', len:12, box:'clam', shield:true, frontRamp:'some', rearRamp:true},
+   size:'101" wide × 12–14 ft, roughly 4–5 ft tall', wt:'~900–1,500 lb', load:'Rear ramp; many are drive-through', tow:'Midsize SUV or pickup',
+   pros:['The sleds arrive clean, dry, and locked up, with no covers to wrestle','Lower and lighter than a full enclosed trailer, so less wind drag and better fuel economy','Some open trailers can take a soft or hard top later'],
+   cons:['Too low to stand in or change inside, with little room for gear','Lids, hinges, zippers, and gas struts can freeze or wear out','Priced close to a small enclosed trailer'],
+   brands:'Alcom SnoPro Hybrid 101×12 · Mission Crossover 2.0 · Amera-Lite Legacy Hybrid · Triton Elite with a top · add-on tops: Canvasworks SnoCap (~$2k–$2.5k)'},
+  {n:'Enclosed inline (V-nose)', tag:'Nose to tail · cargo-trailer style', price:'$6k–$15k',
+   ic:{layout:'inline', len:16, box:'enclosed', vnose:true, rearRamp:true},
+   size:'7 ft wide × 16–20 ft, plus the V-nose', wt:'~1,500–2,800 lb', load:'Rear ramp door; the rear sled comes out first', tow:'Full-size SUV or pickup',
+   pros:['Full protection and a lockable door, at the lowest price for an enclosed trailer','At 7 ft wide, it tows, parks, and backs up more easily than an 8.5-ft trailer','Doubles as a cargo or moving trailer the rest of the year'],
+   cons:['You have to unload the rear sled to reach the front one, unless the trailer has a front ramp door','Heavier, with more wind drag. A steel one rusts unless you rinse off the salt','Snowmelt pools inside, so look for floor drains and a sealed floor'],
+   brands:'Aluminum, built for sleds: Alcom / Mission, Lightning, SnoPro 7.5×14 drive-on/off · steel cargo: Carry-On, Continental Cargo, Homesteader, Look'},
+  {n:'Enclosed drive-on / drive-off', tag:'Side by side · front and rear ramp doors', price:'$9k–$20k',
+   ic:{layout:'side', len:14, box:'enclosed', frontRamp:'yes', rearRamp:true},
+   size:'8.5 ft wide × 12–16 ft', wt:'~1,800–3,000 lb', load:'Drive in at the rear, out the front', tow:'Full-size pickup; usually needs trailer brakes',
+   pros:['The easiest enclosed loading: both sleds drive straight through','Room for gear and fuel, a place to change, and options like heat, lighting, and cabinets','The best protection, and the sleds stay locked up overnight'],
+   cons:['The most expensive and heaviest option','At 8.5 ft wide and 6–7 ft tall, it catches crosswinds and burns more fuel','Needs a big tow vehicle, a big parking spot, and somewhere to store it'],
+   brands:'Alcom / Mission enclosed 101×12 · SnoPro SledLock · Alcom All Sport · Stealth · R&amp;R · Legend'}
+];
+$('#trailerCards').innerHTML = trailers.map(t => `<div class="card typecard"><div class="trailericon">${trailerIcon(t.ic)}</div><h3>${t.n}</h3><div class="tag">${t.tag}</div><div><span class="pill o">${t.price} new</span></div><dl><dt>Size</dt><dd>${t.size}</dd><dt>Empty</dt><dd>${t.wt}</dd><dt>Loading</dt><dd>${t.load}</dd><dt>Tow with</dt><dd>${t.tow}</dd></dl><ul class="pro">${t.pros.map(p => `<li>${p}</li>`).join('')}</ul><ul class="con">${t.cons.map(p => `<li>${p}</li>`).join('')}</ul><div class="ex"><b>Brands &amp; models:</b> ${t.brands}</div></div>`).join('')
+  + `<div class="card" style="background:var(--accent-soft);border-color:transparent"><h3>Which one for a first-timer?</h3><p class="small" style="color:var(--ink-2)">For two trail sleds and mostly day trips, an <b>aluminum drive-on/drive-off open trailer</b> with a salt shield is the best value. Add good covers. Choose a <b>tilt-bed</b> if your budget is tight or your tow vehicle is small.</p><p class="small" style="color:var(--ink-2)">Choose a <b>clamshell or hybrid</b> if you drive long, salty highways or park at motels overnight. Choose an <b>enclosed</b> trailer if you also want gear storage and a warm place to change, or a trailer that works as a general cargo hauler. Go side by side if you have a full-size truck, and inline if you don't.</p><p class="small" style="color:var(--ink-2);margin:0">Whatever you buy, add it to the <a href="#cost">cost calculator</a>.</p><p class="small" style="margin:14px 0 0"><b>About the diagrams:</b> they're top views, with the front of the trailer at left. Green arrows show which way the sleds drive on and off (dashed means some models). Blue marks ramps and salt shields.</p></div>`;
+rangeChart($('#trailerChart'), [
+  {label:'Open tilt-bed', lo:1800, hi:6000, note:'e.g. Triton XT12-101 tilt ~$3,200–$3,500 · Aluma 8612T ~$2,900–$3,700 · 2026 Aluma 8612D tilt with 15" wheels and a salt shield ~$6,000. Steel tilts sit at the low end.'},
+  {label:'Open drive-on / drive-off', lo:3500, hi:7000, note:'e.g. Aluma 8612DH ~$4,300 · Floe 102×12 snowmobile ~$5,200 · 2026 Aluma 8612D ramp model ~$6,100.'},
+  {label:'Clamshell &amp; hybrid', lo:5500, hi:9500, note:'e.g. SnoPro Hybrid 101×12 ~$6,300–$7,100 · Mission Crossover 2.0 101×12 ~$6,400–$7,000. A SnoCap soft top for an open trailer you already own is ~$2,000–$2,500.'},
+  {label:'Enclosed inline (V-nose)', sub:'7 ft wide', lo:6000, hi:15000, note:'e.g. steel 7×16 V-nose cargo trailers ~$6,000–$9,000 (Carry-On, Continental Cargo, Homesteader) · aluminum 7×16 snowmobile trailers ~$12,000–$14,000.'},
+  {label:'Enclosed drive-on / drive-off', sub:'8.5 ft wide', lo:9000, hi:20000, note:'e.g. Mission enclosed 101×12 ~$9,100 · SnoPro SledLock 2.0 101×12 ~$17,500.'}
+], {max:21000, ticks:[0,5000,10000,15000,20000], fmt:v=>'$'+(v/1000).toFixed(v%1000?1:0)+'k', table:'tblTrailer', tableHead:['Trailer style','Typical new price (USD)']});
+
 /* ---------- depreciation line chart ---------- */
 const dep = [[0,100],[1,80],[2,70],[3,62],[4,55],[5,49],[6,44],[7,40],[8,36],[10,29],[12,22],[15,15]];
 $('#tblDep').innerHTML = `<table><thead><tr><th>Age (years)</th><th>Value vs MSRP</th></tr></thead><tbody>${dep.map(d=>`<tr><td>${d[0]}</td><td>${d[1]}%</td></tr>`).join('')}</tbody></table>`;
@@ -1498,8 +1638,10 @@ const gloss = [
   ['Coupled / uncoupled','Whether the front and rear arms of the rear suspension move together (coupled) or independently.'],
   ['CVT','Continuously variable transmission: the primary and secondary clutches and the belt.'],
   ['Ditch-banging','Riding the snow-filled ditches along roads, where legal.'],
+  ['Drive-on / drive-off','A trailer with ramps at both ends, so sleds drive on at the back and off at the front without reversing. Sometimes shortened to DODO.'],
   ['E-TEC','Rotax direct-injection two-stroke engine technology (600R, 850, 850 Turbo R).'],
   ['EPS','Electric power steering, which reduces steering effort. Increasingly common.'],
+  ['GVWR','Gross vehicle weight rating: the most a trailer may weigh loaded, trailer included.'],
   ['Groomer','The machine (often run by volunteer clubs) that flattens trails into smooth corduroy.'],
   ['Heat exchanger','Aluminum coolers in the tunnel that cool liquid-cooled engines using snow thrown up by the track.'],
   ['Hyfax / slides','Plastic wear strips on the rear suspension rails that the track slides on. They need snow for lubrication.'],
@@ -1513,6 +1655,7 @@ const gloss = [
   ['Pipe','The tuned exhaust on a two-stroke, which is critical to its power.'],
   ['Preload','Spring tension setting that adjusts ride height and sag for rider weight.'],
   ['Riser','The handlebar mount. Taller risers suit standing riders.'],
+  ['Salt shield','A raised panel or nose cone at the front of an open trailer that blocks road spray from the tow vehicle.'],
   ['Sidehilling','Riding across a slope with the sled on its side edge. A core mountain skill.'],
   ['Skid / rear suspension','The rail, arm, and shock assembly inside the track.'],
   ['Ski stance','Center-to-center distance between the skis. Wide is stable, narrow is nimble.'],
