@@ -36,6 +36,9 @@ FIELDS = {
     "track_width_in": (NUM, True),
     "lug_height_in": (NUM, True),
     "ski_stance_in": (NUM, True),
+    "overall_length_in": (NUM, True),
+    "overall_width_in": (NUM, True),
+    "overall_height_in": (NUM, True),
     "dry_weight_lb": (NUM, True),
     "fuel_gal": (NUM, True),
     "mpg": (NUM, True),
@@ -60,7 +63,8 @@ FIELDS = {
 }
 
 # fields that may carry an estimate (see SCHEMA.md); prices are never estimated
-ESTIMABLE = {"hp", "dry_weight_lb", "displacement_cc", "track_length_in", "track_width_in", "lug_height_in", "ski_stance_in", "fuel_gal", "mpg", "range_mi", "top_speed_mph"}
+ESTIMABLE = {"hp", "dry_weight_lb", "displacement_cc", "track_length_in", "track_width_in", "lug_height_in", "ski_stance_in",
+             "overall_length_in", "overall_width_in", "overall_height_in", "fuel_gal", "mpg", "range_mi", "top_speed_mph"}
 
 # field: (min, max) sanity ranges; outside is an error
 RANGES = {
@@ -70,6 +74,9 @@ RANGES = {
     "track_width_in": (8, 26),
     "lug_height_in": (0.5, 3.5),
     "ski_stance_in": (25, 48),
+    "overall_length_in": (50, 170),
+    "overall_width_in": (15, 60),
+    "overall_height_in": (25, 75),
     "dry_weight_lb": (150, 900),
     "fuel_gal": (0.3, 15),
     "mpg": (5, 60),
@@ -189,6 +196,17 @@ def check_row(row, where, errors, warnings):
         warnings.append(f"{where}: mountain sled with {g('lug_height_in')}\" lugs")
     if g("segment") == "trail" and isinstance(g("track_length_in"), NUM) and g("track_length_in") > 146:
         warnings.append(f"{where}: trail sled with {g('track_length_in')}\" track")
+
+    # overall dimensions: all three or none, and consistent with the track and stance
+    dims = [g(k) for k in ("overall_length_in", "overall_width_in", "overall_height_in")]
+    if any(v is not None for v in dims) and any(v is None for v in dims):
+        warnings.append(f"{where}: only some of overall length/width/height are given")
+    length, width = dims[0], dims[1]
+    track, stance = g("track_length_in"), g("ski_stance_in")
+    if is_type(length, NUM) and is_type(track, NUM) and length < track / 2 + 15:
+        errors.append(f"{where}: overall_length_in {length} is too short for a {track}\" track")
+    if is_type(width, NUM) and is_type(stance, NUM) and width < stance:
+        errors.append(f"{where}: overall_width_in {width} is narrower than the {stance}\" ski stance")
 
 
 def main(argv):

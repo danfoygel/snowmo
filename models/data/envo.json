@@ -14,6 +14,9 @@
     "track_width_in": 10,
     "lug_height_in": null,
     "ski_stance_in": null,
+    "overall_length_in": 88.5,
+    "overall_width_in": 27.8,
+    "overall_height_in": 41.4,
     "dry_weight_lb": 197,
     "fuel_gal": null,
     "mpg": null,
@@ -39,7 +42,7 @@
     "source_url": "https://envodrive.com/en-us/products/moonbike",
     "image": "img/envo-moonbike.webp",
     "verified": "2026-12-02",
-    "notes": "Electric snow bike: one steerable front ski on a suspension fork, a single rear track, seated rider. 3 kW rated direct-drive motor (170 Nm peak torque); hp converted from the rated figure. Top speed 42 km/h (26 mph); powder up to 30 cm (12 in). Range: ENVO quotes 16–32 km (10–20 mi) on one battery. Weight 197 lb with this battery (163 lb without). Sold direct by ENVO Drive Systems (Canada), which bought the French maker MoonBikes in 2025; ENVO doesn't use model years, so this is the current model. Ships worldwide from moonbikes.com, but ENVO publishes no EUR price."
+    "notes": "Electric snow bike: one steerable front ski on a suspension fork, a single rear track, seated rider. 3 kW rated direct-drive motor (170 Nm peak torque); hp converted from the rated figure. Top speed 42 km/h (26 mph); powder up to 30 cm (12 in). Range: ENVO quotes 16–32 km (10–20 mi) on one battery. Weight 197 lb with this battery (163 lb without). Sold direct by ENVO Drive Systems (Canada), which bought the French maker MoonBikes in 2025; ENVO doesn't use model years, so this is the current model. Ships worldwide from moonbikes.com, but ENVO publishes no EUR price. Overall width is 70.5 cm (27.8 in.); ENVO's 57 cm figure is across the footpegs."
   },
   {
     "id": "envo-moonbike-3kw-dual-5kwh-77",
@@ -56,6 +59,9 @@
     "track_width_in": 10,
     "lug_height_in": null,
     "ski_stance_in": null,
+    "overall_length_in": 88.5,
+    "overall_width_in": 27.8,
+    "overall_height_in": 41.4,
     "dry_weight_lb": 217,
     "fuel_gal": null,
     "mpg": null,
@@ -81,6 +87,6 @@
     "source_url": "https://envodrive.com/en-us/products/moonbike",
     "image": "img/envo-moonbike.webp",
     "verified": "2026-12-02",
-    "notes": "Same Moonbike with two standard 2.5 kWh batteries. ENVO's rated range of 64 km (40 mi) is for the dual battery, up to about 3 hours of riding. Weight 217 lb with both batteries. Sold direct by ENVO Drive Systems (Canada); no model years, so this is the current model."
+    "notes": "Same Moonbike with two standard 2.5 kWh batteries. ENVO's rated range of 64 km (40 mi) is for the dual battery, up to about 3 hours of riding. Weight 217 lb with both batteries. Sold direct by ENVO Drive Systems (Canada); no model years, so this is the current model. Overall width is 70.5 cm (27.8 in.); ENVO's 57 cm figure is across the footpegs."
   }
 ]

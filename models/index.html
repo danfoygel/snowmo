@@ -244,6 +244,36 @@ dialog::backdrop{background:rgba(5,12,21,.55)}
 .cmp-table thead td{font-weight:600;vertical-align:bottom}
 .cphoto{width:100%;max-width:220px;height:auto;aspect-ratio:8/5;margin-bottom:8px}
 .cmp-table td.best{color:var(--good);font-weight:700}
+.szsw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:0}
+/* size drawing in the compare dialog */
+.szwrap{padding:14px 18px 4px;border-bottom:1px solid var(--line)}
+.szhead{display:flex;align-items:baseline;gap:10px}
+.szhead h3{margin:0;font-size:1.05rem}
+.szlegend{display:flex;flex-wrap:wrap;gap:6px 8px;margin:8px 0 6px}
+.szk{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font:inherit;font-size:.84rem;color:var(--ink);background:var(--surface-2);border:1px solid var(--line);border-radius:10px;padding:5px 10px;text-align:left;cursor:default}
+.szk i{width:12px;height:12px;border-radius:3px;flex:none}
+.szk.off{opacity:.65}
+.szk.off i{border:1px dashed var(--muted)}
+.szk .sub{color:var(--muted)}
+.szv{font-variant-numeric:tabular-nums;color:var(--ink-2)}
+.szscroll{overflow-x:auto}
+.szd{display:block;width:100%;min-width:620px;max-width:900px;height:auto;margin:0 auto}
+.szd .grid{stroke:var(--line);stroke-width:.6;vector-effect:non-scaling-stroke;fill:none}
+.szd .base{stroke:var(--ink-2);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.szd .ctr{stroke:var(--muted);stroke-width:.8;stroke-dasharray:6 3 1.5 3;vector-effect:non-scaling-stroke}
+.szd text{fill:var(--muted);font-family:inherit}
+.szd .tk{font-size:3px}
+.szd .vt{font-size:3.6px;font-weight:700;fill:var(--ink-2);text-transform:uppercase;letter-spacing:.06em}
+.szd .sz path{fill:none;stroke:var(--sc);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.szd .sz{transition:opacity .15s}
+.szd .sz path.b{fill:var(--sc);fill-opacity:.07}
+.szd .sz path.l{stroke-width:1.2}
+.szd .sz path.h{stroke-dasharray:4 3;stroke-width:1.1}
+.szwrap.pick .sz{opacity:.18}
+.szwrap.pick .sz.on{opacity:1}
+.szwrap.pick .sz.on path{stroke-width:2.4}
+.szwrap.pick .sz.on path.b{fill-opacity:.14}
+.szn{margin:4px 0 10px}
 
 /* scatterplot */
 [hidden]{display:none!important}
@@ -484,7 +514,10 @@ const dsNote = () => `Deep-snow index: ${DS.parts.map(p => `${p.label.toLowerCas
 const DS_EST = ['ds', 'hp', 'dry_weight_lb', 'fuel_gal', 'lug_height_in'];
 
 /* ---------- estimates ---------- */
-const EST_LABEL = {hp:'Horsepower', dry_weight_lb:'Dry weight', displacement_cc:'Displacement', track_length_in:'Track length', track_width_in:'Track width', lug_height_in:'Lug height', ski_stance_in:'Ski stance', fuel_gal:'Fuel', mpg:'Fuel economy', range_mi:'Range', top_speed_mph:'Top speed'};
+const EST_LABEL = {hp:'Horsepower', dry_weight_lb:'Dry weight', displacement_cc:'Displacement', track_length_in:'Track length', track_width_in:'Track width', lug_height_in:'Lug height', ski_stance_in:'Ski stance', overall_length_in:'Overall length', overall_width_in:'Overall width', overall_height_in:'Overall height', fuel_gal:'Fuel', mpg:'Fuel economy', range_mi:'Range', top_speed_mph:'Top speed'};
+const DIM_KEYS = ['overall_length_in', 'overall_width_in', 'overall_height_in'];
+const hasDims = r => DIM_KEYS.every(k => r[k] != null);
+const fmtDims = r => hasDims(r) ? DIM_KEYS.map(k => fmtIn(r[k])).join(' × ') : null;
 // 'gp' (ground pressure) and 'ds' (deep-snow index) are computed on the page, so they are always estimates
 const CALC_NOTE = {gp:() => gpNote(), ds:() => dsNote()};
 const isEst = (r, k) => !!CALC_NOTE[k] || !!(r.estimated && r.estimated[k] && r[k] != null);
@@ -519,6 +552,10 @@ const COLS = [
   {k:'track_width_in', label:'Width', num:true, f:fmtNum, unit:'″', est:['track_width_in'], sort:r => r.track_width_in, cell:r => withEst(fmtIn(r.track_width_in), r, 'track_width_in')},
   {k:'lug_height_in', label:'Lug', num:true, f:fmtNum, unit:'″', est:['lug_height_in'], sort:r => r.lug_height_in, cell:r => withEst(fmtIn(r.lug_height_in), r, 'lug_height_in')},
   {k:'ski_stance_in', label:'Stance', num:true, f:fmtNum, unit:'″', est:['ski_stance_in'], sort:r => r.ski_stance_in, cell:r => withEst(fmtIn(r.ski_stance_in), r, 'ski_stance_in'), hidden:true},
+  ...[['overall_length_in', 'Length', 'Overall length, as the brand publishes it (BRP leaves out the snow flap).'],
+      ['overall_width_in', 'Overall width', 'Overall width at the narrowest ski stance.'],
+      ['overall_height_in', 'Height', 'Overall height, usually to the top of the windshield or handlebar riser.']].map(([k, label, title]) =>
+    ({k, label, title, num:true, f:fmtNum, unit:'″', est:[k], sort:r => r[k], cell:r => withEst(fmtIn(r[k]), r, k), hidden:true})),
   {k:'dry_weight_lb', label:'Dry wt', num:true, f:v => v.toLocaleString('en-US'), unit:' lb', est:['dry_weight_lb'], sort:r => r.dry_weight_lb, cell:r => r.dry_weight_lb == null ? null : withEst(`${r.dry_weight_lb.toLocaleString('en-US')} lb`, r, 'dry_weight_lb')},
   {k:'lbhp', label:'lb / hp', num:true, f:v => v.toFixed(1), est:['hp', 'dry_weight_lb'], sort:lbPerHp, cell:r => { const v = lbPerHp(r); return v == null ? null : withEst(v.toFixed(1), r, 'hp', 'dry_weight_lb'); }, title:'Dry weight per horsepower. Lower is quicker.'},
   {k:'top_speed_mph', label:'Top speed', num:true, unit:() => ` ${speedUnit()}`, est:['top_speed_mph'], sort:speedVal, cell:r => withEst(fmtSpeed(r), r, 'top_speed_mph'), title:'Top speed, stock, on flat hardpack. Rarely published, so usually estimated from the engine and track; hover est. for the source.'},
@@ -599,6 +636,9 @@ const RANGES = [
   {k:'lug', label:'Lug height', unit:'in', step:0.05, get:r => r.lug_height_in},
   {k:'wt', label:'Dry weight', unit:'lb', step:10, get:r => r.dry_weight_lb},
   {k:'stance', label:'Ski stance', unit:'in', step:0.5, get:r => r.ski_stance_in},
+  {k:'len', label:'Overall length', unit:'in', step:1, get:r => r.overall_length_in},
+  {k:'wid', label:'Overall width', unit:'in', step:0.5, get:r => r.overall_width_in},
+  {k:'ht', label:'Overall height', unit:'in', step:1, get:r => r.overall_height_in},
   {k:'range', label:'Range', unit:() => metric() ? 'km' : 'mi', step:10, get:rangeVal},
   {k:'speed', label:'Top speed', unit:speedUnit, step:5, get:speedVal},
   {k:'gp', label:'Ground pressure', unit:gpUnit, step:() => metric() ? 0.1 : 0.01, get:gpVal},
@@ -832,7 +872,7 @@ function detailHTML(r) {
     ['Family', r.family], ['Segment', SEG_LABEL[r.segment]], ['Engine', `${r.engine} (${r.engine_type}${r.turbo ? ', turbo' : ''})`],
     ['Displacement', r.displacement_cc && `${r.displacement_cc} cc`, ['displacement_cc']], ['Horsepower', r.hp && `${r.hp}`, ['hp']],
     ['Track', [fmtIn(r.track_length_in), fmtIn(r.track_width_in), fmtIn(r.lug_height_in)].map(v => v ?? '?').join(' × '), ['track_length_in', 'track_width_in', 'lug_height_in']],
-    ['Ski stance', fmtIn(r.ski_stance_in), ['ski_stance_in']], ['Dry weight', r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
+    ['Ski stance', fmtIn(r.ski_stance_in), ['ski_stance_in']], ['Size (L × W × H)', fmtDims(r), DIM_KEYS], ['Dry weight', r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
     ['Top speed', fmtSpeed(r), ['top_speed_mph']], [`Ground pressure (${riderShown()} rider)`, fmtGp(r), GP_EST],
     [`Deep-snow index (${riderShown()} rider)`, fmtDs(r), DS_EST],
     ['Fuel', r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']], ['Fuel economy', fmtEcon(r), ['mpg']], ['Range', fmtRangeV(r), ['range_mi', 'mpg']],
@@ -998,6 +1038,9 @@ const AXES = [
   {k:'track_width_in', label:'Track width', unit:'in', get:r => r.track_width_in, est:['track_width_in']},
   {k:'lug_height_in', label:'Lug height', unit:'in', get:r => r.lug_height_in, est:['lug_height_in']},
   {k:'ski_stance_in', label:'Ski stance', unit:'in', get:r => r.ski_stance_in, est:['ski_stance_in']},
+  {k:'overall_length_in', label:'Overall length', unit:'in', get:r => r.overall_length_in, est:['overall_length_in']},
+  {k:'overall_width_in', label:'Overall width', unit:'in', get:r => r.overall_width_in, est:['overall_width_in']},
+  {k:'overall_height_in', label:'Overall height', unit:'in', get:r => r.overall_height_in, est:['overall_height_in']},
   {k:'dry_weight_lb', label:'Dry weight', unit:'lb', get:r => r.dry_weight_lb, est:['dry_weight_lb']},
   {k:'lbhp', label:'Weight per hp', unit:'lb/hp', get:lbPerHp, fmt:v => v.toFixed(1), est:['hp', 'dry_weight_lb']},
   {k:'top_speed_mph', label:'Top speed', unit:speedUnit, get:speedVal, est:['top_speed_mph']},
@@ -1252,6 +1295,118 @@ function showSelected() {
     <button class="themebtn" type="button" data-pclose aria-label="Close details">✕</button></div>${detailHTML(r)}</div>`;
 }
 
+/* ---------- size drawing (compare) ---------- */
+// The compared sleds drawn over each other, to scale, in three views: side, top (under the side view, sharing its
+// length axis) and front (beside it, sharing its height). Ski tips line up at the left. The outlines are schematic:
+// a generic sled for its segment, stretched to the row's overall length, width and height and laid out with its track
+// length, track width and ski stance. They show size and proportion, not the real bodywork. See models/SCHEMA.md.
+function sledGeom(r) {
+  const L = r.overall_length_in, W = r.overall_width_in, H = r.overall_height_in;
+  const bike = r.segment === 'snow-bike';                                    // one front ski
+  const tall = r.segment === 'mountain' || bike;                             // the handlebar, not the windshield, is the top
+  const tw = Math.min(r.track_width_in || 15, W - 4);
+  const th = Math.min(0.3 * H, 10 + (r.lug_height_in || 1.25));              // track height including lugs
+  const tl = Math.min(0.62 * L, Math.max(0.36 * L, r.track_length_in / 2 - 6)); // ground-to-top run of the track loop, side on
+  const tr = L - 2.5, tf = tr - tl;
+  const skiL = bike ? 0.34 * L : Math.min(0.33 * L, 44), skiHalf = bike ? 4 : 3;
+  const zc = bike ? 0 : Math.min((r.ski_stance_in || W - 2 * skiHalf - 3) / 2, W / 2 - skiHalf); // ski center line
+  // overall width is set by the skis, or by the handlebar when it sticks out past them
+  const hb = W / 2 - (zc + skiHalf) > 1 ? W / 2 : Math.min(19, W / 2 - 1);
+  return {L, W, H, bike, tall, tw, th, tl, tr, tf, skiL, skiHalf, zc, hb,
+    hbX:(bike ? 0.24 : tall ? 0.42 : 0.46) * L, hbY:tall ? H : 0.74 * H, shield:tall ? 0.8 * H : H,
+    seatY:0.62 * H, seatEnd:(r.seats === 2 ? 0.88 : 0.8) * L,
+    bodyHalf:Math.min(W / 2 - 3, bike ? 7 : 15), boardHalf:Math.min(W / 2 - 2, tw / 2 + 8), tunHalf:tw / 2 + 1.5};
+}
+// Shapes for one sled in model inches: side (x along, y up), top (x along, z across), front (z across, y up).
+// cls: b = body (lightly filled), l = line, h = hidden (dashed)
+function sledShapes(g) {
+  const {L, H, bike, th, tl, tr, tf, skiL, skiHalf, zc, hb, hbX, hbY, shield, seatY, seatEnd, bodyHalf, boardHalf, tunHalf, tw} = g;
+  const sides = bike ? [0] : [-1, 1];
+  const mirror = half => [...half, ...half.slice().reverse().map(([a, b]) => [a, -b])];
+  const mirrorZ = half => [...half, ...half.slice().reverse().map(([z, y]) => [-z, y])];
+  const R = th / 2, arc = [];
+  for (let k = 0; k <= 8; k++) { const a = -Math.PI / 2 + k / 8 * Math.PI; arc.push([tr - R + R * Math.cos(a), R + R * Math.sin(a)]); }
+  const side = [
+    {cls:'b', pts:[[skiL, 0], [5, 0], [1.2, 2.5], [0, 6.5], [1.6, 6.8], [3.2, 2], [skiL, 1.6]]},
+    {cls:'b', pts:[[tf, th * 0.6], [tf + 0.2 * tl, 0], ...arc, [tf + 0.15 * tl, th]]},
+  ];
+  if (bike) {
+    side.push({cls:'b', pts:[[0.27 * L, 0.55 * H], [0.36 * L, 0.7 * H], [0.46 * L, seatY + 0.04 * H], [0.5 * L, seatY], [0.82 * L, seatY], [L, th + 8], [L, th + 2], [tf, th + 2], [0.32 * L, 0.38 * H]]},
+      {cls:'l', open:true, pts:[[skiL * 0.5, 1.6], [0.27 * L, 0.6 * H], [hbX, hbY]]});
+  } else {
+    const back = r2 => r2 ? [[seatEnd - 0.05 * L, seatY], [seatEnd - 0.03 * L, seatY + 0.1 * H], [seatEnd, seatY + 0.1 * H]] : [[seatEnd - 0.03 * L, seatY]];
+    side.push({cls:'b', pts:[[0.03 * L, 0.17 * H], [0.012 * L, 0.3 * H], [0.06 * L, 0.4 * H], [0.2 * L, 0.52 * H], [0.33 * L, 0.58 * H], [0.4 * L, shield], [0.45 * L, 0.68 * H],
+      [0.5 * L, seatY + 0.02 * H], [0.56 * L, seatY], ...back(seatEnd > 0.85 * L), [seatEnd + 0.01 * L, seatY - 0.06 * H], [Math.min(seatEnd + 0.03 * L, L - 6), th + 6],
+      [L, th + 6], [L, th + 2], [tf, th + 2], [tf - 0.04 * L, 0.2 * H], [0.3 * L, 0.15 * H], [0.08 * L, 0.13 * H]]},
+      {cls:'l', open:true, pts:[[skiL * 0.55, 1.6], [skiL * 0.55 + 3, 0.27 * H]]},
+      {cls:'l', open:true, pts:[[hbX + 4, 0.6 * H], [hbX, hbY], [hbX - 2, hbY]]});
+  }
+  const top = sides.map(s => ({cls:'b', pts:[[0, s * zc], [3, s * zc - skiHalf], [skiL, s * zc - skiHalf], [skiL, s * zc + skiHalf], [3, s * zc + skiHalf]]}));
+  top.push({cls:'b', pts:mirror(bike
+    ? [[0.22 * L, 3], [0.45 * L, bodyHalf], [0.85 * L, bodyHalf], [L, tunHalf]]
+    : [[0.012 * L, 5], [0.07 * L, bodyHalf * 0.8], [0.25 * L, bodyHalf], [0.4 * L, bodyHalf], [0.47 * L, boardHalf], [seatEnd, boardHalf], [seatEnd + 0.02 * L, tunHalf], [L, tunHalf]])},
+    {cls:'l', pts:[[0.5 * L, 8], [seatEnd, 8], [seatEnd, -8], [0.5 * L, -8]]},
+    {cls:'l', open:true, pts:[[hbX, -hb], [hbX, hb]]},
+    {cls:'h', pts:[[tf, tw / 2], [tr, tw / 2], [tr, -tw / 2], [tf, -tw / 2]]});
+  if (!bike) for (const s of sides) {
+    const x = skiL * 0.55;
+    top.push({cls:'l', open:true, pts:[[x - 5, s * bodyHalf * 0.7], [x, s * zc], [x + 5, s * bodyHalf * 0.7]]});
+  }
+  const front = [{cls:'b', pts:[[-tw / 2, 0], [tw / 2, 0], [tw / 2, th], [-tw / 2, th]]}];
+  for (const s of sides) front.push({cls:'b', pts:[[s * zc - skiHalf, 0], [s * zc + skiHalf, 0], [s * zc + skiHalf, 5], [s * zc - skiHalf, 5]]});
+  front.push({cls:'b', pts:mirrorZ(bike
+    ? [[6, th + 2], [7, 0.62 * H], [5, 0.7 * H]]
+    : [[bodyHalf, 0.16 * H], [bodyHalf + 0.5, 0.42 * H], [bodyHalf - 1.5, 0.56 * H], [Math.min(10, bodyHalf - 2), 0.6 * H], [7, shield]])},
+    {cls:'l', open:true, pts:[[-hb, hbY], [hb, hbY]]});
+  if (g.tall) front.push({cls:'l', open:true, pts:[[0, 0.6 * H], [0, hbY]]});
+  if (!bike) for (const s of sides) front.push({cls:'l', open:true, pts:[[s * 9, 0.19 * H], [s * zc, 0.17 * H], [s * zc, 0.24 * H], [s * 9, 0.27 * H]]});
+  return {side, top, front};
+}
+function sizeDrawing(items) {
+  const drawn = items.map((r, i) => ({r, i})).filter(d => hasDims(d.r));
+  if (!drawn.length) return '';
+  drawn.forEach(d => { d.g = sledGeom(d.r); d.s = sledShapes(d.g); });
+  const maxL = Math.max(...drawn.map(d => d.g.L)), maxW = Math.max(...drawn.map(d => d.g.W)), maxH = Math.max(...drawn.map(d => d.g.H));
+  // layout in inches: one unit = 1 inch everywhere, so all three views share a scale
+  const pad = 3, lab = 8, axisW = 10, gap = 14, tick = 7;
+  const x0 = pad + axisW, ground = pad + lab + maxH, fcx = x0 + maxL + gap + maxW / 2;
+  const tcy = ground + tick + lab + maxW / 2;
+  const VW = fcx + maxW / 2 + pad, VH = tcy + maxW / 2 + tick + pad;
+  const map = {side:(x, y) => [x0 + x, ground - y], top:(x, z) => [x0 + x, tcy + z], front:(z, y) => [fcx + z, ground - y]};
+  const d = (m, pts, open) => 'M' + pts.map(p => m(...p).map(v => v.toFixed(2)).join(' ')).join('L') + (open ? '' : 'Z');
+  const ft = v => v === 0 ? '0' : `${v / 12} ft`;
+  const lines = [], text = [];
+  for (let x = 0; x <= maxL; x += 12) {
+    lines.push(`M${x0 + x} ${ground - maxH}V${ground}`, `M${x0 + x} ${tcy - maxW / 2}V${tcy + maxW / 2}`);
+    if (x % 24 === 0) text.push(`<text class="tk" x="${x0 + x}" y="${tcy + maxW / 2 + 5}" text-anchor="middle">${ft(x)}</text>`);
+  }
+  for (let y = 12; y <= maxH; y += 12) {
+    lines.push(`M${x0} ${ground - y}H${x0 + maxL}`, `M${fcx - maxW / 2} ${ground - y}H${fcx + maxW / 2}`);
+    text.push(`<text class="tk" x="${x0 - 1.5}" y="${ground - y + 1.1}" text-anchor="end">${ft(y)}</text>`);
+  }
+  for (let z = 12; z <= maxW / 2; z += 12) lines.push(`M${fcx - z} ${ground - maxH}V${ground}`, `M${fcx + z} ${ground - maxH}V${ground}`, `M${x0} ${tcy - z}H${x0 + maxL}`, `M${x0} ${tcy + z}H${x0 + maxL}`);
+  const base = `M${x0 - 2} ${ground}H${x0 + maxL + 2}M${fcx - maxW / 2 - 2} ${ground}H${fcx + maxW / 2 + 2}`;
+  const center = `M${x0 - 2} ${tcy}H${x0 + maxL + 2}M${fcx} ${ground - maxH}V${ground + 2}`;
+  const titles = [[x0, pad + 5, 'Side'], [x0, tcy - maxW / 2 - 3, 'Top'], [fcx - maxW / 2, pad + 5, 'Front']]
+    .map(([x, y, t]) => `<text class="vt" x="${x}" y="${y}">${t}</text>`).join('');
+  const sleds = drawn.map(({s, i}) => `<g class="sz" data-sz="${i}" style="--sc:${PAL[i]}">${['side', 'top', 'front'].map(v =>
+    s[v].map(p => `<path class="${p.cls}" d="${d(map[v], p.pts, p.open)}"/>`).join('')).join('')}</g>`).join('');
+  const legend = items.map((r, i) => {
+    const name = `<b>${esc(r.model)}</b> <span class="sub">${esc(r.engine)} · ${fmtIn(r.track_length_in)}</span>`;
+    return hasDims(r)
+      ? `<button type="button" class="szk" data-sz="${i}"><i style="background:${PAL[i]}"></i>${name}<span class="szv">${esc(fmtDims(r))}${estMark(r, ...DIM_KEYS)}</span></button>`
+      : `<span class="szk off"><i></i>${name}<span class="szv">not drawn: ${DIM_KEYS.filter(k => r[k] == null).map(k => EST_LABEL[k].toLowerCase()).join(', ')} unknown</span></span>`;
+  }).join('');
+  return `<section class="szwrap" aria-labelledby="szTitle">
+    <div class="szhead"><h3 id="szTitle">Size, to scale</h3><span class="small muted">L × W × H</span></div>
+    <div class="szlegend">${legend}</div>
+    <div class="szscroll"><svg class="szd" viewBox="0 0 ${VW.toFixed(1)} ${VH.toFixed(1)}" role="img" aria-label="${esc(`Side, top and front outlines of ${drawn.map(x => x.r.model).join(', ')}, drawn over each other to scale. Their overall sizes are listed above the drawing.`)}">
+      <path class="grid" d="${lines.join('')}"/><path class="base" d="${base}"/><path class="ctr" d="${center}"/>${titles}${text.join('')}${sleds}
+    </svg></div>
+    <p class="small muted szn">Outlines are schematic: a generic shape for each sled's segment, stretched to its published overall length, width and height and laid out with its track length, track width and ski stance, so they show size and proportion, not the real bodywork. Ski tips line up at the left; the grid is in 1 ft squares. In the top view, the dashed box is the track under the tunnel. Hover a sled above to pick it out.</p>
+  </section>`;
+}
+
 /* ---------- compare ---------- */
 function openCompare() {
   const items = state.cmp.map(id => BY_ID[id]).filter(Boolean);
@@ -1266,6 +1421,7 @@ function openCompare() {
     [`Deep-snow index (${riderShown()} rider)`, dsVal, 'max', fmtDs, DS_EST],
     ['Track length', r => r.track_length_in, null, r => fmtIn(r.track_length_in), ['track_length_in']], ['Track width', r => r.track_width_in, null, r => fmtIn(r.track_width_in), ['track_width_in']],
     ['Lug height', r => r.lug_height_in, null, r => fmtIn(r.lug_height_in), ['lug_height_in']], ['Ski stance', r => r.ski_stance_in, null, r => fmtIn(r.ski_stance_in), ['ski_stance_in']],
+    ...DIM_KEYS.map(k => [EST_LABEL[k], r => r[k], null, r => fmtIn(r[k]), [k]]),
     ['Fuel', r => r.fuel_gal, 'max', r => r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']],
     ['Fuel economy', econVal, metric() ? 'min' : 'max', fmtEcon, ['mpg']], ['Range', rangeVal, 'max', fmtRangeV, ['range_mi', 'mpg']], ['Seats', r => r.seats],
     ['Reverse', r => r.reverse], ['Electric start', r => r.electric_start == null ? null : r.electric_start ? 'Standard' : 'Optional / no'],
@@ -1282,8 +1438,15 @@ function openCompare() {
       return `<td class="${target != null && vals[i] === target ? 'best' : ''}">${shown == null || shown === '' ? na : esc(shown) + (ek ? estMark(r, ...ek) : '')}</td>`;
     }).join('')}</tr>`;
   }).join('');
-  $('#cmpBody').innerHTML = `<table class="cmp-table"><thead><tr><th></th>${items.map(r => `<td>${photo(r, 'cphoto', 220, 138, { lazy: false, decorative: true })}${esc(r.model)}<div class="sub">${esc(r.engine)} · ${fmtIn(r.track_length_in)}</div><a class="small" href="${esc(r.source_url)}" target="_blank" rel="noopener">Official page ↗</a></td>`).join('')}</tr></thead><tbody>${body}</tbody></table>
+  $('#cmpBody').innerHTML = sizeDrawing(items) + `<table class="cmp-table"><thead><tr><th></th>${items.map((r, i) => `<td>${photo(r, 'cphoto', 220, 138, { lazy: false, decorative: true })}${hasDims(r) ? `<i class="szsw" style="background:${PAL[i]}" title="This sled's color in the size drawing"></i>` : ''}${esc(r.model)}<div class="sub">${esc(r.engine)} · ${fmtIn(r.track_length_in)}</div><a class="small" href="${esc(r.source_url)}" target="_blank" rel="noopener">Official page ↗</a></td>`).join('')}</tr></thead><tbody>${body}</tbody></table>
     <p class="small muted" style="padding:0 18px 14px">Green marks the best value in rows where higher or lower is clearly better. <span class="est">est.</span> marks an estimate rather than a manufacturer figure; hover it for the source.</p>`;
+  // hovering or focusing a sled in the size legend picks out its outlines
+  const sz = $('#cmpBody .szwrap');
+  if (sz) for (const k of sz.querySelectorAll('button.szk')) {
+    const on = v => { sz.classList.toggle('pick', v); for (const g of sz.querySelectorAll('.sz')) g.classList.toggle('on', v && g.dataset.sz === k.dataset.sz); };
+    k.addEventListener('pointerenter', () => on(true)); k.addEventListener('pointerleave', () => on(false));
+    k.addEventListener('focus', () => on(true)); k.addEventListener('blur', () => on(false));
+  }
   $('#cmpDlg').showModal();
 }
 
@@ -1296,7 +1459,7 @@ function downloadCSV() {
   const speedKey = metric() ? 'top_speed_kmh' : 'top_speed_mph';
   const dsKey = `deep_snow_index_est_${riderShown().replace(' ', '')}_rider`;
   const calc = {[gpKey]: gpVal, [dsKey]: dsVal, deep_snow_band_est: r => dsBand(dsVal(r)), [speedKey]: speedVal};
-  const keys = ['brand','family','model','segment','engine','engine_type','turbo','displacement_cc','hp','track_length_in','track_width_in','lug_height_in','ski_stance_in','dry_weight_lb',gpKey,dsKey,'deep_snow_band_est','fuel_gal','mpg','range_mi',speedKey,'seats','reverse','electric_start','display',`msrp_${cur}`,...(cur === 'eur' ? ['eur_from'] : []),'spring_only','markets','model_year','estimated','source_url','verified','notes'];
+  const keys = ['brand','family','model','segment','engine','engine_type','turbo','displacement_cc','hp','track_length_in','track_width_in','lug_height_in','ski_stance_in',...DIM_KEYS,'dry_weight_lb',gpKey,dsKey,'deep_snow_band_est','fuel_gal','mpg','range_mi',speedKey,'seats','reverse','electric_start','display',`msrp_${cur}`,...(cur === 'eur' ? ['eur_from'] : []),'spring_only','markets','model_year','estimated','source_url','verified','notes'];
   const cell = v => { if (v == null) return ''; if (Array.isArray(v)) v = v.join(' ');
     else if (typeof v === 'object') v = Object.entries(v).map(([k, src]) => `${k}: ${src}`).join(' | '); v = String(v); return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };
   const csv = [keys.join(','), ...rows.map(r => keys.map(k => cell(calc[k] ? calc[k](r) : r[k])).join(','))].join('\n');
