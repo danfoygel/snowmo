@@ -104,6 +104,18 @@ Only governed youth sleds and a few electrics have a published top speed (Polari
 
 This is for comparing sleds, not a promise: elevation, snow, temperature, rider weight, clutching and studs all move it 10 mph or more, and on a trail you rarely use it.
 
+## Overall dimensions
+
+`overall_length_in`, `overall_width_in` and `overall_height_in` are the brand's published overall length, width and height for that configuration, from its 2027 spec page or spec sheet. Millimetres are converted (÷ 25.4) and rounded to 0.1 in. Where a sheet gives both, the more precise figure is used (Lynx's North American sheets round inches to whole numbers, so their millimetres are converted), and where the two disagree by more than rounding, the millimetres win. They usually change with the track length, track width and ski stance, and sometimes with the trim (a taller windshield, riser or rack), so check each configuration rather than copying a sibling.
+
+- **Length:** BRP's figures leave out the snow flap; other brands don't say.
+- **Width:** at the stance in `ski_stance_in`. Where the stance adjusts and the brand gives one width for all settings, that width is used and the row's notes don't repeat it; where it gives a range, the narrowest.
+- **Height:** as published. It's usually to the top of the windshield or the handlebar riser, whichever is higher.
+
+When a figure isn't published for 2027, it's estimated like any other value (see "Estimates") and listed in `estimated`. Validation warns when only some of the three are given, and fails when the length is too short for the track or the width is narrower than the ski stance.
+
+The compare dialog draws the compared sleds over each other in side, top and front views, to scale. The outlines are schematic: each is a generic sled shape for its segment, stretched to the row's overall length, width and height and placed using its track length, track width and ski stance. They show size and proportion, not the real bodywork.
+
 ## Photos
 
 Each model has one studio photo in `models/img/`, taken from the manufacturer's own site: a front three-quarter view on a transparent background (Ski-Doo and Lynx "34F" studio shots, Polaris vehicle-card renders, Arctic Cat "3-4" shots, Taiga's 315° render). Every file is normalized to the same 640×400 transparent WebP: trimmed to the sled, scaled to fit with a 16 px margin, centered, and standing on a common ground line. Where a brand doesn't publish a three-quarter view the closest studio angle is used (Arctic Cat ZR 200 and ENVO Moonbike: side profile). Arctic Cat's three-quarter shots face front-left while the other brands face front-right; they are left as published rather than mirrored, so decals read correctly. `models/img/sources.json` records the official URL each file came from.
@@ -126,6 +138,9 @@ Each model has one studio photo in `models/img/`, taken from the manufacturer's 
 | `track_width_in` | number or null | yes | Inches, e.g. `15`, `16`, `20`, `24`. |
 | `lug_height_in` | number or null | yes | Inches, e.g. `1.25`, `1.6`, `2.6`, `3`. |
 | `ski_stance_in` | number or null | yes | Inches, center to center. If adjustable, the narrowest setting. |
+| `overall_length_in` | number or null | yes | Overall length in inches, as the brand publishes it (see "Overall dimensions"). |
+| `overall_width_in` | number or null | yes | Overall width in inches, at the stance in `ski_stance_in`. |
+| `overall_height_in` | number or null | yes | Overall height in inches. |
 | `dry_weight_lb` | number or null | yes | Pounds, dry. Null if the brand only publishes wet weight (put it in `notes`). |
 | `fuel_gal` | number or null | yes | US gallons. Convert litres (÷ 3.785) and round to 0.1. |
 | `mpg` | number or null | yes | US miles per gallon on groomed trail at a moderate pace, one rider (see "Fuel economy and range"). Brands rarely publish it, so it's nearly always estimated. Null for electric. |
@@ -146,4 +161,4 @@ Each model has one studio photo in `models/img/`, taken from the manufacturer's 
 | `image` | string or null | yes | Studio photo of this model, relative to `models/`: `img/<brand>-<model>.webp`. All rows of the same model share one image. See "Photos" below. |
 | `verified` | string | yes | Date checked, `YYYY-MM-DD`. |
 | `notes` | string or null | yes | Anything a buyer should know that doesn't fit a field. Keep it short. |
-| `estimated` | object | yes | Which values are estimates rather than manufacturer figures. Keys are field names, values say where the estimate came from, e.g. `{"hp": "SnowGoer dyno test, Oct 2026: https://…", "dry_weight_lb": "2026 official spec (unchanged chassis)"}`. Use `{}` when everything is official. Estimable fields: `hp`, `dry_weight_lb`, `displacement_cc`, `track_width_in`, `lug_height_in`, `ski_stance_in`, `fuel_gal`, `mpg`, `range_mi`, `top_speed_mph`. Never estimate prices. |
+| `estimated` | object | yes | Which values are estimates rather than manufacturer figures. Keys are field names, values say where the estimate came from, e.g. `{"hp": "SnowGoer dyno test, Oct 2026: https://…", "dry_weight_lb": "2026 official spec (unchanged chassis)"}`. Use `{}` when everything is official. Estimable fields: `hp`, `dry_weight_lb`, `displacement_cc`, `track_width_in`, `lug_height_in`, `ski_stance_in`, `overall_length_in`, `overall_width_in`, `overall_height_in`, `fuel_gal`, `mpg`, `range_mi`, `top_speed_mph`. Never estimate prices. |

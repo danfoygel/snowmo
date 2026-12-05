@@ -14,6 +14,9 @@
     "track_width_in": 15,
     "lug_height_in": 1.6,
     "ski_stance_in": 42.3,
+    "overall_length_in": 128.9,
+    "overall_width_in": 43.5,
+    "overall_height_in": 61,
     "dry_weight_lb": 783,
     "fuel_gal": null,
     "mpg": null,
@@ -37,7 +40,10 @@
     "estimated": {
       "dry_weight_lb": "Taiga's listed weight (355 kg / 783 lb, not labelled dry or wet) used as dry weight: electric sled carries no fuel or oil (only a sealed coolant loop), so dry and wet are nearly the same; The Drive reported the earlier Nomad's Taiga figures as 'curb weight' (https://www.thedrive.com/new-cars/44588/driving-an-electric-snowmobile-is-a-blast-but-range-could-be-a-dealbreaker) and GearJunkie lists an unlabelled 341 kg (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review)",
       "ski_stance_in": "GearJunkie Nomad review spec, May 2022: ski stance 1,072 mm / 42.3 in (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review); The Drive lists the same 42.3 in front track. Earlier wide-stance Nomad on the same 154x15x1.6 track; MY27 Pro/Performance expand the existing Nomad platform",
-      "top_speed_mph": "Taiga quoted 120 km/h (75 mph) for the earlier 90 kW Nomad (https://www.motorcyclepowersportsnews.com/taiga-unveils-electric-snowmobiles-for-production/; also https://www.cleanrider.com/actus/taiga-nomad-une-motoneige-electrique-qui-grimpe-a-120-km-h-et-qui-defie-les-marques-historiques/); no MY27 figure. Scaled for 67 kW by the cube root of power (75 × (67/90)^⅓ ≈ 68), rounded to 5"
+      "top_speed_mph": "Taiga quoted 120 km/h (75 mph) for the earlier 90 kW Nomad (https://www.motorcyclepowersportsnews.com/taiga-unveils-electric-snowmobiles-for-production/; also https://www.cleanrider.com/actus/taiga-nomad-une-motoneige-electrique-qui-grimpe-a-120-km-h-et-qui-defie-les-marques-historiques/); no MY27 figure. Scaled for 67 kW by the cube root of power (75 × (67/90)^⅓ ≈ 68), rounded to 5",
+      "overall_length_in": "Taiga's 2022 Nomad owner's manual, spec table p.64: Length 3274.06 mm (128.9\") (https://www.taigamotors.com/wp-content/uploads/2023/11/Taiga-Nomad-Owners-Manual-2022.pdf, still linked from Taiga's Owner Zone); Taiga's 2022 Nomad product page gave the same 128.9\" (archived https://web.archive.org/web/20220722160607/https://www.taigamotors.com/_next/data/n_n_EJzXbIxeFFT9mZukv/en-US/products/nomad.json). No MY27 figure; same wide-stance Nomad platform on the same 154x15x1.6 track",
+      "overall_width_in": "Taiga's 2022 Nomad owner's manual, spec table p.64: Width 1104.90 mm (43.5\") (https://www.taigamotors.com/wp-content/uploads/2023/11/Taiga-Nomad-Owners-Manual-2022.pdf). No MY27 figure; same wide-stance Nomad platform",
+      "overall_height_in": "Taiga's 2022 Nomad owner's manual, spec table p.64: Height 1549.40 mm (61\") (https://www.taigamotors.com/wp-content/uploads/2023/11/Taiga-Nomad-Owners-Manual-2022.pdf); same 61\" on Taiga's 2022 Nomad product page (archived https://web.archive.org/web/20220722160607/https://www.taigamotors.com/_next/data/n_n_EJzXbIxeFFT9mZukv/en-US/products/nomad.json). No MY27 figure"
     },
     "source_url": "https://www.taigamotors.com/en/products/nomad-pro/",
     "image": "img/taiga-nomad-pro.webp",
@@ -59,6 +65,9 @@
     "track_width_in": 15,
     "lug_height_in": 1.6,
     "ski_stance_in": 42.3,
+    "overall_length_in": 128.9,
+    "overall_width_in": 43.5,
+    "overall_height_in": 61,
     "dry_weight_lb": 783,
     "fuel_gal": null,
     "mpg": null,
@@ -82,7 +91,10 @@
     "estimated": {
       "dry_weight_lb": "Taiga's listed weight (355 kg / 783 lb, not labelled dry or wet) used as dry weight: electric sled carries no fuel or oil (only a sealed coolant loop), so dry and wet are nearly the same; The Drive reported the earlier Nomad's Taiga figures as 'curb weight' (https://www.thedrive.com/new-cars/44588/driving-an-electric-snowmobile-is-a-blast-but-range-could-be-a-dealbreaker) and GearJunkie lists an unlabelled 341 kg (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review)",
       "ski_stance_in": "GearJunkie Nomad review spec, May 2022: ski stance 1,072 mm / 42.3 in (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review); The Drive lists the same 42.3 in front track. Earlier wide-stance Nomad on the same 154x15x1.6 track; MY27 Pro/Performance expand the existing Nomad platform",
-      "top_speed_mph": "Taiga quoted 120 km/h (75 mph) for the earlier 90 kW Nomad (https://www.motorcyclepowersportsnews.com/taiga-unveils-electric-snowmobiles-for-production/; also https://www.cleanrider.com/actus/taiga-nomad-une-motoneige-electrique-qui-grimpe-a-120-km-h-et-qui-defie-les-marques-historiques/); no MY27 figure. The 120 kW unit is assumed geared the same, so no faster"
+      "top_speed_mph": "Taiga quoted 120 km/h (75 mph) for the earlier 90 kW Nomad (https://www.motorcyclepowersportsnews.com/taiga-unveils-electric-snowmobiles-for-production/; also https://www.cleanrider.com/actus/taiga-nomad-une-motoneige-electrique-qui-grimpe-a-120-km-h-et-qui-defie-les-marques-historiques/); no MY27 figure. The 120 kW unit is assumed geared the same, so no faster",
+      "overall_length_in": "Taiga's 2022 Nomad owner's manual, spec table p.64: Length 3274.06 mm (128.9\") (https://www.taigamotors.com/wp-content/uploads/2023/11/Taiga-Nomad-Owners-Manual-2022.pdf, still linked from Taiga's Owner Zone); Taiga's 2022 Nomad product page gave the same 128.9\" (archived https://web.archive.org/web/20220722160607/https://www.taigamotors.com/_next/data/n_n_EJzXbIxeFFT9mZukv/en-US/products/nomad.json). No MY27 figure; same wide-stance Nomad platform on the same 154x15x1.6 track",
+      "overall_width_in": "Taiga's 2022 Nomad owner's manual, spec table p.64: Width 1104.90 mm (43.5\") (https://www.taigamotors.com/wp-content/uploads/2023/11/Taiga-Nomad-Owners-Manual-2022.pdf). No MY27 figure; same wide-stance Nomad platform",
+      "overall_height_in": "Taiga's 2022 Nomad owner's manual, spec table p.64: Height 1549.40 mm (61\") (https://www.taigamotors.com/wp-content/uploads/2023/11/Taiga-Nomad-Owners-Manual-2022.pdf); same 61\" on Taiga's 2022 Nomad product page (archived https://web.archive.org/web/20220722160607/https://www.taigamotors.com/_next/data/n_n_EJzXbIxeFFT9mZukv/en-US/products/nomad.json). No MY27 figure"
     },
     "source_url": "https://www.taigamotors.com/en/products/nomad-performance/",
     "image": "img/taiga-nomad-performance.webp",
@@ -104,6 +116,9 @@
     "track_width_in": 15,
     "lug_height_in": 2,
     "ski_stance_in": null,
+    "overall_length_in": 128.9,
+    "overall_width_in": null,
+    "overall_height_in": 61,
     "dry_weight_lb": 758,
     "fuel_gal": null,
     "mpg": null,
@@ -126,11 +141,13 @@
     "model_year": 2027,
     "estimated": {
       "dry_weight_lb": "Taiga's listed weight (344 kg / 758 lb, not labelled dry or wet) used as dry weight: electric sled carries no fuel or oil (only a sealed coolant loop), so dry and wet are nearly the same; The Drive reported the earlier Nomad's Taiga figures as 'curb weight' (https://www.thedrive.com/new-cars/44588/driving-an-electric-snowmobile-is-a-blast-but-range-could-be-a-dealbreaker) and GearJunkie lists an unlabelled 341 kg (https://gearjunkie.com/motors/electric-snowmobile-taiga-nomad-review)",
-      "top_speed_mph": "Taiga quoted 120 km/h (75 mph) for the earlier 90 kW Nomad (https://www.motorcyclepowersportsnews.com/taiga-unveils-electric-snowmobiles-for-production/; also https://www.cleanrider.com/actus/taiga-nomad-une-motoneige-electrique-qui-grimpe-a-120-km-h-et-qui-defie-les-marques-historiques/); no MY27 figure. The 120 kW unit is assumed geared the same, so no faster"
+      "top_speed_mph": "Taiga quoted 120 km/h (75 mph) for the earlier 90 kW Nomad (https://www.motorcyclepowersportsnews.com/taiga-unveils-electric-snowmobiles-for-production/; also https://www.cleanrider.com/actus/taiga-nomad-une-motoneige-electrique-qui-grimpe-a-120-km-h-et-qui-defie-les-marques-historiques/); no MY27 figure. The 120 kW unit is assumed geared the same, so no faster",
+      "overall_length_in": "Taiga's 2022 Nomad owner's manual, spec table p.64: Length 3274.06 mm (128.9\") (https://www.taigamotors.com/wp-content/uploads/2023/11/Taiga-Nomad-Owners-Manual-2022.pdf). No Scout figure; Scout is built on the same Nomad platform and 154\" track, so length assumed unchanged",
+      "overall_height_in": "Taiga's 2022 Nomad owner's manual, spec table p.64: Height 1549.40 mm (61\") (https://www.taigamotors.com/wp-content/uploads/2023/11/Taiga-Nomad-Owners-Manual-2022.pdf). No Scout figure; assumed unchanged on the same Nomad platform (Scout's gear rack/mounts may alter it)"
     },
     "source_url": "https://www.taigamotors.com/en/products/nomad-scout/",
     "image": "img/taiga-nomad-scout.webp",
     "verified": "2026-12-01",
-    "notes": "Backcountry model: narrower stance (not measured), ski/snowboard mounts, gear rack, Alpine rear suspension. Full 120 kW in Wild mode. hp converted from Taiga's 120 kW. Optional Elka Stage 3 shocks. Weight 344 kg / 758 lb; tows 1,125 lb. Taiga uses model years (MY27). Range est. 100 km / 62 mi (Taiga). Battery kWh not published by Taiga (Electric Autonomy press report says 24 kWh, unofficial). Taiga lists weight without saying dry or wet. Taiga went through CCAA restructuring in 2024 and was bought by Stewart Wilkinson; now sells through dealers. Seat count, reverse and display not published; 1 seat assumed from single-rider seat with rear rack."
+    "notes": "Backcountry model: narrower stance (not measured), ski/snowboard mounts, gear rack, Alpine rear suspension. Full 120 kW in Wild mode. hp converted from Taiga's 120 kW. Optional Elka Stage 3 shocks. Weight 344 kg / 758 lb; tows 1,125 lb. Taiga uses model years (MY27). Range est. 100 km / 62 mi (Taiga). Battery kWh not published by Taiga (Electric Autonomy press report says 24 kWh, unofficial). Taiga lists weight without saying dry or wet. Taiga went through CCAA restructuring in 2024 and was bought by Stewart Wilkinson; now sells through dealers. Seat count, reverse and display not published; 1 seat assumed from single-rider seat with rear rack. Overall width unknown: Taiga publishes neither the Scout's width nor its narrower stance."
   }
 ]
