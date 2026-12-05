@@ -361,7 +361,12 @@ footer p{max-width:900px}
       <input type="number" inputmode="numeric" id="riderWt" min="10" max="700" step="5" value="200">
       <p class="fnote" style="margin-top:6px">Used for the estimated ground pressure (sled, full fuel and rider, spread over the part of the track that touches the snow; lower floats better in powder) and the deep-snow index.</p>
     </fieldset>
-    <p class="fnote">Values marked <span class="est">est.</span> are estimates from independent reviews and tests where the brand doesn't publish a figure; they're included in sorts and filters. Narrowing a range hides sleds with no value at all. Prices are starting MSRP before freight, setup and taxes. Range is a full tank × estimated trail fuel economy (deep snow and hard riding cut it sharply), or the brand's figure for electric sleds. Ground pressure and the deep-snow index are always estimates (no brand publishes them); hover their <span class="est">est.</span> for the method. Top speed is stock on flat hardpack; few brands publish it, so it's usually estimated from the engine and track.</p>
+    <fieldset class="rider"><legend>Elevation</legend>
+      <div class="rlabel"><label for="altIn">Where you ride <small>(<span id="altUnit">ft</span> above sea level)</small></label></div>
+      <input type="number" inputmode="numeric" id="altIn" min="0" max="14000" step="500" value="0">
+      <p class="fnote" style="margin-top:6px">Above sea level, the catalog adds an estimated horsepower at this elevation and uses it in the deep-snow index. Thin air costs a non-turbo engine about 3% per 1,000 ft; turbos hold most of their power to about 9,000 ft; electric motors don't lose any.</p>
+    </fieldset>
+    <p class="fnote">Values marked <span class="est">est.</span> are estimates from independent reviews and tests where the brand doesn't publish a figure; they're included in sorts and filters. Narrowing a range hides sleds with no value at all. Prices are starting MSRP before freight, setup and taxes. Range is a full tank × estimated trail fuel economy (deep snow and hard riding cut it sharply), or the brand's figure for electric sleds. Ground pressure and the deep-snow index are always estimates (no brand publishes them); hover their <span class="est">est.</span> for the method. Top speed is stock on flat hardpack; few brands publish it, so it's usually estimated from the engine and track. Horsepower at elevation is always an estimate from a rule of thumb; hover its <span class="est">est.</span> for the method.</p>
     <div class="sheet-apply"><button class="btn primary" id="sheetApply" type="button">Show results</button></div>
   </aside>
 
@@ -480,6 +485,27 @@ const gpFmtN = v => metric() ? v.toFixed(1) : v.toFixed(2);
 const gpVal = r => { const p = gpPsi(r); return p == null ? null : +gpFmtN(metric() ? p * GP.kpaPerPsi : p); };
 const fmtGp = r => { const v = gpVal(r); return v == null ? null : `${gpFmtN(v)} ${gpUnit()}`; };
 const riderShown = () => metric() ? `${Math.round(state.rider * GP.kgPerLb)} kg` : `${state.rider} lb`;
+// Horsepower at elevation: thinner air means less power from an engine that breathes it. Nobody publishes it, so it's always
+// an estimate, using the same rule of thumb as the buyer's guide's altitude calculator: non-turbo engines lose 3% per 1,000 ft;
+// turbos lose 0.4% per 1,000 ft up to 9,000 ft and 2.5% per 1,000 ft above that; electric motors lose nothing. Capped at 60%.
+// See models/SCHEMA.md "Horsepower at elevation". The elevation is the viewer's (state.alt, in ft; 0 = sea level, no derating).
+const ALT = {maxFt:14000, mPerFt:0.3048, na:0.03, turbo:0.004, turboKneeFt:9000, turboAbove:0.025, cap:0.6};
+const altLoss = r => {
+  if (!state.alt || r.engine_type === 'electric') return 0;
+  const k = state.alt / 1000, knee = ALT.turboKneeFt / 1000;
+  const loss = !r.turbo ? k * ALT.na : k <= knee ? k * ALT.turbo : knee * ALT.turbo + (k - knee) * ALT.turboAbove;
+  return Math.min(loss, ALT.cap);
+};
+const hpAt = r => r.hp == null ? null : r.hp * (1 - altLoss(r));
+const hpAlt = r => r.hp == null ? null : Math.round(hpAt(r));
+const altShown = () => metric() ? `${Math.round(state.alt * ALT.mPerFt).toLocaleString('en-US')} m` : `${state.alt.toLocaleString('en-US')} ft`;
+// compact form for the narrow phone cards: 9k ft, 2.7k m
+const altShort = () => metric() ? `${+(state.alt * ALT.mPerFt / 1000).toFixed(1)}k m` : `${+(state.alt / 1000).toFixed(1)}k ft`;
+const fmtHpAlt = r => { const v = hpAlt(r); return v == null ? null : `${v}${altLoss(r) ? ` (−${Math.round(altLoss(r) * 100)}%)` : ''}`; };
+const hpaNote = r => !state.alt ? null : `Horsepower at ${altShown()}: ${r.engine_type === 'electric' ? 'electric motors don\'t need air, so they keep their rated power (cold batteries matter more)' : r.turbo ? `this turbo engine loses about ${Math.round(altLoss(r) * 100)}%. Turbos make up for thin air to about ${metric() ? `${Math.round(ALT.turboKneeFt * ALT.mPerFt).toLocaleString('en-US')} m` : `${ALT.turboKneeFt.toLocaleString('en-US')} ft`} (${ALT.turbo * 100}% per 1,000 ft), then fade ${ALT.turboAbove * 100}% per 1,000 ft` : `a non-turbo engine loses about ${ALT.na * 100}% per 1,000 ft, ${Math.round(altLoss(r) * 100)}% here`}. A rule of thumb for comparing sleds; tuning, fuel and temperature move the real figure`;
+const HPA_EST = ['hpa', 'hp'];
+// the conditions the deep-snow index assumes, for labels
+const condShown = () => `${riderShown()} rider${state.alt ? `, ${altShown()}` : ''}`;
 const gpNote = () => `Ground pressure: (dry weight + full fuel + ${riderShown()} rider) × ${GP.trackShare * 100}% carried by the track ÷ (track width × ⅓ of track length on the ground). For comparing sleds; real contact area changes with snow depth and suspension sag`;
 const GP_EST = ['gp', 'dry_weight_lb', 'fuel_gal'];
 // Deep-snow index: a 0–100 rating for fresh, deep snow, computed on the page, so always an estimate. Nobody can publish a
@@ -493,8 +519,8 @@ const DS = {
     {k:'float', label:'Flotation', w:0.3, at0:1.0, at1:0.5, get:gpPsi,
       desc:() => metric() ? `ground pressure ${(1.0 * GP.kpaPerPsi).toFixed(1)} → ${(0.5 * GP.kpaPerPsi).toFixed(1)} kPa` : 'ground pressure 1.0 → 0.5 psi'},
     {k:'grip', label:'Grip', w:0.4, at0:0.75, at1:3.0, get:r => r.lug_height_in, desc:() => 'lug height 0.75″ → 3″'},
-    {k:'power', label:'Power', w:0.3, at0:5, at1:25, get:r => (r.hp && r.dry_weight_lb) ? r.hp / loadLb(r) * 100 : null,
-      desc:() => 'hp per 100 lb of sled, fuel and rider 5 → 25'},
+    {k:'power', label:'Power', w:0.3, at0:5, at1:25, get:r => (r.hp && r.dry_weight_lb) ? hpAt(r) / loadLb(r) * 100 : null,
+      desc:() => `hp${state.alt ? ` at ${altShown()}` : ''} per 100 lb of sled, fuel and rider 5 → 25`},
   ],
   // lowest score for each band, best first
   bands:[[75, 'Bottomless powder'], [55, 'Deep powder'], [40, 'Light powder'], [0, 'Packed trail']],
@@ -510,20 +536,21 @@ const dsVal = r => {
 };
 const dsBand = v => v == null ? null : DS.bands.find(b => v >= b[0])[1];
 const fmtDs = r => { const v = dsVal(r); return v == null ? null : `${v} / 100 · ${dsBand(v)}`; };
-const dsNote = () => `Deep-snow index: ${DS.parts.map(p => `${p.label.toLowerCase()} ${p.w * 100}% (${p.desc()})`).join(' + ')}, with a ${riderShown()} rider. Bands: ${DS.bands.slice(0, -1).map(b => `${b[1].toLowerCase()} ${b[0]}+`).join(', ')}, ${DS.bands.at(-1)[1].toLowerCase()} below ${DS.bands.at(-2)[0]}. A relative rating for comparing sleds, not a depth: in powder, speed, snow and riding matter as much as the sled`;
+const dsNote = () => `Deep-snow index: ${DS.parts.map(p => `${p.label.toLowerCase()} ${p.w * 100}% (${p.desc()})`).join(' + ')}, with a ${riderShown()} rider${state.alt ? ` at ${altShown()}` : ''}. Bands: ${DS.bands.slice(0, -1).map(b => `${b[1].toLowerCase()} ${b[0]}+`).join(', ')}, ${DS.bands.at(-1)[1].toLowerCase()} below ${DS.bands.at(-2)[0]}. A relative rating for comparing sleds, not a depth: in powder, speed, snow and riding matter as much as the sled`;
 const DS_EST = ['ds', 'hp', 'dry_weight_lb', 'fuel_gal', 'lug_height_in'];
 
 /* ---------- estimates ---------- */
-const EST_LABEL = {hp:'Horsepower', dry_weight_lb:'Dry weight', displacement_cc:'Displacement', track_length_in:'Track length', track_width_in:'Track width', lug_height_in:'Lug height', ski_stance_in:'Ski stance', overall_length_in:'Overall length', overall_width_in:'Overall width', overall_height_in:'Overall height', fuel_gal:'Fuel', mpg:'Fuel economy', range_mi:'Range', top_speed_mph:'Top speed'};
+const EST_LABEL = {hp:'Horsepower', hpa:'Horsepower at elevation', dry_weight_lb:'Dry weight', displacement_cc:'Displacement', track_length_in:'Track length', track_width_in:'Track width', lug_height_in:'Lug height', ski_stance_in:'Ski stance', overall_length_in:'Overall length', overall_width_in:'Overall width', overall_height_in:'Overall height', fuel_gal:'Fuel', mpg:'Fuel economy', range_mi:'Range', top_speed_mph:'Top speed'};
 const DIM_KEYS = ['overall_length_in', 'overall_width_in', 'overall_height_in'];
 const hasDims = r => DIM_KEYS.every(k => r[k] != null);
 const fmtDims = r => hasDims(r) ? DIM_KEYS.map(k => fmtIn(r[k])).join(' × ') : null;
-// 'gp' (ground pressure) and 'ds' (deep-snow index) are computed on the page, so they are always estimates
-const CALC_NOTE = {gp:() => gpNote(), ds:() => dsNote()};
-const isEst = (r, k) => !!CALC_NOTE[k] || !!(r.estimated && r.estimated[k] && r[k] != null);
+// 'gp' (ground pressure), 'ds' (deep-snow index) and 'hpa' (hp at elevation, above sea level) are computed on the page,
+// so they are always estimates. A note that returns null means the value isn't adjusted (hp at sea level).
+const CALC_NOTE = {gp:() => gpNote(), ds:() => dsNote(), hpa:hpaNote};
+const isEst = (r, k) => CALC_NOTE[k] ? CALC_NOTE[k](r) != null : !!(r.estimated && r.estimated[k] && r[k] != null);
 // "est." badge; hover shows where each estimate came from
 const estMark = (r, ...ks) => {
-  const src = ks.filter(k => isEst(r, k)).map(k => CALC_NOTE[k] ? CALC_NOTE[k]() : `${EST_LABEL[k]}: ${r.estimated[k]}`);
+  const src = ks.filter(k => isEst(r, k)).map(k => CALC_NOTE[k] ? CALC_NOTE[k](r) : `${EST_LABEL[k]}: ${r.estimated[k]}`);
   return src.length ? `<span class="est" title="${esc('Estimate (not a manufacturer figure). ' + src.join(' · '))}">est.</span>` : '';
 };
 const withEst = (html, r, ...ks) => html == null ? null : html + estMark(r, ...ks);
@@ -548,6 +575,10 @@ const COLS = [
       return `<span title="${esc(engs.join('\n'))}">${shown.map(esc).join('<br>')}</span>${engs.length > shown.length ? `<div class="sub">+${engs.length - shown.length} more</div>` : ''}<div class="sub">${esc(types)}${turbo}</div>`;
     }},
   {k:'hp', label:'HP', num:true, est:['hp'], sort:r => r.hp, cell:r => r.hp == null ? null : withEst(String(r.hp), r, 'hp')},
+  // shown by default only above sea level, where it differs from HP
+  {k:'hpa', label:() => state.alt ? `HP @ ${altShown()}` : 'HP at elevation', num:true, est:HPA_EST, sort:hpAlt, hidden:() => !state.alt,
+    cell:r => r.hp == null ? null : withEst(String(hpAlt(r)), r, ...HPA_EST),
+    title:() => state.alt ? `Estimated horsepower at ${altShown()}. Non-turbo engines lose about 3% per 1,000 ft; turbos hold most of their power to about 9,000 ft; electric motors lose none. Change the elevation in Filters.` : 'Estimated horsepower at your riding elevation. Set the elevation in Filters; at sea level it equals HP.'},
   {k:'track_length_in', label:'Track', num:true, f:fmtNum, unit:'″', est:['track_length_in'], sort:r => r.track_length_in, cell:r => withEst(fmtIn(r.track_length_in), r, 'track_length_in')},
   {k:'track_width_in', label:'Width', num:true, f:fmtNum, unit:'″', est:['track_width_in'], sort:r => r.track_width_in, cell:r => withEst(fmtIn(r.track_width_in), r, 'track_width_in')},
   {k:'lug_height_in', label:'Lug', num:true, f:fmtNum, unit:'″', est:['lug_height_in'], sort:r => r.lug_height_in, cell:r => withEst(fmtIn(r.lug_height_in), r, 'lug_height_in')},
@@ -560,7 +591,7 @@ const COLS = [
   {k:'lbhp', label:'lb / hp', num:true, f:v => v.toFixed(1), est:['hp', 'dry_weight_lb'], sort:lbPerHp, cell:r => { const v = lbPerHp(r); return v == null ? null : withEst(v.toFixed(1), r, 'hp', 'dry_weight_lb'); }, title:'Dry weight per horsepower. Lower is quicker.'},
   {k:'top_speed_mph', label:'Top speed', num:true, unit:() => ` ${speedUnit()}`, est:['top_speed_mph'], sort:speedVal, cell:r => withEst(fmtSpeed(r), r, 'top_speed_mph'), title:'Top speed, stock, on flat hardpack. Rarely published, so usually estimated from the engine and track; hover est. for the source.'},
   {k:'gp', label:'Pressure', num:true, f:gpFmtN, unit:() => ` ${gpUnit()}`, est:GP_EST, sort:gpVal, cell:r => withEst(fmtGp(r), r, ...GP_EST), title:() => `Estimated ground pressure under the track with a ${riderShown()} rider and a full tank. Lower floats better in deep snow. Change the rider weight in Filters.`},
-  {k:'ds', label:'Deep snow', num:true, est:DS_EST, sort:dsVal, cell:r => { const v = dsVal(r); return v == null ? null : withEst(`<span title="${esc(dsBand(v))}">${v}</span>`, r, ...DS_EST); }, title:() => `Estimated deep-snow index, 0–100, with a ${riderShown()} rider: flotation, lug height and power to weight. Higher handles deeper fresh snow. 75+ bottomless powder, 55+ deep powder, 40+ light powder, below 40 packed trail. A relative rating, not a depth.`},
+  {k:'ds', label:'Deep snow', num:true, est:DS_EST, sort:dsVal, cell:r => { const v = dsVal(r); return v == null ? null : withEst(`<span title="${esc(dsBand(v))}">${v}</span>`, r, ...DS_EST); }, title:() => `Estimated deep-snow index, 0–100, with a ${riderShown()} rider${state.alt ? ` at ${altShown()}` : ''}: flotation, lug height and power to weight. Higher handles deeper fresh snow. 75+ bottomless powder, 55+ deep powder, 40+ light powder, below 40 packed trail. A relative rating, not a depth.`},
   {k:'fuel_gal', label:'Fuel', num:true, unit:' gal', est:['fuel_gal'], sort:r => r.fuel_gal, cell:r => r.fuel_gal == null ? null : withEst(`${r.fuel_gal} gal`, r, 'fuel_gal'), hidden:true},
   {k:'mpg', label:'Economy', num:true, unit:() => metric() ? ' L/100 km' : ' mpg', est:['mpg'], sort:econVal, cell:r => withEst(fmtEcon(r), r, 'mpg'), hidden:true, title:'Estimated fuel economy on groomed trail at a moderate pace, one rider.'},
   {k:'range_mi', label:'Range', num:true, unit:() => metric() ? ' km' : ' mi', est:['range_mi', 'mpg'], sort:rangeVal, cell:r => r.range_mi == null ? null : `<span title="${esc(rangeTitle(r))}">${fmtRangeV(r)}</span>` + estMark(r, 'range_mi', 'mpg'), title:'Distance on a full tank or charge. Gas: tank × estimated trail economy. Electric: manufacturer figure.'},
@@ -571,6 +602,7 @@ const COLS = [
   {k:'price', label:'MSRP', num:true, f:v => fmtMoney(v, REGIONS[state.geo].cur), sort:priceOf, cell:r => { const v = fmtPrice(r); return v && priceFrom(r) ? `<span title="Starting price for this model package; this configuration may cost more">${esc(v)}</span>` : v; }},
 ];
 const COL = Object.fromEntries(COLS.map(c => [c.k, c]));
+const labelOf = c => typeof c.label === 'function' ? c.label() : c.label;
 
 /* ---------- grouping (trim / model views) ---------- */
 const VIEWS = {
@@ -632,6 +664,8 @@ const FACETS = [
 const RANGES = [
   {k:'price', label:'Price', unit:'', step:500, get:priceOf},
   {k:'hp', label:'Horsepower', unit:'hp', step:5, get:r => r.hp},
+  // only above sea level (at sea level it's the same as Horsepower)
+  {k:'hpa', label:'HP at elevation', unit:'hp', step:5, get:hpAlt, when:() => state.alt > 0},
   {k:'track', label:'Track length', unit:'in', step:1, get:r => r.track_length_in},
   {k:'lug', label:'Lug height', unit:'in', step:0.05, get:r => r.lug_height_in},
   {k:'wt', label:'Dry weight', unit:'lb', step:10, get:r => r.dry_weight_lb},
@@ -645,6 +679,7 @@ const RANGES = [
   {k:'ds', label:'Deep-snow index', unit:'', step:1, get:dsVal},
 ];
 const unitOf = r => typeof r.unit === 'function' ? r.unit() : r.unit;
+const rangeOn = r => !r.when || r.when();
 const stepOf = r => typeof r.step === 'function' ? r.step() : r.step;
 const TOGGLES = [
   {k:'turbo', label:'Turbo only', test:r => r.turbo},
@@ -656,7 +691,7 @@ const TOGGLES = [
 
 /* ---------- state (mirrored in the URL) ---------- */
 const state = {
-  q:'', geo:'US', sort:'price', dir:1, view:'config', rider:GP.riderDefault,
+  q:'', geo:'US', sort:'price', dir:1, view:'config', rider:GP.riderDefault, alt:0,
   layout:'list', px:'hp', py:'price', pc:'brand', spread:false, plotSel:null, plotLock:null,
   facets:{brand:new Set(), seg:new Set(), eng:new Set()},
   ranges:{}, toggles:new Set(), cmp:[], cols:null, open:new Set(),
@@ -677,6 +712,10 @@ function readURL() {
   const urlRider = riderLb(p.get('rider'));
   if (urlRider != null) store.set('sled-rider', urlRider);
   state.rider = urlRider ?? riderLb(store.get('sled-rider')) ?? GP.riderDefault;
+  // same for elevation (the URL drops it at sea level)
+  const urlAlt = altFt(p.get('alt'));
+  if (urlAlt != null) store.set('sled-alt', urlAlt);
+  state.alt = urlAlt ?? altFt(store.get('sled-alt')) ?? 0;
   const s = (p.get('sort') || '').split(':');
   if (COL[s[0]]) { state.sort = s[0]; state.dir = s[1] === 'desc' ? -1 : 1; }
   for (const f of FACETS) state.facets[f.k] = new Set((p.get(f.k) || '').split(',').filter(v => f.opts.some(o => o[0] === v)));
@@ -702,9 +741,10 @@ function writeURL() {
   }
   if (state.geo !== 'US') p.set('geo', state.geo.toLowerCase());
   if (state.rider !== GP.riderDefault) p.set('rider', state.rider);
+  if (state.alt) p.set('alt', state.alt);
   if (state.sort !== 'price' || state.dir !== 1) p.set('sort', `${state.sort}:${state.dir < 0 ? 'desc' : 'asc'}`);
   for (const f of FACETS) if (state.facets[f.k].size) p.set(f.k, [...state.facets[f.k]].join(','));
-  for (const [k, v] of Object.entries(state.ranges)) p.set(k, `${v.lo ?? ''}-${v.hi ?? ''}`);
+  for (const [k, v] of Object.entries(state.ranges)) if (rangeOn(RANGES.find(r => r.k === k))) p.set(k, `${v.lo ?? ''}-${v.hi ?? ''}`);
   if (state.toggles.size) p.set('only', [...state.toggles].join(','));
   if (state.cmp.length) p.set('cmp', state.cmp.join(','));
   if (state.cols) p.set('cols', [...state.cols].join(','));
@@ -713,7 +753,10 @@ function writeURL() {
 }
 // rider weight in lb from a URL / storage / input value; null if it isn't a sensible weight
 function riderLb(v) { const n = Math.round(+v); return v != null && v !== '' && n >= 20 && n <= 700 ? n : null; }
-const visibleCols = () => COLS.filter(c => c.fixed || (state.cols ? state.cols.has(c.k) : !c.hidden));
+// elevation in ft from a URL / storage / input value, clamped to sea level..ALT.maxFt; null if it isn't a number
+function altFt(v) { const n = Math.round(+v); return v == null || v === '' || !isFinite(n) ? null : Math.max(0, Math.min(ALT.maxFt, n)); }
+const isHidden = c => typeof c.hidden === 'function' ? c.hidden() : c.hidden;
+const visibleCols = () => COLS.filter(c => c.fixed || (state.cols ? state.cols.has(c.k) : !isHidden(c)));
 
 /* ---------- data ---------- */
 let ROWS = [], BY_ID = {}, UPDATED = null, EXTENT = {};
@@ -752,7 +795,7 @@ function passes(r, skip) {
   }
   for (const rg of RANGES) {
     const lim = state.ranges[rg.k];
-    if (!lim) continue;
+    if (!lim || !rangeOn(rg)) continue;
     const v = rg.get(r);
     if (v == null) return false;
     if (lim.lo != null && v < lim.lo) return false;
@@ -782,6 +825,7 @@ function buildFilters() {
   }
   h += `<fieldset><legend>Specs</legend>`;
   for (const r of RANGES) {
+    if (!rangeOn(r)) continue;
     const [lo, hi] = EXTENT[r.k];
     const unit = r.k === 'price' ? REGIONS[state.geo].cur.toUpperCase() : unitOf(r);
     const ext = `<small>${lo == null ? 'no data' : `${fmtRange(r, lo)}–${fmtRange(r, hi)}`}</small>`;
@@ -848,8 +892,8 @@ function groupModelCell(g) {
 // Expanded group: its matching configurations, each with a compare box
 function groupDetailHTML(g) {
   const showTrim = state.view === 'model' && uniq(g.rows.map(r => r.model)).length > 1;
-  const cols = ['hp', 'lug_height_in', 'dry_weight_lb', 'range_mi', 'price'].map(k => COL[k]);
-  const head = `${showTrim ? '<th>Trim</th>' : ''}<th>Engine</th><th class="num">Track</th>${cols.map(c => `<th class="num">${c.label}</th>`).join('')}<th><span class="sr">Compare</span>⇄</th>`;
+  const cols = ['hp', ...(state.alt ? ['hpa'] : []), 'lug_height_in', 'dry_weight_lb', 'range_mi', 'price'].map(k => COL[k]);
+  const head = `${showTrim ? '<th>Trim</th>' : ''}<th>Engine</th><th class="num">Track</th>${cols.map(c => `<th class="num">${esc(labelOf(c))}</th>`).join('')}<th><span class="sr">Compare</span>⇄</th>`;
   const body = g.rows.map(r => `<tr>${showTrim ? `<td>${esc(r.model)}</td>` : ''}<td>${esc(r.engine)}${r.spring_only ? ' <span class="tag w" title="Only orderable during the spring pre-order window">Spring</span>' : ''}</td><td class="num">${fmtIn(r.track_length_in)}</td>${cols.map(c => { const v = c.cell(r); return `<td class="num">${v == null || v === '' ? na : v}</td>`; }).join('')}<td class="cmp"><input type="checkbox" data-cmp="${esc(r.id)}" aria-label="Compare ${esc(r.model)} ${esc(r.engine)} ${fmtIn(r.track_length_in)}" ${state.cmp.includes(r.id) ? 'checked' : ''}></td></tr>`).join('');
   const sources = uniq(g.rows.map(r => r.source_url));
   const notes = uniq(g.rows.map(r => r.notes));
@@ -871,10 +915,11 @@ function detailHTML(r) {
   const items = [
     ['Family', r.family], ['Segment', SEG_LABEL[r.segment]], ['Engine', `${r.engine} (${r.engine_type}${r.turbo ? ', turbo' : ''})`],
     ['Displacement', r.displacement_cc && `${r.displacement_cc} cc`, ['displacement_cc']], ['Horsepower', r.hp && `${r.hp}`, ['hp']],
+    ...(state.alt ? [[`Horsepower at ${altShown()}`, fmtHpAlt(r), HPA_EST]] : []),
     ['Track', [fmtIn(r.track_length_in), fmtIn(r.track_width_in), fmtIn(r.lug_height_in)].map(v => v ?? '?').join(' × '), ['track_length_in', 'track_width_in', 'lug_height_in']],
     ['Ski stance', fmtIn(r.ski_stance_in), ['ski_stance_in']], ['Size (L × W × H)', fmtDims(r), DIM_KEYS], ['Dry weight', r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
     ['Top speed', fmtSpeed(r), ['top_speed_mph']], [`Ground pressure (${riderShown()} rider)`, fmtGp(r), GP_EST],
-    [`Deep-snow index (${riderShown()} rider)`, fmtDs(r), DS_EST],
+    [`Deep-snow index (${condShown()})`, fmtDs(r), DS_EST],
     ['Fuel', r.fuel_gal && `${r.fuel_gal} gal`, ['fuel_gal']], ['Fuel economy', fmtEcon(r), ['mpg']], ['Range', fmtRangeV(r), ['range_mi', 'mpg']],
     ['Seats', r.seats], ['Reverse', r.reverse],
     ['Electric start', r.electric_start == null ? null : r.electric_start ? 'Standard' : 'Optional / not offered'],
@@ -893,7 +938,7 @@ function renderTable(rows) {
     const sorted = state.sort === c.k;
     const arr = sorted ? (state.dir > 0 ? '▲' : '▼') : '↕';
     const title = typeof c.title === 'function' ? c.title() : c.title;
-    return `<th scope="col" class="${c.num ? 'num' : ''}${c.fixed ? ' sticky-col' : ''}"${sorted ? ` aria-sort="${state.dir > 0 ? 'ascending' : 'descending'}"` : ''}${title ? ` title="${esc(title)}"` : ''}><button type="button" data-sort="${c.k}">${c.label}<span class="arr" aria-hidden="true">${arr}</span></button></th>`;
+    return `<th scope="col" class="${c.num ? 'num' : ''}${c.fixed ? ' sticky-col' : ''}"${sorted ? ` aria-sort="${state.dir > 0 ? 'ascending' : 'descending'}"` : ''}${title ? ` title="${esc(title)}"` : ''}><button type="button" data-sort="${c.k}">${esc(labelOf(c))}<span class="arr" aria-hidden="true">${arr}</span></button></th>`;
   }).join('');
   const body = rows.map(r => {
     const open = state.open.has(r.id);
@@ -920,7 +965,7 @@ function renderCards(rows) {
     return `<article class="card">
     <div class="card-top">${modelCell(g)}<div class="price">${p ? esc(p) : '<span class="na">—</span>'}<small>${p ? 'MSRP' : 'no price'}</small></div></div>
     <div class="specs">
-      <div><span>Power</span>${hp ? `${esc(hp)} hp${groupEst(g.rows, ['hp'])}` : esc(uniq(g.rows.map(r => r.engine_type)).join(' / '))}</div>
+      <div><span>Power</span>${hp ? `${esc(hp)} hp${groupEst(g.rows, ['hp'])}${state.alt ? `<div class="sub" title="Estimated hp at ${altShown()}">${esc(numRange(COL.hpa, g.rows))} @ ${altShort()}${groupEst(g.rows, HPA_EST)}</div>` : ''}` : esc(uniq(g.rows.map(r => r.engine_type)).join(' / '))}</div>
       <div><span>Track</span>${pick('track_length_in')}${lug ? ` × ${esc(lug)}` : ''}</div>
       <div><span>Dry wt</span>${pick('dry_weight_lb')}</div>
       <div><span>Range</span>${pick('range_mi')}</div>
@@ -931,7 +976,7 @@ function renderCards(rows) {
   return `<div class="cards">${rows.map(r => r._group ? groupCard(r) : `<article class="card">
     <div class="card-top">${modelCell(r)}<div class="price">${price(r)}</div></div>
     <div class="specs">
-      <div><span>Power</span>${r.hp != null ? withEst(`${r.hp} hp`, r, 'hp') : esc(r.engine_type)}</div>
+      <div><span>Power</span>${r.hp != null ? withEst(`${r.hp} hp`, r, 'hp') + (state.alt ? `<div class="sub" title="Estimated hp at ${altShown()}">${hpAlt(r)} @ ${altShort()}${estMark(r, 'hpa')}</div>` : '') : esc(r.engine_type)}</div>
       <div><span>Track</span>${fmtIn(r.track_length_in)}${r.lug_height_in ? ` × ${fmtIn(r.lug_height_in)}` : ''}</div>
       <div><span>Dry wt</span>${r.dry_weight_lb ? withEst(`${r.dry_weight_lb} lb`, r, 'dry_weight_lb') : na}</div>
       <div><span>Range</span>${r.range_mi != null ? fmtRangeV(r) + estMark(r, 'range_mi', 'mpg') : na}</div>
@@ -944,10 +989,10 @@ function renderSummary(n, groups) {
   const chips = [];
   for (const f of FACETS) for (const v of state.facets[f.k]) chips.push([`${f.k}:${v}`, f.opts.find(o => o[0] === v)[1]]);
   for (const r of RANGES) {
-    const lim = state.ranges[r.k]; if (!lim) continue;
+    const lim = state.ranges[r.k]; if (!lim || !rangeOn(r)) continue;
     const f = v => fmtRange(r, v);
     const txt = lim.lo != null && lim.hi != null ? `${f(lim.lo)}–${f(lim.hi)}` : lim.lo != null ? `≥ ${f(lim.lo)}` : `≤ ${f(lim.hi)}`;
-    chips.push([`range:${r.k}`, `${r.label} ${txt}${unitOf(r) && r.k !== 'price' ? ` ${unitOf(r)}` : ''}`]);
+    chips.push([`range:${r.k}`, `${r.k === 'hpa' ? `HP at ${altShown()}` : r.label} ${txt}${unitOf(r) && r.k !== 'price' ? ` ${unitOf(r)}` : ''}`]);
   }
   for (const t of TOGGLES) if (state.toggles.has(t.k)) chips.push([`toggle:${t.k}`, t.label]);
   if (state.q) chips.push(['q', `“${state.q}”`]);
@@ -967,17 +1012,17 @@ function renderSortSelect() {
   const opts = [];
   for (const c of COLS) {
     if (c.k === 'model') { opts.push([`model:1`, 'Name A–Z']); continue; }
-    const lab = c.label.replace('Dry wt', 'Weight').replace('MSRP', 'Price').replace('Pressure', 'Ground pressure');
+    const lab = labelOf(c).replace('Dry wt', 'Weight').replace('MSRP', 'Price').replace('Pressure', 'Ground pressure');
     if (c.num) { opts.push([`${c.k}:1`, `${lab}: low to high`], [`${c.k}:-1`, `${lab}: high to low`]); }
     else opts.push([`${c.k}:1`, `${lab} A–Z`]);
   }
   const cur = `${state.sort}:${state.dir}`;
-  if (!opts.some(o => o[0] === cur)) opts.push([cur, `${COL[state.sort].label} ${state.dir > 0 ? '↑' : '↓'}`]);
+  if (!opts.some(o => o[0] === cur)) opts.push([cur, `${labelOf(COL[state.sort])} ${state.dir > 0 ? '↑' : '↓'}`]);
   $('#sortSel').innerHTML = opts.map(([v, l]) => `<option value="${v}" ${v === cur ? 'selected' : ''}>Sort: ${esc(l)}</option>`).join('');
 }
 function renderCols() {
   $('#colsPop').innerHTML = COLS.filter(c => !c.fixed).map(c =>
-    `<label class="opt"><input type="checkbox" data-col="${c.k}" ${visibleCols().includes(c) ? 'checked' : ''}>${c.label}</label>`).join('') +
+    `<label class="opt"><input type="checkbox" data-col="${c.k}" ${visibleCols().includes(c) ? 'checked' : ''}>${esc(labelOf(c))}</label>`).join('') +
     `<button class="linkbtn" type="button" id="colsDefault" style="margin-top:6px">Default columns</button>`;
 }
 function renderTray() {
@@ -1033,6 +1078,7 @@ const AXES = [
   {k:'price', label:'Price', unit:() => REGIONS[state.geo].cur.toUpperCase(), get:priceOf,
     fmt:v => fmtMoney(v, REGIONS[state.geo].cur), tick:v => { const s = SYM[REGIONS[state.geo].cur]; return Math.abs(v) >= 1000 ? `${s}${numFmt(v / 1000)}k` : `${s}${numFmt(v)}`; }},
   {k:'hp', label:'Horsepower', unit:'hp', get:r => r.hp, est:['hp']},
+  {k:'hpa', label:'HP at elevation', unit:() => state.alt ? `hp at ${altShown()}` : 'hp at sea level', get:hpAlt, est:HPA_EST},
   {k:'displacement_cc', label:'Displacement', unit:'cc', get:r => r.displacement_cc, est:['displacement_cc']},
   {k:'track_length_in', label:'Track length', unit:'in', get:r => r.track_length_in, est:['track_length_in']},
   {k:'track_width_in', label:'Track width', unit:'in', get:r => r.track_width_in, est:['track_width_in']},
@@ -1414,11 +1460,12 @@ function openCompare() {
   const rowsDef = [
     ['Brand', r => r.brand], ['Segment', r => SEG_LABEL[r.segment]], ['Engine', r => r.engine], ['Type', r => r.engine_type + (r.turbo ? ', turbo' : '')],
     ['Horsepower', r => r.hp, 'max', r => r.hp == null ? null : `${r.hp}`, ['hp']],
+    ...(state.alt ? [[`Horsepower at ${altShown()}`, hpAlt, 'max', fmtHpAlt, HPA_EST]] : []),
     ['Dry weight', r => r.dry_weight_lb, 'min', r => r.dry_weight_lb && `${r.dry_weight_lb.toLocaleString('en-US')} lb`, ['dry_weight_lb']],
     ['lb per hp', lbPerHp, 'min', r => lbPerHp(r)?.toFixed(1), ['hp', 'dry_weight_lb']],
     ['Top speed', speedVal, 'max', fmtSpeed, ['top_speed_mph']],
     [`Ground pressure (${riderShown()} rider)`, gpVal, 'min', fmtGp, GP_EST],
-    [`Deep-snow index (${riderShown()} rider)`, dsVal, 'max', fmtDs, DS_EST],
+    [`Deep-snow index (${condShown()})`, dsVal, 'max', fmtDs, DS_EST],
     ['Track length', r => r.track_length_in, null, r => fmtIn(r.track_length_in), ['track_length_in']], ['Track width', r => r.track_width_in, null, r => fmtIn(r.track_width_in), ['track_width_in']],
     ['Lug height', r => r.lug_height_in, null, r => fmtIn(r.lug_height_in), ['lug_height_in']], ['Ski stance', r => r.ski_stance_in, null, r => fmtIn(r.ski_stance_in), ['ski_stance_in']],
     ...DIM_KEYS.map(k => [EST_LABEL[k], r => r[k], null, r => fmtIn(r[k]), [k]]),
@@ -1457,9 +1504,11 @@ function downloadCSV() {
   // ground pressure is computed here, so its column name carries the unit and the rider weight it assumes
   const gpKey = `ground_pressure_${gpUnit().toLowerCase()}_est_${riderShown().replace(' ', '')}_rider`;
   const speedKey = metric() ? 'top_speed_kmh' : 'top_speed_mph';
-  const dsKey = `deep_snow_index_est_${riderShown().replace(' ', '')}_rider`;
-  const calc = {[gpKey]: gpVal, [dsKey]: dsVal, deep_snow_band_est: r => dsBand(dsVal(r)), [speedKey]: speedVal};
-  const keys = ['brand','family','model','segment','engine','engine_type','turbo','displacement_cc','hp','track_length_in','track_width_in','lug_height_in','ski_stance_in',...DIM_KEYS,'dry_weight_lb',gpKey,dsKey,'deep_snow_band_est','fuel_gal','mpg','range_mi',speedKey,'seats','reverse','electric_start','display',`msrp_${cur}`,...(cur === 'eur' ? ['eur_from'] : []),'spring_only','markets','model_year','estimated','source_url','verified','notes'];
+  const altKey = state.alt ? altShown().replace(/[ ,]/g, '') : null;
+  const dsKey = `deep_snow_index_est_${riderShown().replace(' ', '')}_rider${altKey ? `_${altKey}` : ''}`;
+  const hpaKey = altKey ? `hp_est_at_${altKey}` : null;
+  const calc = {[gpKey]: gpVal, [dsKey]: dsVal, deep_snow_band_est: r => dsBand(dsVal(r)), [speedKey]: speedVal, ...(hpaKey ? {[hpaKey]: hpAlt} : {})};
+  const keys = ['brand','family','model','segment','engine','engine_type','turbo','displacement_cc','hp',...(hpaKey ? [hpaKey] : []),'track_length_in','track_width_in','lug_height_in','ski_stance_in',...DIM_KEYS,'dry_weight_lb',gpKey,dsKey,'deep_snow_band_est','fuel_gal','mpg','range_mi',speedKey,'seats','reverse','electric_start','display',`msrp_${cur}`,...(cur === 'eur' ? ['eur_from'] : []),'spring_only','markets','model_year','estimated','source_url','verified','notes'];
   const cell = v => { if (v == null) return ''; if (Array.isArray(v)) v = v.join(' ');
     else if (typeof v === 'object') v = Object.entries(v).map(([k, src]) => `${k}: ${src}`).join(' | '); v = String(v); return /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v; };
   const csv = [keys.join(','), ...rows.map(r => keys.map(k => cell(calc[k] ? calc[k](r) : r[k])).join(','))].join('\n');
@@ -1479,7 +1528,7 @@ function setGeo(g) {
   delete state.ranges.speed;            // and mph vs km/h
   state.cmp = state.cmp.filter(id => BY_ID[id]?.markets.includes(g));
   state.open.clear();
-  computeExtents(); buildFilters(); syncRider(); renderStats(); render();
+  computeExtents(); buildFilters(); syncRider(); syncAlt(); renderStats(); render();
 }
 
 /* ---------- rider weight (ground pressure) ---------- */
@@ -1495,6 +1544,25 @@ function setRider(v) {
   if (lb == null || lb === state.rider) return;
   state.rider = lb;
   store.set('sled-rider', lb);
+  computeExtents(); buildFilters(); render();
+}
+
+/* ---------- riding elevation (hp at elevation) ---------- */
+// shown in ft in the US and m elsewhere; stored in ft
+function syncAlt(force) {
+  $('#altUnit').textContent = metric() ? 'm' : 'ft';
+  const inp = $('#altIn');
+  // while typing, leave the box alone; on change (force), show the value actually used, e.g. after clamping
+  if (force || document.activeElement !== inp) inp.value = metric() ? Math.round(state.alt * ALT.mPerFt) : state.alt;
+  inp.step = metric() ? 100 : 500;
+  inp.max = metric() ? Math.round(ALT.maxFt * ALT.mPerFt) : ALT.maxFt;
+}
+function setAlt(v) {
+  const ft = altFt(v === '' ? 0 : metric() ? +v / ALT.mPerFt : +v);
+  if (ft == null || ft === state.alt) return;
+  state.alt = ft;
+  store.set('sled-alt', ft);
+  if (!ft) delete state.ranges.hpa;
   computeExtents(); buildFilters(); render();
 }
 
@@ -1527,6 +1595,9 @@ function bind() {
   let riderTimer;
   $('#riderWt').addEventListener('input', e => { clearTimeout(riderTimer); riderTimer = setTimeout(() => setRider(e.target.value.trim()), 250); });
   $('#riderWt').addEventListener('change', e => { clearTimeout(riderTimer); setRider(e.target.value.trim()); syncRider(); });
+  let altTimer;
+  $('#altIn').addEventListener('input', e => { clearTimeout(altTimer); altTimer = setTimeout(() => setAlt(e.target.value.trim()), 250); });
+  $('#altIn').addEventListener('change', e => { clearTimeout(altTimer); setAlt(e.target.value.trim()); syncAlt(true); });
   let qTimer;
   $('#q').addEventListener('input', e => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value.trim(); render(); }, 150); });
   $('#resetBtn').addEventListener('click', resetAll);
@@ -1576,7 +1647,7 @@ function bind() {
     if (s) {
       const k = s.dataset.sort;
       if (state.sort === k) state.dir = -state.dir;
-      else { state.sort = k; state.dir = (k === 'hp' || k === 'track_length_in' || k === 'lug_height_in') ? -1 : 1; }
+      else { state.sort = k; state.dir = (k === 'hp' || k === 'hpa' || k === 'track_length_in' || k === 'lug_height_in') ? -1 : 1; }
       render(); return;
     }
     const o = e.target.closest('[data-open]');
@@ -1646,6 +1717,7 @@ load().then(() => {
   computeExtents();
   buildFilters();
   syncRider();
+  syncAlt();
   renderStats();
   render();
 }).catch(err => {

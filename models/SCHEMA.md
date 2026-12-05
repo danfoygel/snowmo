@@ -68,6 +68,21 @@ Bands: **75+ bottomless powder**, **55–74 deep powder**, **40–54 light powde
 
 Ground pressure alone doesn't rank deep-snow ability: 20–24" utility tracks float as well as mountain sleds but lack the lugs and power, so lug height carries the most weight. The weights and anchors are judgment, like the mpg track factors. They were checked against the brands' own segments, which are not an input: with a 200 lb rider every mountain sled scores 43–96 (median 87), crossovers 33–76 (53), utility 28–73 (46), trail 20–52 (43), touring 7–40 (30) and youth sleds under 10. The low mountain scores are the learner sleds (Summit Neo, M 400); the high crossover and utility scores are the deep-snow ones (Backcountry, Brutal RE, Expedition Xtreme, 49 Ranger Pro). Read it as a ranking, not a promise.
 
+## Horsepower at elevation
+
+Brands rate horsepower at sea level, and an engine that breathes air makes less of it as the air thins. Nobody publishes per-elevation figures, so the page computes them rather than storing them: there is no field for it. It is always shown as an estimate, and only when the viewer sets an elevation above sea level in the Filters panel (feet in the US, metres elsewhere; kept in the URL as `alt=`, always in feet, and in the browser).
+
+`hp at elevation = hp × (1 − loss)`, rounded to 1 hp, with the loss from the same rule of thumb as the buyer's guide's altitude calculator:
+
+| Engine | Loss |
+|---|---|
+| Not turbocharged (2- or 4-stroke) | 3% per 1,000 ft |
+| Turbo, up to 9,000 ft | 0.4% per 1,000 ft (the turbo adds boost to make up for thin air) |
+| Turbo, above 9,000 ft | 3.6% + 2.5% per 1,000 ft above 9,000 |
+| Electric | none (the motor doesn't need air; cold batteries matter more) |
+
+The loss is capped at 60%, and the elevation at 14,000 ft. So a 165 hp non-turbo 850 makes about 120 hp at 9,000 ft, and a 180 hp turbo about 174. Above sea level the deep-snow index uses this figure instead of the rated hp for its power part. Real losses depend on the engine's tuning and clutching, fuel and temperature, and turbo systems differ in how high they hold boost, so read it as a comparison, not a dyno figure.
+
 ## Top speed
 
 Only governed youth sleds and a few electrics have a published top speed (Polaris's 30 mph youth governor, ENVO's 42 km/h Moonbike), so `top_speed_mph` is nearly always estimated, the same way as fuel economy:
