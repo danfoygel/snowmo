@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sled Inspection Sheet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: a calm, practical shop sheet for a first-time buyer
+   IDEA a dealer's pre-purchase inspection sheet you carry on a clipboard, with a tick box for each of two sleds
+   PICTURE a side-view sled on snow with numbered parts that link to each check; small good/worn drawings for Hyfax and carbides
+   COLOUR snow white ground, deep trail-sign blue band, trail-marker orange for problems and part numbers
+   TYPE Barlow Condensed (sign lettering) for headings, Barlow for text
+   LAYOUT blue band with title then full-width diagram and legend beside it; one column of checks below; phone stacks title, diagram, legend */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d1620);--ink:light-dark(#13202d,#e7eef5);--mute:light-dark(#4d5d6c,#a8b6c3);
+--line:light-dark(#d5dee6,#263545);--panel:light-dark(#f2f6f9,#142231);
+--blue:light-dark(#0f3657,#0b2238);--blue2:light-dark(#1f6fa8,#7fb8e3);
+--org:light-dark(#e2531b,#ff7a45);--orgsoft:light-dark(#fde7dc,#3a1f14);--ok:light-dark(#1f6fa8,#7fb8e3);--oksoft:light-dark(#e0eef8,#16324a);
+--dline:#e8f1f8;--dfill:#24557f;--dfill2:#2e6a9b;--dtrack:#0a1826;--dsnow:#f4f8fb;--dmetal:#9fb3c4}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+@media(min-width:1100px){html{scroll-padding-top:84px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0}
+a{color:var(--blue2)}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.hero{background:var(--blue);color:#f2f7fb;padding-top:clamp(24px,4vw,44px)}
+.back{display:inline-block;margin-bottom:14px;color:#cfe0ee;font-weight:600;text-decoration:none}
+.back:hover,.back:focus-visible{color:#fff;text-decoration:underline}
+.hero h1{font-size:clamp(34px,5vw,50px);text-wrap:balance;max-width:16em}
+.hero p{margin:10px 0 0;max-width:60ch;color:#cfe0ee}
+.fighead{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:20px;align-items:end;margin-top:18px}
+.sled{display:block;width:100%;height:auto}
+.legend{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:4px}
+.legend a{display:flex;gap:10px;align-items:center;color:#f2f7fb;text-decoration:none;padding:4px 6px;border-radius:6px;font-weight:500}
+.legend a:hover,.legend a:focus-visible{background:rgba(255,255,255,.1);outline:none}
+.num{flex:none;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--org);color:#14202b;font-weight:700;font-size:14px}
+.bar{background:var(--panel);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-top:12px;padding-bottom:12px}
+.bar label{display:flex;gap:8px;align-items:center;font-weight:600}
+input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--blue2);outline-offset:1px}
+.bar input{width:9.5em}
+#prog{color:var(--mute);font-size:15px}
+.btn{font:inherit;font-weight:600;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn.warn{border-color:var(--org);color:var(--org)}
+.how{margin:28px 0 0;color:var(--mute)}
+.how b{color:var(--ink)}
+section.sec{margin-top:44px}
+.sec>h2{font-size:clamp(28px,3.6vw,36px);display:flex;gap:12px;align-items:baseline}
+.sec>h2 small{font:500 16px Barlow,sans-serif;color:var(--mute)}
+.intro{margin:8px 0 14px;max-width:68ch}
+.callout{border-left:4px solid var(--org);background:var(--orgsoft);padding:12px 16px;border-radius:0 8px 8px 0;margin:12px 0 16px;max-width:76ch}
+.item{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--line)}
+.marks{display:flex;flex-direction:column;gap:8px}
+.mk{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 10px;border-radius:8px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer;text-align:left}
+.mk i{flex:none;width:22px;height:22px;border:2px solid var(--mute);border-radius:5px;display:grid;place-items:center;font-style:normal;font-weight:700}
+.mk[data-v="1"]{border-color:var(--ok);background:var(--oksoft)}
+.mk[data-v="1"] i{border-color:var(--ok);background:var(--ok);color:var(--bg)}
+.mk[data-v="2"]{border-color:var(--org);background:var(--orgsoft)}
+.mk[data-v="2"] i{border-color:var(--org);background:var(--org);color:var(--bg)}
+.mk span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.item h3{font-size:24px;margin-bottom:6px}
+dl{margin:0;display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:6px 14px}
+dt{font-weight:700;color:var(--mute);font-size:15px;padding-top:1px}
+dd{margin:0;max-width:68ch}
+dt.g{color:var(--ok)}dt.b{color:var(--org)}
+.figs{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px}
+figure{margin:0;flex:1 1 230px;max-width:320px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px}
+figure svg{display:block;width:100%;height:auto}
+figcaption{font-size:15px;margin-top:4px}
+figcaption b.g{color:var(--ok)}figcaption b.b{color:var(--org)}
+.f-rail{fill:#9aabba;stroke:var(--ink);stroke-width:1.5}
+.f-hy{fill:#ffffff;stroke:var(--ink);stroke-width:1.5}
+.f-trk{fill:#26313b}
+.f-clip{fill:#c7d1da;stroke:var(--ink);stroke-width:1.2}
+.f-ski{fill:#1f6fa8;stroke:var(--ink);stroke-width:1.5}
+.f-bar{fill:#b8c4ce;stroke:var(--ink);stroke-width:1.2}
+.f-carb{fill:#3a4148;stroke:var(--ink);stroke-width:1}
+.f-wl{stroke:var(--org);stroke-width:2.5;stroke-dasharray:7 5}
+.f-t{font:600 15px Barlow,sans-serif;fill:var(--ink)}
+.f-tw{font:600 15px Barlow,sans-serif;fill:#fff}
+.f-tl{stroke:var(--ink);stroke-width:1.2}
+ol.steps{margin:8px 0 0;padding-left:1.3em;max-width:68ch}
+ol.steps li{margin:4px 0}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card h3{font-size:24px;margin-bottom:10px}
+.fl{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:8px 10px;align-items:center}
+.fl label{font-weight:600;font-size:15px}
+.fl input{width:100%}
+.fl textarea{grid-column:1/-1;min-height:80px;width:100%}
+.verdict{grid-column:1/-1;font-weight:700;padding:8px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
+.verdict.ok{border-color:var(--ok);color:var(--ok)}
+.verdict.bad{border-color:var(--org);color:var(--org)}
+ul.plain{margin:8px 0 0;padding-left:1.2em;max-width:72ch}
+ul.plain li{margin:5px 0}
+footer{margin:56px 0 0;padding:20px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+@media(min-width:1100px){.bar{position:sticky;top:0;z-index:5}}
+@media(max-width:760px){.fighead{grid-template-columns:minmax(0,1fr)}.legend{grid-template-columns:repeat(2,minmax(0,1fr))}.nums{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.item{grid-template-columns:minmax(0,1fr);gap:10px}.marks{flex-direction:row;flex-wrap:wrap}.mk{flex:1 1 140px}dl{grid-template-columns:minmax(0,1fr);gap:0}dt{margin-top:8px}.legend{grid-template-columns:minmax(0,1fr)}}
+@media print{
+:root{--bg:#fff;--ink:#000;--mute:#333;--line:#999;--panel:#fff;--blue:#fff;--blue2:#000;--org:#000;--orgsoft:#fff;--ok:#000;--oksoft:#fff;--dline:#000;--dfill:#eee;--dfill2:#ddd;--dtrack:#444;--dsnow:#fff;--dmetal:#bbb}
+body{font-size:10.5pt;line-height:1.4}
+.hero{color:#000;border-bottom:2px solid #000;padding-top:0}
+.hero p,.legend a{color:#000}
+.num{border:1.5px solid #000;background:#fff;color:#000}
+.bar{position:static;background:#fff}
+.noprint,#reset,#prog{display:none}
+.item,figure,.card,.callout{break-inside:avoid}
+.mk{border:1px solid #000;min-height:0;padding:3px 8px}
+a{color:#000;text-decoration:none}
+.sled .badge circle{fill:#fff;stroke:#000}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <a class="back noprint" href="../#checklist">← Sled School</a>
+    <h1>Checking a used snowmobile with no snow on the ground</h1>
+    <p>Bring this to a showing and work top to bottom. Each check says what the part is, where to find it, what good and bad look like, and roughly what a fix costs. Tap a sled's box once for OK and twice for a problem.</p>
+    <div class="fighead">
+      <svg class="sled" viewBox="0 84 900 296" role="img" aria-label="Side view of a snowmobile with numbered parts: skis, A-arms, shocks, hood, handlebar, tunnel, track, slide rails, idler wheels and rear shock">
+        <rect x="0" y="334" width="900" height="46" fill="var(--dsnow)"/>
+        <polygon points="190,298 306,256 312,270" fill="var(--dfill2)" stroke="var(--dline)" stroke-width="2"/>
+        <line x1="196" y1="300" x2="286" y2="206" stroke="var(--dmetal)" stroke-width="7"/>
+        <line x1="196" y1="300" x2="286" y2="206" stroke="#ff8a55" stroke-width="18" stroke-dasharray="3 5"/>
+        <rect x="180" y="240" width="14" height="78" rx="4" fill="var(--dmetal)" stroke="var(--dline)" stroke-width="2"/>
+        <path d="M306,316 L96,316 Q72,316 60,302 Q52,292 44,294 Q38,302 52,314 Q68,330 96,330 L306,330 Q314,330 314,323 Q314,316 306,316 Z" fill="var(--dfill)" stroke="var(--dline)" stroke-width="2.5"/>
+        <line x1="110" y1="333" x2="292" y2="333" stroke="var(--dmetal)" stroke-width="3"/>
+        <line x1="160" y1="334" x2="240" y2="334" stroke="var(--dtrack)" stroke-width="4"/>
+        <path d="M462,236 L797,272 A26,26 0 0 1 797,324 L486,324 Q440,324 432,292 Q426,258 462,236 Z" fill="none" stroke="var(--dtrack)" stroke-width="10"/>
+        <g id="lugs" fill="var(--dtrack)"></g>
+        <line x1="520" y1="308" x2="560" y2="246" stroke="var(--dmetal)" stroke-width="5"/>
+        <line x1="740" y1="308" x2="700" y2="250" stroke="var(--dmetal)" stroke-width="5"/>
+        <line x1="600" y1="306" x2="690" y2="250" stroke="var(--dmetal)" stroke-width="6"/>
+        <line x1="600" y1="306" x2="690" y2="250" stroke="#ff8a55" stroke-width="16" stroke-dasharray="3 5"/>
+        <line x1="486" y1="310" x2="792" y2="310" stroke="var(--dmetal)" stroke-width="7"/>
+        <line x1="486" y1="315.5" x2="792" y2="315.5" stroke="#ffffff" stroke-width="3"/>
+        <circle cx="560" cy="304" r="11" fill="var(--dfill2)" stroke="var(--dline)" stroke-width="2"/>
+        <circle cx="680" cy="304" r="11" fill="var(--dfill2)" stroke="var(--dline)" stroke-width="2"/>
+        <circle cx="797" cy="298" r="20" fill="var(--dfill2)" stroke="var(--dline)" stroke-width="2"/>
+        <circle cx="797" cy="298" r="5" fill="var(--dline)"/>
+        <rect x="424" y="204" width="400" height="24" fill="var(--dfill2)" stroke="var(--dline)" stroke-width="2"/>
+        <rect x="436" y="228" width="370" height="7" fill="var(--dmetal)"/>
+        <path d="M824,207 Q854,207 854,228" fill="none" stroke="var(--dline)" stroke-width="5"/>
+        <rect x="816" y="209" width="7" height="9" fill="#ff4d4d"/>
+        <rect x="838" y="226" width="8" height="78" rx="2" fill="var(--dtrack)"/>
+        <path d="M60,248 Q58,218 140,198 Q240,176 340,158 Q392,166 428,186 L428,214 L404,262 L120,262 Q70,262 60,248 Z" fill="var(--dfill)" stroke="var(--dline)" stroke-width="2.5"/>
+        <path d="M120,240 Q250,226 400,238" fill="none" stroke="#ff8a55" stroke-width="5"/>
+        <path d="M90,224 Q108,206 140,204 Q128,224 98,232 Z" fill="#fff6d8" stroke="var(--dline)" stroke-width="1.5"/>
+        <path d="M336,160 L370,100 Q378,92 386,100 L380,176 Z" fill="rgba(200,225,245,.35)" stroke="var(--dline)" stroke-width="2"/>
+        <path d="M424,200 Q424,180 452,178 L654,172 Q676,172 676,190 L676,204 L424,204 Z" fill="var(--dtrack)" stroke="var(--dline)" stroke-width="2"/>
+        <line x1="402" y1="182" x2="414" y2="132" stroke="var(--dmetal)" stroke-width="6"/>
+        <line x1="396" y1="136" x2="440" y2="128" stroke="var(--dline)" stroke-width="6" stroke-linecap="round"/>
+        <g id="badges"></g>
+      </svg>
+      <ul class="legend" id="legend"></ul>
+    </div>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <label for="nameA">Sled A <input id="nameA" placeholder="e.g. Crossfire 600"></label>
+    <label for="nameB">Sled B <input id="nameB" placeholder="e.g. Crossfire 800"></label>
+    <span id="prog"></span>
+    <button class="btn warn" id="reset" type="button">Clear all ticks</button>
+  </div>
+</div>
+
+<main class="wrap">
+  <p class="how"><b>How to use it:</b> tap a sled's box once for <b>OK</b> (✓) and again for <b>problem</b> (✕); a third tap clears it. Your ticks and numbers stay in this browser. To print a blank or filled copy, use your browser's Print command (⌘P or Ctrl+P), then tick it with a pen.</p>
+  <div id="list"></div>
+
+  <section class="sec" id="s-numbers">
+    <h2>Your numbers <small>compression and notes</small></h2>
+    <p class="intro">Write the readings here as you go. The compression check flags cylinders that are more than 10% apart, which usually means one of them is worn.</p>
+    <div class="nums" id="nums"></div>
+  </section>
+
+  <section class="sec" id="s-cant">
+    <h2>What you can't check without snow</h2>
+    <ul class="plain">
+      <li><b>Power under load.</b> On a stand the engine never works hard, so a weak cylinder or a "detonation" problem (fuel igniting too early, which damages pistons) can hide.</li>
+      <li><b>Clutches under load.</b> Whether the belt grips and the sled pulls cleanly up hills.</li>
+      <li><b>Cooling while riding hard.</b> Sleds are cooled by snow thrown onto their coolers, so you can't test this on dry ground.</li>
+      <li><b>Handling and suspension feel.</b> How it steers, rides bumps and sidehills.</li>
+    </ul>
+    <div class="callout"><b>Plan for it:</b> keep about <b>$500–1,000 per older sled</b> for surprises. For a big purchase, a dealer pre-purchase inspection (often $100–200) can add a <b>leak-down test</b>: the shop pressurizes the engine to find leaking crank seals, a common hidden problem on old two-strokes. If there's snow at higher elevation, offer to trailer the sleds to a Sno-Park with the seller and test them there.</div>
+  </section>
+
+  <section class="sec" id="s-walk">
+    <h2>Walk away if</h2>
+    <ul class="plain">
+      <li>The VIN plate is missing or doesn't match the title, or the title isn't in the seller's name.</li>
+      <li>The tunnel or bulkhead (the frame) is cracked.</li>
+      <li>The two cylinders' compression is more than about 10% apart.</li>
+      <li>Steady white steam from the exhaust after warm-up, or milky oil in a four-stroke: coolant is getting into the engine.</li>
+      <li>Heavy modifications with no receipts or records.</li>
+      <li>The seller won't let you see it start cold, or wants a deposit before you've seen it.</li>
+    </ul>
+  </section>
+
+  <section class="sec" id="s-close">
+    <h2>Closing the deal</h2>
+    <ul class="plain">
+      <li><b>Bill of sale:</b> date, price, the full VIN of each sled (and the trailer's), "sold as is", and both people's printed names and signatures. Write the real price.</li>
+      <li><b>Title:</b> the seller signs it over to you on the spot, in the seller's section. Check the name matches their ID.</li>
+      <li><b>Payment:</b> cash at the seller's bank or a cashier's check, handed over at the same moment as the signed title. Never wire money or pay a deposit to a seller you haven't met.</li>
+      <li><b>Registering in California:</b> an Application for Title or Registration (REG 343), the signed title and bill of sale, and a VIN inspection (REG 31) by DMV or another verifier. The fee is $54 per sled every two years. Because it's a private sale, you'll also owe use tax at your local sales-tax rate, about 8% of the price around Truckee. The trailer registers separately as a road vehicle.</li>
+    </ul>
+  </section>
+
+  <footer>Costs are rough 2026 ranges for parts or typical shop work, and vary by model and shop. When something looks wrong and you're not sure, take a photo and ask a dealer or an experienced rider before you pay.</footer>
+</main>
+
+<script>
+{
+const SECS=[
+{id:'s-before',t:'Before you go',sub:'on the phone',intro:'A few minutes of prep makes the showing much more useful.',items:[
+{id:'cold',t:'Ask for a cold engine',what:'An engine that hasn\'t been started yet that day. Hard starting, knocking and smoke all show up most clearly on a cold start.',how:'Ask the seller not to start the sled before you arrive. When you get there, touch the engine and exhaust pipe through the hood opening; they should be cool.',good:'Cold to the touch.',bad:'Already warm. Ask to come back, or treat starting as unknown and offer less.'},
+{id:'vinphoto',t:'Get the title and VIN ahead of time',what:'The VIN is the sled\'s 17-character serial number. It\'s on a plate or sticker on the side of the tunnel (the metal body behind the seat), usually the right side near the footrest.',how:'Ask the seller to text a photo of the title and the VIN plate.',good:'The VIN on the title matches the plate, the title is in the seller\'s name, and it doesn\'t say "salvage".',bad:'"Lost the title", someone else\'s name, or a missing plate. California needs the title or a full chain of bills of sale to register it.'},
+{id:'kit',t:'Pack the kit',what:'What you\'ll use at the sled.',how:'<ul class="plain"><li><b>Compression gauge</b>, the screw-in kind with a hose and a 14 mm adapter: about $20–40 at an auto parts store.</li><li><b>Spark-plug socket</b> to fit the plugs (the sled\'s tool kit under the seat usually has one).</li><li><b>Flashlight</b>, gloves, rags, and your phone for photos.</li><li><b>Jump pack</b> for electric-start sleds that have sat.</li><li><b>Track stand</b>: a metal stand that lifts the back of the sled so the track hangs free (about $50–100). Ask if the seller has one.</li><li>An experienced friend, if you can.</li></ul>'}
+]},
+{id:'s-paper',t:'Paperwork and history',sub:'first five minutes',items:[
+{id:'vin',t:'VIN matches the title',what:'Confirms the sled is the one on the title and isn\'t stolen.',how:'Find the plate on the tunnel and read every character against the title. Look for scratched or re-riveted plates.',good:'Every character matches; the seller\'s ID matches the name on the title.',bad:'Any mismatch. Walk away.'},
+{id:'records',t:'Receipts and service records',what:'Proof of work done. A "top end" means the pistons and cylinders were rebuilt, which resets the engine\'s wear.',how:'Ask for receipts for belts, clutch work, engine rebuilds and any modifications, with dates and mileage.',good:'Dated receipts from a shop, and stock parts kept for any mods.',bad:'Big modifications (turbo, exhaust, engine tuning) with no records.'},
+{id:'miles',t:'Miles and engine hours',what:'Miles show on the odometer; many sleds also count engine hours on the gauge. Hours matter more on mountain sleds, which work hard at low speed.',how:'Read both on the gauge and write them in "Your numbers" below.',good:'Trail sleds often cover 1,000–2,000 miles a season. Low numbers for the age need a reason, like years in storage.',bad:'A broken odometer means you judge wear from the parts instead, which makes the track, Hyfax and clutch checks more important.'}
+]},
+{id:'s-walk-around',t:'Walk-around, engine off',sub:'the outside of the sled',items:[
+{id:'tunnel',t:'Tunnel and bulkhead',what:'The <b>tunnel</b> is the aluminum "roof" over the track that the seat sits on. The <b>bulkhead</b> is the frame box at the front that holds the engine and front suspension.',how:'Shine a flashlight along the top and sides of the tunnel, especially where it joins the front of the sled and around the footrests. Lift the hood and look at the frame around the front suspension mounts.',good:'Scratches and small dents are normal.',bad:'Cracks (thin dark lines, often with dirt in them), popped rivets, or amateur welds. A cracked frame is expensive. Walk away.'},
+{id:'arms',t:'Skis, spindles and A-arms',what:'Each ski bolts to a <b>spindle</b>, an upright post. Two triangle-shaped <b>A-arms</b> on each side connect the spindle to the frame.',how:'Stand in front of the sled and look down its length: both skis should point straight ahead and be parallel. Sight along each A-arm to see if it\'s bent, and compare left with right.',good:'Straight, matching left and right.',bad:'A bent arm, a ski that points in or out, or fresh paint on one side only: signs of a hard hit. A-arm about $150–400 each, spindle $200–400.'},
+{id:'steer',t:'Steering play',what:'Looseness between the handlebars and skis, from worn joints and bushings.',how:'Have a helper hold the handlebars still. Grab the front of each ski and try to wiggle it side to side. Then turn the bars from full left to full right.',good:'Very little movement; it turns smoothly.',bad:'Clunks, or the ski moves while the bars don\'t. Usually worn tie-rod ends or bushings, about $50–200.'},
+{id:'carbide',t:'Carbides',what:'Under each ski is a steel <b>wear bar</b> running front to back. A strip of very hard, dark-gray metal is welded along its middle: the <b>carbide</b>. It bites into packed snow and ice so the sled turns, like a skate blade.',how:'Look under each ski with a flashlight, or tip the front of the sled up with a helper. Find the steel bar, then the darker strip on its middle part.',good:'The carbide has a clear raised edge, like a narrow blade. Careful, good ones are sharp.',bad:'Chunks missing, worn flat with no edge, no carbide at all, or the steel bar worn thin or bent. Worn carbides make the sled push straight when you turn on hard trails.',fix:'About $40–150 per pair. Two nuts per ski, one of the easiest jobs. On mountain sleds in deep powder they matter much less.',fig:'carbide'},
+{id:'shocks',t:'Front and rear shocks',what:'Oil-filled tubes inside the coil springs at the front, and inside the rear suspension under the seat. They stop the sled bouncing.',how:'Look at each shock body for an oily film or caked dirt. Push down hard on the front of the sled, then on the seat, and let go.',good:'Dry shock bodies; the sled rises once smoothly and stops.',bad:'Oily or wet shocks, or the sled keeps bouncing. A rebuild is about $100–200 per shock at a shock shop.'},
+{id:'track',t:'Track, lugs and clips',what:'The track is the rubber belt that drives the sled. <b>Lugs</b> are the rubber paddles on the outside. Thin fiberglass <b>rods</b> inside the track keep it stiff side to side. <b>Clips</b> are small metal pieces on the inside surface.',how:'With the back of the sled on a track stand, turn the track slowly by hand and look at the whole loop, outside and inside.',good:'All lugs present (a few small nicks are fine); no rods showing; clips all there.',bad:'Torn or missing lugs, a rod poking out or a section that folds, ripped holes, missing clips. A new track is about $600–1,200 plus installation.'},
+{id:'hyfax',t:'Hyfax (the slides)',what:'The rear suspension has two long aluminum <b>rails</b>, and the track loops around them. A strip of tough plastic runs along the bottom of each rail: the <b>Hyfax</b>, or "slides". The track\'s metal clips slide along it, cooled and lubricated by snow.',how:'Look along the side of the sled, low down, between the track and the rail. The easiest places to see the strip are the back end of each rail, where it curves up, and the front tips. Many strips have a groove molded along the side: the <b>wear line</b>.',good:'An even, thick strip, still well above the wear line. With no line, new slides are roughly ½ to ⅝ inch tall.',bad:'Worn to the line, wavy or melted-looking edges (ridden on ice or thin snow), or shiny scratched aluminum where the plastic should be: the rail itself is being cut.',fix:'About $40–80 a pair; a shop charges about $100–200 to fit them because the track has to be loosened. Not a reason to walk away, but a fair reason to ask for less.',fig:'hyfax'},
+{id:'idlers',t:'Idler wheels',what:'The plastic wheels on the rails that the track rolls over, each with a bearing in the middle.',how:'With the track lifted, spin each wheel you can reach by hand: the big ones at the back and the small ones along the rails.',good:'Spins freely and quietly.',bad:'Gritty or grinding feel, wobble, chunks missing. A bearing is about $10–20, a wheel $20–50.'},
+{id:'plastics',t:'Hood, seat and windshield',what:'Mostly cosmetic, but useful for the price.',how:'Look for cracks in the hood and side panels, tears in the seat, and a scratched or cloudy windshield.',good:'Wear that matches the age.',bad:'Cracked hood mounts or a torn seat. A seat cover is about $100–250; a hood $300–800.'}
+]},
+{id:'s-hood',t:'Under the hood, engine off',sub:'open the hood or side panel',items:[
+{id:'belt',t:'Drive belt',what:'The wide rubber belt between the two clutches. It carries the engine\'s power to the track, like a bicycle chain.',how:'Look at both sides and both edges. You can usually turn it by hand to see all of it.',good:'Square edges, no cracks, matte sides.',bad:'Cracks across it, frayed or chunked edges, shiny glazed sides, or a burnt smell. About $100–200; carry a spare anyway.'},
+{id:'clutch',t:'Clutches',what:'Two pulley-like units: the front one on the engine and the rear one that drives the track. The cone-shaped faces the belt rides on are called <b>sheaves</b>.',how:'Shine a light on the faces where the belt touches.',good:'Smooth faces, maybe a dark ring where the belt runs.',bad:'Grooves you can catch with a fingernail, rust, or thick black dust everywhere. A clutch service is about $150–400.'},
+{id:'coolant',t:'Coolant',what:'Antifreeze in a plastic bottle under the hood. It runs through <b>heat exchangers</b>, the metal coolers under the tunnel and footrests that snow cools.',how:'Check the level between the marks and the color. Look under the tunnel and footrests for crusty stains, leaks or dents.',good:'At the mark, clean colored liquid.',bad:'Low, rusty brown, oily film, or leaking coolers. A flush is about $50–100; cooler repair $200 and up.'},
+{id:'oil',t:'Two-stroke oil tank',what:'Most two-stroke sleds have a separate oil tank, and a pump feeds oil into the engine automatically. If that pump fails, the engine is destroyed within minutes.',how:'Find the tank (its cap usually shows an oil can) and check it holds two-stroke oil.',good:'Full or close to it.',bad:'Empty, or the seller says "I just mix oil in the gas": ask why. The pump may be disconnected or broken.'},
+{id:'chain',t:'Chaincase',what:'A sealed box, usually on the left side, with a chain and gears that drive the track, sitting in oil. (2013 and later Polaris Pro-RMKs use a belt drive here instead.)',how:'Look for drips around it. Some have a dipstick or check plug.',good:'No leaks; clean oil.',bad:'Metal flakes in the oil, burnt smell, leaks. Oil change about $30; a worn chain $100–300.'},
+{id:'fuel',t:'Fuel',what:'Gas that has sat for months turns stale and leaves varnish that clogs carburetors and injectors.',how:'Open the gas cap, sniff, and look in with a flashlight.',good:'Smells like normal gas and looks clear.',bad:'Sour, paint-like smell, cloudy fuel or debris. Carburetors need cleaning, about $150–400 per sled.'},
+{id:'mice',t:'Wiring and rodent damage',what:'Mice love stored sleds. They chew wires and nest in the airbox (the black plastic box that feeds air to the engine).',how:'Look along the wiring and around the airbox for chewed insulation, nests and droppings.',good:'Clean wiring.',bad:'Chewed wires or nests. Small repairs are cheap; a chewed main wiring harness is not.'}
+]},
+{id:'s-run',t:'Engine running',sub:'keep it short',intro:'',warn:'<b>No snow means no cooling.</b> Keep running time to a few minutes, never ride it on dirt, gravel or pavement, and never stand behind a spinning track: it can throw lugs, studs or rods.',items:[
+{id:'start',t:'Cold start',what:'How the engine starts after sitting cold.',how:'Let the seller start it their normal way. Count the pulls or seconds of cranking.',good:'Starts within a few pulls and idles on its own within a minute.',bad:'Needs starting spray, many pulls, dies unless the throttle is held, or knocks.'},
+{id:'smoke',t:'Exhaust smoke',what:'What comes out of the exhaust tells you about the engine inside.',how:'Watch the exhaust for the first two minutes.',good:'On a two-stroke, light blue smoke at a cold start that clears within a minute or two.',bad:'Thick blue smoke that keeps coming (engine wear), white steam that keeps coming after warm-up (coolant leaking into the engine: walk away), or black smoke (running rich).'},
+{id:'idle',t:'Idle and temperature',what:'A steady idle and normal temperature reading.',how:'Let it idle for one to two minutes while you listen and watch the gauge, then shut it off.',good:'Steady idle, no rattles or knocks, no warning lights.',bad:'Temperature warning, knocking, or an idle that surges up and down.'},
+{id:'spin',t:'Track spin on a stand',what:'With the back lifted, you can watch the clutches and track work.',how:'Everyone stands to the side. Squeeze the throttle gently: the engine revs, then the track starts turning when the clutch "engages" (around 3,000–4,500 rpm). A few seconds at low speed is enough.',good:'The track starts smoothly and runs straight and centered; bearings are quiet.',bad:'Jerking or shuddering (belt or clutch), squealing (belt slipping), grinding or clicking (bearings or chaincase), or a track that runs crooked or rubs.'},
+{id:'brake',t:'Brake',what:'The hand lever on the left grip stops the track.',how:'With the track turning slowly, squeeze the brake.',good:'Firm lever; the track stops quickly.',bad:'The lever pulls to the grip or feels spongy, or fluid leaks at the brake. Bleeding is about $50–100; pads $40–80.'},
+{id:'reverse',t:'Reverse (if it has it)',what:'Electronic reverse reverses the engine at the press of a button; older sleds may have a lever.',how:'Engage reverse with the track lifted.',good:'The track runs backwards.',bad:'Nothing happens, or it grinds.'},
+{id:'kill',t:'Kill switch and tether',what:'The red stop button on the handlebar, and the coiled cord clipped to the rider that pulls out to stop the engine if you fall off.',how:'Press the button; restart; pull the tether.',good:'The engine stops instantly each time.',bad:'It doesn\'t stop. That\'s a safety problem to fix before riding.'},
+{id:'lights',t:'Lights, gauges and heat',what:'Headlight high and low beam, taillight, brake light, the gauge, heated grips and the heated thumb throttle.',how:'Switch each on. Set the grip heat to high and wait one to two minutes.',good:'Everything works; both grips and the thumb warmer get warm.',bad:'One cold grip is common: a heater element is about $30–80 per side.'}
+]},
+{id:'s-comp',t:'After it has run: compression test',sub:'the single best engine check',items:[
+{id:'comp',t:'Compression test',what:'Measures how well each cylinder seals. On a two-stroke it\'s the best single sign of engine health, and the cylinders should read about the same.',how:'<ol class="steps"><li>Shut the engine off. Pull the cap (wire) off each spark plug.</li><li>Unscrew the plugs with the plug socket. Keep track of which came from which cylinder.</li><li>Put each plug back in its cap and rest it against bare engine metal, so the ignition doesn\'t spark into the air.</li><li>Screw the gauge into one plug hole by hand until snug.</li><li>Hold the throttle wide open and pull the starter cord (or crank) until the needle stops rising, usually 4–6 pulls.</li><li>Write the number below, release the gauge, and repeat on the other cylinder.</li></ol>',good:'The two readings within about 10% of each other. Many older two-strokes read somewhere around 110–160 psi; the gauge and your altitude change the number, so the comparison matters most.',bad:'More than 10% apart, or one much lower: the engine needs a rebuild, about $1,000–2,000 or more.'},
+{id:'plugs',t:'Spark plug color',what:'The tip of each plug shows how that cylinder burns fuel.',how:'Look at the tip of each plug you just removed.',good:'Tan or light brown, and both plugs look alike.',bad:'Black and sooty or wet with oil (running rich or worn), chalky white (running lean, which can melt a piston), or one plug very different from the other.'}
+]},
+{id:'s-move',t:'Moving it',sub:'optional',items:[
+{id:'move',t:'A few yards on soft ground',what:'Shows the sled moves forward and steers.',how:'Only on wet grass, pine needles or frost, and only a few yards.',good:'Moves off smoothly and steers.',bad:'Don\'t ride it on dirt, gravel or pavement: that damages the Hyfax, carbides and track in seconds.'}
+]}
+];
+const FIGS={
+hyfax:`<div class="figs"><figure><svg viewBox="0 0 260 160" role="img" aria-label="Good Hyfax: thick plastic strip under the rail, well below the wear line"><rect class="f-rail" x="20" y="18" width="220" height="34" rx="4"/><text class="f-t" x="130" y="40" text-anchor="middle">Aluminum rail</text><rect class="f-hy" x="20" y="52" width="220" height="36"/><line class="f-wl" x1="20" y1="66" x2="240" y2="66"/><text class="f-t" x="30" y="82">Hyfax</text><text class="f-t" x="232" y="62" text-anchor="end" style="font-size:13px">wear line</text><rect class="f-trk" x="8" y="104" width="244" height="22"/><rect class="f-clip" x="112" y="94" width="40" height="11"/><line class="f-tl" x1="152" y1="100" x2="172" y2="140"/><text class="f-t" x="176" y="146">track clip</text></svg><figcaption><b class="g">Good:</b> thick, flat strip, plenty of plastic below the line.</figcaption></figure><figure><svg viewBox="0 0 260 160" role="img" aria-label="Worn Hyfax: thin strip worn to the wear line with a melted wavy edge"><rect class="f-rail" x="20" y="18" width="220" height="34" rx="4"/><text class="f-t" x="130" y="40" text-anchor="middle">Aluminum rail</text><path class="f-hy" d="M20,52 H240 V68 Q228,73 214,67 Q200,61 186,69 Q172,75 158,67 Q144,61 130,69 Q116,75 102,68 Q88,62 74,69 Q60,74 46,67 Q32,62 20,68 Z"/><line class="f-wl" x1="20" y1="66" x2="240" y2="66"/><rect class="f-trk" x="8" y="104" width="244" height="22"/><rect class="f-clip" x="112" y="94" width="40" height="11"/><text class="f-t" x="130" y="92" text-anchor="middle">gap: clips start cutting the rail</text></svg><figcaption><b class="b">Worn:</b> down to the line, wavy melted edge.</figcaption></figure></div>`,
+carbide:`<div class="figs"><figure><svg viewBox="0 0 260 130" role="img" aria-label="Good carbide: dark strip with a sharp edge under the steel wear bar"><path class="f-ski" d="M246,40 H62 Q36,40 24,18 Q18,10 12,16 Q20,46 54,58 H246 Z"/><text class="f-tw" x="150" y="54" text-anchor="middle">ski</text><rect class="f-bar" x="60" y="58" width="176" height="9"/><polygon class="f-carb" points="100,67 192,67 190,77 102,77"/><line class="f-tl" x1="146" y1="78" x2="140" y2="100"/><text class="f-t" x="140" y="116" text-anchor="middle">carbide</text><line class="f-tl" x1="222" y1="68" x2="226" y2="100"/><text class="f-t" x="226" y="116" text-anchor="middle">wear bar</text></svg><figcaption><b class="g">Good:</b> a raised dark strip with a crisp edge.</figcaption></figure><figure><svg viewBox="0 0 260 130" role="img" aria-label="Worn carbide: chipped strip and a thin wear bar"><path class="f-ski" d="M246,40 H62 Q36,40 24,18 Q18,10 12,16 Q20,46 54,58 H246 Z"/><text class="f-tw" x="150" y="54" text-anchor="middle">ski</text><path class="f-bar" d="M60,58 H236 V67 H120 Q90,67 80,63 Q70,60 60,62 Z"/><rect class="f-carb" x="104" y="67" width="18" height="3"/><rect class="f-carb" x="146" y="67" width="12" height="2"/><rect class="f-carb" x="176" y="67" width="9" height="3"/><text class="f-t" x="140" y="100" text-anchor="middle">chipped, worn flat</text><text class="f-t" x="140" y="118" text-anchor="middle">bar thin at the front</text></svg><figcaption><b class="b">Worn:</b> carbide chipped away; the bar is wearing thin.</figcaption></figure></div>`
+};
+const LEG=[[1,'Skis and carbides','i-carbide',206,323],[2,'Spindles and A-arms','i-arms',270,274],[3,'Front and rear shocks','i-shocks',216,284],[4,'Under the hood: belt, clutches, engine','s-hood',250,212],[5,'Handlebar: kill switch, heated grips','i-kill',440,118],[6,'Tunnel, bulkhead and VIN','i-tunnel',620,216],[7,'Track, lugs and clips','i-track',600,331],[8,'Slide rails and Hyfax','i-hyfax',740,312],[9,'Idler wheels','i-idlers',797,298],[10,'Rear suspension shock','i-shocks',645,278]];
+const K='sled-inspection-v1';
+let S={};
+try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){S={}}
+S.m=S.m||{};S.f=S.f||{};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=s=>document.querySelector(s);
+const lugs=[];for(let x=492;x<=788;x+=16)lugs.push(`<rect x="${x}" y="328" width="7" height="6"/>`);
+$('#lugs').innerHTML=lugs.join('');
+$('#badges').innerHTML=LEG.map(l=>`<a href="#${l[2]}" class="badge" aria-label="${l[1]}"><circle cx="${l[3]}" cy="${l[4]}" r="15" fill="#ff7a45" stroke="#0b1d30" stroke-width="2.5"/><text x="${l[3]}" y="${l[4]+6}" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="700" font-size="17" fill="#10202f">${l[0]}</text></a>`).join('');
+$('#legend').innerHTML=LEG.map(l=>`<li><a href="#${l[2]}"><span class="num">${l[0]}</span>${l[1]}</a></li>`).join('');
+const row=(c,l,v)=>v?`<dt class="${c}">${l}</dt><dd>${v}</dd>`:'';
+const item=it=>`<article class="item" id="i-${it.id}"><div class="marks"><button type="button" class="mk" data-i="${it.id}" data-s="a"><i></i><span class="na">Sled A</span></button><button type="button" class="mk" data-i="${it.id}" data-s="b"><i></i><span class="nb">Sled B</span></button></div><div><h3>${it.t}</h3><dl>${row('','What it is',it.what)}${row('','How to check',it.how)}${row('g','Good',it.good)}${row('b','Problem',it.bad)}${row('','Fix cost',it.fix)}</dl>${it.fig?FIGS[it.fig]:''}</div></article>`;
+$('#list').innerHTML=SECS.map(s=>`<section class="sec" id="${s.id}"><h2>${s.t}<small>${s.sub||''}</small></h2>${s.intro?`<p class="intro">${s.intro}</p>`:''}${s.warn?`<div class="callout">${s.warn}</div>`:''}${s.items.map(item).join('')}</section>`).join('');
+const ALL=SECS.flatMap(s=>s.items.map(i=>i.id));
+const ICON=['','✓','✕'];
+const paint=()=>{
+  document.querySelectorAll('.mk').forEach(b=>{const v=(S.m[b.dataset.i]||{})[b.dataset.s]||0;b.dataset.v=v;b.querySelector('i').textContent=ICON[v];const nm=b.dataset.s==='a'?(S.f.nameA||'Sled A'):(S.f.nameB||'Sled B');b.setAttribute('aria-label',`${nm}: ${['not checked','OK','problem'][v]}`)});
+  const na=S.f.nameA||'Sled A',nb=S.f.nameB||'Sled B';
+  document.querySelectorAll('.na').forEach(e=>e.textContent=na);
+  document.querySelectorAll('.nb').forEach(e=>e.textContent=nb);
+  const cnt=s=>{let d=0,p=0;ALL.forEach(id=>{const v=(S.m[id]||{})[s]||0;if(v)d++;if(v===2)p++});return `${d}/${ALL.length} checked, ${p} problem${p===1?'':'s'}`};
+  $('#prog').textContent=`${na}: ${cnt('a')} · ${nb}: ${cnt('b')}`;
+  document.querySelectorAll('.cn-a').forEach(e=>e.textContent=na);
+  document.querySelectorAll('.cn-b').forEach(e=>e.textContent=nb);
+};
+$('#list').addEventListener('click',e=>{const b=e.target.closest('.mk');if(!b)return;const m=S.m[b.dataset.i]=S.m[b.dataset.i]||{};m[b.dataset.s]=((m[b.dataset.s]||0)+1)%3;save();paint()});
+const F=[['price','Asking price','text'],['miles','Miles','text'],['hours','Engine hours','text'],['c1','Cylinder 1 (psi)','number'],['c2','Cylinder 2 (psi)','number']];
+$('#nums').innerHTML=['A','B'].map(k=>`<div class="card"><h3 class="cn-${k.toLowerCase()}">Sled ${k}</h3><div class="fl">${F.map(f=>`<label for="${f[0]}${k}">${f[1]}</label><input id="${f[0]}${k}" type="${f[2]}" inputmode="${f[2]==='number'?'decimal':'text'}" data-f="${f[0]}${k}">`).join('')}<div class="verdict" id="v${k}" aria-live="polite">Enter both cylinders to compare.</div><textarea id="notes${k}" data-f="notes${k}" aria-label="Notes for sled ${k}" placeholder="Notes: anything odd, photos to take, questions for the seller"></textarea></div></div>`).join('');
+const verdict=k=>{const a=parseFloat(S.f['c1'+k]),b=parseFloat(S.f['c2'+k]),el=$('#v'+k);if(!(a>0&&b>0)){el.className='verdict';el.textContent='Enter both cylinders to compare.';return}const d=Math.abs(a-b)/Math.max(a,b)*100;const ok=d<=10;el.className='verdict '+(ok?'ok':'bad');el.textContent=`${d.toFixed(1)}% apart: `+(ok?'within 10%, a good sign.':'more than 10% apart, likely engine wear.')};
+document.querySelectorAll('[data-f]').forEach(el=>{el.value=S.f[el.dataset.f]||'';el.addEventListener('input',()=>{S.f[el.dataset.f]=el.value;save();verdict('A');verdict('B')})});
+['nameA','nameB'].forEach(id=>{const el=document.getElementById(id);el.value=S.f[id]||'';el.addEventListener('input',()=>{S.f[id]=el.value.trim();save();paint()})});
+let armed=0,tm;
+$('#reset').addEventListener('click',()=>{const b=$('#reset');if(!armed){armed=1;b.textContent='Tap again to clear';tm=setTimeout(()=>{armed=0;b.textContent='Clear all ticks'},3000);return}clearTimeout(tm);armed=0;S.m={};save();paint();b.textContent='Clear all ticks'});
+verdict('A');verdict('B');paint();
+}
+</script>
+</body>
+</html>

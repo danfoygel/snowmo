@@ -12,6 +12,12 @@ python3 -m http.server 8765
 
 Prices and specs are typical ranges and published 2027 starting prices as of December 2026. Confirm them with manufacturers and dealers.
 
+## Inspection sheet
+
+**Live:** https://danfoygel.github.io/snowmo/inspection/
+
+`inspection/index.html` is a printable checklist for looking at a used sled when there's no snow to test ride on. A labeled side-view drawing links to each check. Every check says what the part is, where to find it, how to check it, what good and bad look like, and roughly what a fix costs, with good-vs-worn drawings for Hyfax and carbides. Each check has a tick box for two sleds (OK, then problem), and a numbers panel compares compression readings between cylinders. Ticks, names and notes are stored in the browser. It ends with what can't be tested without snow, walk-away signs, and closing the deal, including California registration. It's self-contained and opens directly from disk.
+
 ## Model catalog
 
 **Live:** https://danfoygel.github.io/snowmo/models/
