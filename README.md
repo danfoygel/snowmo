@@ -12,6 +12,12 @@ python3 -m http.server 8765
 
 Prices and specs are typical ranges and published 2027 starting prices as of December 2026. Confirm them with manufacturers and dealers.
 
+## History
+
+**Live:** https://danfoygel.github.io/snowmo/history/
+
+`history/index.html` is an illustrated history of the snowmobile, the third tab beside the buyer's guide and the model catalog. It runs era by era from the 1901 steam log hauler, Model T conversions and motor toboggans through Bombardier's snow buses, the first one-person sleds of 1956–59, the early-1970s boom and the shakeout that followed, the suspension and horsepower race, cleaner engines and rider-forward chassis, to today's turbo, snow-bike and electric machines. Every machine is drawn as an inline SVG side view (simplified, not any one brand's exact design). It has a clickable overview timeline, a line-up of twelve machines, a chart of annual sales, a chart of which brands survived, part-by-part then-and-now diagrams, a 1959-vs-2027 comparison, and short profiles of the key people. It's self-contained and opens directly from disk.
+
 ## Inspection sheet
 
 **Live:** https://danfoygel.github.io/snowmo/inspection/

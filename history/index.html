@@ -1,0 +1,1187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sled History</title>
+<meta name="description" content="An illustrated history of the snowmobile, from steam log haulers and Model T conversions to the first one-person sleds, the 1970s boom and bust, the horsepower wars, cleaner engines, and today's turbo and electric sleds.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2a44'/%3E%3Cpath d='M32 10v44M13 21l38 22M13 43l38-22' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f3f6f9; --surface:#ffffff; --surface-2:#eaf0f6; --ink:#0f1b2a; --ink-2:#3f4f63; --muted:#66768a;
+  --line:#d8e1ea; --accent:#d9480f; --accent-soft:#fde8dc; --data:#2a6fb0; --data-soft:#dbe9f6; --data-2:#9cc3e6;
+  --good:#1f7a4d; --good-soft:#dcf1e6; --warn:#a15c00; --warn-soft:#fbeed6; --bad:#b42318; --bad-soft:#fde4e1;
+  --night1:#0d2238; --night2:#1d4e7a;
+  --sky1:#dcebf7; --sky2:#f4f9fd; --hill:#c4d8ea; --snow:#ffffff; --plate-line:#c9d8e6;
+  --shadow:0 1px 2px rgba(15,27,42,.06),0 4px 16px rgba(15,27,42,.06);
+  --radius:14px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0a1119; --surface:#111b27; --surface-2:#172433; --ink:#e7eef6; --ink-2:#b2c0cf; --muted:#8597aa;
+    --line:#223245; --accent:#ff7b3a; --accent-soft:#3a2216; --data:#5ea8e6; --data-soft:#16304a; --data-2:#2f5f8c;
+    --good:#4cc38a; --good-soft:#12301f; --warn:#f0a948; --warn-soft:#33260f; --bad:#ff7a6e; --bad-soft:#3a1714;
+    --night1:#050c15; --night2:#123553;
+    --sky1:#9fb7cc; --sky2:#c6d5e2; --hill:#8ea8bf; --snow:#e6eef5; --plate-line:#2b3d52;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0a1119; --surface:#111b27; --surface-2:#172433; --ink:#e7eef6; --ink-2:#b2c0cf; --muted:#8597aa;
+  --line:#223245; --accent:#ff7b3a; --accent-soft:#3a2216; --data:#5ea8e6; --data-soft:#16304a; --data-2:#2f5f8c;
+  --good:#4cc38a; --good-soft:#12301f; --warn:#f0a948; --warn-soft:#33260f; --bad:#ff7a6e; --bad-soft:#3a1714;
+  --night1:#050c15; --night2:#123553;
+  --sky1:#9fb7cc; --sky2:#c6d5e2; --hill:#8ea8bf; --snow:#e6eef5; --plate-line:#2b3d52;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Barlow Condensed",Inter,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:.01em}
+h2{font-size:clamp(2rem,4.5vw,2.9rem);font-weight:700}
+h3{font-size:1.45rem;font-weight:600}
+h4{font-size:1.15rem;font-weight:600}
+p{margin:0 0 1em}
+a{color:var(--data)}
+.small{font-size:.86rem;color:var(--muted)}
+.muted{color:var(--muted)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+@media (max-width:600px){.wrap{padding:0 16px}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* nav (same as the other Sled School pages) */
+.topnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.topnav .wrap{display:flex;align-items:center;gap:14px;height:54px}
+.brand{font-family:"Barlow Condensed";font-weight:700;font-size:1.35rem;white-space:nowrap;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px}
+.brand svg{width:22px;height:22px}
+.navlinks{display:flex;gap:2px;min-width:0;flex:1}
+.navlinks .s{display:none}
+@media (max-width:540px){.navlinks .l,.brand .bt{display:none}.navlinks .s{display:inline}.navlinks a{padding:6px 7px}.topnav .wrap{gap:8px}}
+.navlinks a{white-space:nowrap;text-decoration:none;color:var(--ink-2);font-size:.86rem;font-weight:500;padding:6px 10px;border-radius:8px}
+.navlinks a:hover,.navlinks a.active{background:var(--surface-2);color:var(--ink)}
+.themebtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;width:34px;height:34px;display:grid;place-items:center;cursor:pointer;flex:none}
+
+/* era jump bar */
+.erabar{position:sticky;top:54px;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.erabar .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;height:46px;align-items:center;mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.erabar .wrap::-webkit-scrollbar{display:none}
+.erabar a{flex:none;text-decoration:none;color:var(--ink-2);font-size:.8rem;font-weight:500;padding:4px 10px;border-radius:999px;border:1px solid transparent;white-space:nowrap}
+.erabar a b{font-family:"Barlow Condensed";font-weight:700;color:var(--accent);margin-right:5px;font-size:.92rem}
+.erabar a:hover,.erabar a.active{background:var(--surface);border-color:var(--line);color:var(--ink)}
+
+/* hero */
+.hero{position:relative;color:#fff;background:linear-gradient(180deg,var(--night1),var(--night2));overflow:hidden}
+.hero .wrap{position:relative;z-index:2;padding-top:64px;padding-bottom:200px}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.hero .eyebrow{color:#ffb38a}
+.hero h1{font-size:clamp(2.8rem,8vw,5.4rem);font-weight:700;margin:0 0 .15em;line-height:.95;max-width:12em;text-wrap:balance}
+.hero p.lede{font-size:clamp(1.05rem,2.2vw,1.28rem);max-width:660px;color:#d6e4f2}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:30px;max-width:860px}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 14px}
+.hero-stats b{display:block;font-family:"Barlow Condensed";font-size:1.9rem;line-height:1}
+.hero-stats span{font-size:.8rem;color:#c3d4e6}
+@media (max-width:700px){.hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero-art{position:absolute;inset:auto 0 0 0;z-index:1;width:100%;height:230px}
+.hero-parade{position:absolute;left:0;right:0;bottom:26px;z-index:1;height:120px;display:flex;justify-content:center;gap:0;pointer-events:none;opacity:.95}
+.hero-parade svg{height:100%;width:auto;flex:none}
+@media (max-width:760px){.hero-parade svg:nth-child(n+4){display:none}}
+
+/* sections */
+section.chapter{padding:70px 0 20px}
+.chapter-head{max-width:780px;margin-bottom:26px}
+.chapter-head p{color:var(--ink-2);font-size:1.08rem}
+.num{font-family:"Barlow Condensed";color:var(--accent);font-weight:700;font-size:1rem;letter-spacing:.12em}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:900px){.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.g2,.g3{grid-template-columns:minmax(0,1fr)}}
+.callout{border-left:4px solid var(--accent);background:var(--accent-soft);padding:14px 18px;border-radius:0 12px 12px 0;margin:18px 0}
+.callout.info{border-color:var(--data);background:var(--data-soft)}
+.callout p:last-child{margin:0}
+
+/* era layout */
+.era{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:start}
+.era .story p{font-size:1.02rem}
+.era .story h3{margin-top:1.4em}
+.era .art{display:grid;gap:14px}
+@media (max-width:900px){.era{grid-template-columns:minmax(0,1fr)}.era .art{order:-1}}
+
+/* illustration plates */
+.plate{margin:0;background:linear-gradient(180deg,var(--sky1),var(--sky2));border:1px solid var(--plate-line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.plate svg{display:block;width:100%;height:auto}
+.plate figcaption{background:var(--surface);border-top:1px solid var(--line);padding:10px 14px;font-size:.86rem;color:var(--ink-2)}
+.plate figcaption b{display:block;font-family:"Barlow Condensed";font-size:1.15rem;color:var(--ink);font-weight:600;line-height:1.2}
+.plate figcaption .yr{font-family:"Barlow Condensed";font-weight:700;color:var(--accent);margin-right:6px}
+.plate.mini figcaption{padding:8px 10px;font-size:.78rem}
+.plate.mini figcaption b{font-size:1rem}
+.drawnote{font-size:.76rem;color:var(--muted);margin:2px 2px 0}
+
+/* lineup */
+.lineup{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,1fr);gap:12px;overflow-x:auto;padding:4px 2px 14px;scroll-snap-type:x proximity}
+.lineup .plate{scroll-snap-align:start}
+.lineup a{text-decoration:none;color:inherit;display:block}
+.lineup a:hover .plate,.lineup a:focus-visible .plate{border-color:var(--accent)}
+.lineup a:focus-visible{outline:none}
+
+/* milestone list */
+.miles{list-style:none;margin:18px 0 0;padding:0;border-left:2px solid var(--line)}
+.miles li{position:relative;padding:0 0 14px 22px;font-size:.94rem;color:var(--ink-2)}
+.miles li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.miles li b{font-family:"Barlow Condensed";font-size:1.08rem;color:var(--ink);margin-right:6px}
+
+/* overview timeline */
+.tlwrap{overflow-x:auto;padding-bottom:6px}
+.tl svg{display:block;min-width:900px;width:100%;height:auto}
+.tl .band text{font:700 12px "Barlow Condensed",Inter;letter-spacing:.06em;text-transform:uppercase}
+.tl .ev{cursor:pointer}
+.tl .ev circle{fill:var(--surface);stroke:var(--accent);stroke-width:2.5}
+.tl .ev:hover circle,.tl .ev:focus circle{fill:var(--accent)}
+.tl .ev:focus{outline:none}
+.tl .yr{fill:var(--muted);font:12px Inter}
+.tl .lbl{fill:var(--ink-2);font:500 11.5px Inter}
+.tl .axis{stroke:var(--line);stroke-width:2}
+
+/* charts */
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.grid-line{stroke:var(--line);stroke-width:1}
+.axis-text{fill:var(--muted);font:12px Inter}
+.series{fill:none;stroke:var(--data);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.series-area{fill:var(--data);opacity:.12}
+.dot{fill:var(--data);stroke:var(--surface);stroke-width:2}
+.xhair{stroke:var(--ink-2);stroke-width:1;stroke-dasharray:3 3}
+.anno{fill:var(--ink-2);font:500 11.5px Inter}
+.anno-line{stroke:var(--muted);stroke-width:1}
+.charthead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.charthead h3{margin:0}
+.viewtoggle{font:inherit;font-size:.8rem;font-weight:600;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);border-radius:8px;padding:4px 10px;cursor:pointer}
+.datatable{display:none;margin-top:14px;overflow-x:auto}
+.datatable.show{display:block}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
+.table-wrap table{min-width:640px}
+.table-wrap th{background:var(--surface-2)}
+
+/* brand lanes */
+.lanes svg{display:block;width:100%;min-width:720px;height:auto}
+.lanes .lane-bg{fill:var(--surface-2)}
+.lanes .lane-bar{fill:var(--data)}
+.lanes .lane-bar.gone{fill:var(--muted);opacity:.55}
+.lanes .lane-bar.ev{fill:var(--good)}
+.lanes .lane-name{fill:var(--ink);font:600 13px Inter}
+.lanes .lane-note{fill:var(--muted);font:11.5px Inter}
+.lanes .mark .v{fill:var(--surface);stroke:var(--ink);stroke-width:2}
+.lanes .mark{cursor:default}
+.lanes .mark:hover .v,.lanes .mark:focus .v{fill:var(--accent);stroke:var(--accent)}
+.lanes .mark:focus{outline:none}
+
+/* tech compare */
+.tech{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.tech{grid-template-columns:minmax(0,1fr)}}
+.tech .card svg{display:block;width:100%;height:auto;margin:6px 0 10px;border-radius:10px;background:linear-gradient(180deg,var(--sky1),var(--sky2))}
+.tech .card p{font-size:.92rem;color:var(--ink-2);margin:0}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--surface-2);color:var(--ink-2);margin-right:4px}
+.tag.o{background:var(--accent-soft);color:var(--accent)}
+
+/* people */
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:900px){.people{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.people{grid-template-columns:minmax(0,1fr)}}
+.person{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:start}
+.person .ini{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--night2);color:#fff;font:700 1.2rem "Barlow Condensed"}
+.person h4{margin:0 0 .1em}
+.person .yrs{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.person p{font-size:.88rem;color:var(--ink-2);margin:.3em 0 0}
+
+#tip{position:fixed;z-index:100;pointer-events:none;background:var(--ink);color:var(--bg);font-size:.8rem;line-height:1.4;padding:7px 10px;border-radius:8px;max-width:260px;opacity:0;transition:opacity .12s;box-shadow:var(--shadow)}
+#tip.on{opacity:1}
+#tip b{display:block}
+
+footer{margin-top:80px;padding:40px 0 60px;border-top:1px solid var(--line);background:var(--surface);font-size:.88rem;color:var(--ink-2)}
+footer h4{color:var(--ink)}
+footer ul{padding-left:1.1em}
+footer li{margin:.25em 0}
+</style>
+</head>
+<body>
+
+<nav class="topnav" aria-label="Site">
+  <div class="wrap">
+    <a class="brand" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2 2.5M12 2l2 2.5M12 22l-2-2.5M12 22l2-2.5"/></svg><span class="bt">Sled School</span></a>
+    <div class="navlinks">
+      <a href="../"><span class="l">Buyer's guide</span><span class="s">Guide</span></a><a href="../models/"><span class="l">Model catalog</span><span class="s">Catalog</span></a><a href="./" class="active" aria-current="page">History</a>
+    </div>
+    <button class="themebtn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">An illustrated history · 1901–2027</span>
+    <h1>How the snowmobile came to be</h1>
+    <p class="lede">For most of history, deep snow shut people in for months. This is the story of the tinkerers who fixed that: steam log haulers, cars on skis, a teenager's propeller sleigh, the snow buses that carried doctors and schoolkids, and finally the small, cheap one-person sled that turned winter into a playground. Then came a boom, a crash, a horsepower race, and today's cleaner, turbocharged and electric machines.</p>
+    <div class="hero-stats">
+      <div><b>1901</b><span>first patent for a tracked snow machine steered by runners</span></div>
+      <div><b>1959</b><span>the first mass-market one-person sled goes on sale</span></div>
+      <div><b>100+</b><span>brands at the peak of the early-1970s craze</span></div>
+      <div><b>3</b><span>big makers left for 2027, plus electric newcomers</span></div>
+    </div>
+  </div>
+  <div class="hero-parade" id="heroParade" aria-hidden="true"></div>
+  <svg class="hero-art" viewBox="0 0 1440 230" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 120 L140 50 L230 100 L360 20 L470 90 L560 45 L700 120 L820 35 L930 95 L1060 10 L1180 85 L1300 45 L1440 100 L1440 230 L0 230Z" fill="#ffffff" opacity=".07"/>
+    <path d="M0 170 L180 100 L300 140 L420 90 L560 150 L690 100 L840 160 L980 90 L1120 140 L1260 100 L1440 150 L1440 230 L0 230Z" fill="#ffffff" opacity=".12"/>
+    <path d="M0 200 C 300 180, 600 215, 900 195 S 1300 180, 1440 198 L1440 230 L0 230Z" fill="var(--bg)"/>
+  </svg>
+</header>
+
+<nav class="erabar" aria-label="Eras">
+  <div class="wrap" id="erabar">
+    <a href="#overview"><b>↓</b>At a glance</a>
+    <a href="#before"><b>0</b>Before engines</a>
+    <a href="#tinkerers"><b>1</b>Tinkerers 1900–35</a>
+    <a href="#snowbuses"><b>2</b>Snow buses 1935–55</a>
+    <a href="#personal"><b>3</b>One-person sled 1954–65</a>
+    <a href="#boom"><b>4</b>Boom 1965–73</a>
+    <a href="#bust"><b>5</b>Shakeout 1973–85</a>
+    <a href="#performance"><b>6</b>Horsepower 1980–2000</a>
+    <a href="#modern"><b>7</b>Cleaner &amp; lighter 2000–15</a>
+    <a href="#today"><b>8</b>Today 2015–27</a>
+    <a href="#parts"><b>⚙</b>How the parts evolved</a>
+    <a href="#impact"><b>★</b>What it changed</a>
+    <a href="#people"><b>☺</b>Who's who</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============ OVERVIEW ============ -->
+<section class="chapter" id="overview">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">AT A GLANCE</span>
+      <h2>125 years on one line</h2>
+      <p>Each dot is a turning point. Hover or tap a dot for a one-line summary; click to jump to that part of the story. The colored bands are the eras this page is organized around.</p>
+    </div>
+    <div class="card tl" style="padding:14px 14px 6px">
+      <div class="tlwrap"><svg id="tlSvg" role="img" aria-label="Timeline of snowmobile history from 1900 to 2027"></svg></div>
+    </div>
+
+    <h3 style="margin-top:40px">The machine, twelve times over</h3>
+    <p class="muted" style="max-width:760px">Scroll sideways through the line-up. Each drawing is a simplified side view of a typical machine from that moment (not any one brand's exact design, and not to scale with each other). Click one to read its part of the story.</p>
+    <div class="lineup" id="lineup"></div>
+  </div>
+</section>
+
+<!-- ============ 0 BEFORE ============ -->
+<section class="chapter" id="before">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">ERA 0 · BEFORE 1900</span>
+      <h2>Winter before engines: snowshoes, dogs and horses</h2>
+      <p>To see why the snowmobile mattered, picture a farm in Quebec, Minnesota or northern Scandinavia in 1890. From December to April, the only ways across deep snow were your own legs, a dog team, or a horse pulling a sleigh on a packed road.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h4>On foot</h4><p class="small">Indigenous peoples across the north invented the tools that made winter travel possible at all: snowshoes, which spread your weight so you don't sink, and the toboggan, a flat wooden sled with a curled front for hauling loads. The motor toboggans of the 1920s were literally toboggans with engines.</p></div>
+      <div class="card"><h4>Dog teams</h4><p class="small">In the Arctic and the northern forests, dog teams pulled sleds for hunting, trapping, trade and mail. A good team could cover long distances, but the dogs had to be fed every day of the year, worked or not, which took a huge share of a family's hunting.</p></div>
+      <div class="card"><h4>Horses and sleighs</h4><p class="small">Farther south, farmers and loggers used horses on roads that were rolled flat instead of plowed. Logging camps hauled timber over iced roads all winter. But horses floundered in deep, loose snow, and a sick child miles from a doctor could be stranded for days.</p></div>
+    </div>
+    <div class="callout info"><p><b>The problem every inventor was trying to solve:</b> a machine that <b>floats</b> on soft snow (instead of sinking like a car wheel) and still <b>grips</b> it enough to move forward. The answer, worked out over 50 years, was a wide rubber <b>track</b> under the machine for flotation and push, and <b>skis</b> in front for steering. Every sled you can buy today still uses that layout.</p></div>
+  </div>
+</section>
+
+<!-- ============ 1 TINKERERS ============ -->
+<section class="chapter" id="tinkerers">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">ERA 1 · 1900–1935</span>
+      <h2>Tinkerers: steam, cars on skis, and motor toboggans</h2>
+      <p>No single person invented the snowmobile. Dozens of mechanics in Maine, New Hampshire, Michigan, Wisconsin and Quebec bolted engines to whatever they had, and each solved one piece of the puzzle.</p>
+    </div>
+    <div class="era">
+      <div class="story">
+        <h3 style="margin-top:0">The steam log hauler (1901)</h3>
+        <p>The oldest ancestor is a logging machine. In 1901 <b>Alvin Lombard</b>, a blacksmith in Waterville, Maine, patented a steam-powered tractor that ran on <b>crawler tracks</b> (continuous loops of linked plates, like a modern bulldozer) instead of wheels, with <b>sled runners at the front</b> for steering. It looked like a small locomotive and dragged long trains of log sleds out of the winter woods, replacing teams of horses. The tracks-behind, skis-in-front layout is exactly what a snowmobile still uses.</p>
+
+        <h3>Cars on skis (1910s–1920s)</h3>
+        <p>Once Henry Ford's cheap <b>Model T</b> spread through rural North America, people tried to make it work in winter. Kits replaced the front wheels with skis and wrapped the rear wheels in tracks. <b>Virgil White</b>, a Ford dealer in West Ossipee, New Hampshire, is credited with coining the word <b>"snowmobile"</b> for his conversion kit. He applied for a patent in 1917 and sold the kits from 1922, for about $395, until 1929. Rural mail carriers and country doctors were among the first buyers.</p>
+        <p>Around the same time, others patented "motor sleighs." In 1916 <b>Ray Muscott</b> of Waters, Michigan received a U.S. patent for a "motor-sleigh" with skis in front and a track in back, often called the first U.S. patent for that layout.</p>
+
+        <h3>The motor toboggan (1924)</h3>
+        <p>In Sayner, Wisconsin, <b>Carl Eliason</b> wanted to get out to his trapping lines. He took a long wooden <b>toboggan</b>, mounted a small engine on it (most accounts say a 2.5 hp outboard boat motor), ran a cleated track underneath, and added two small <b>steerable skis</b> at the front. His 1927 patent describes a vehicle that is small, light and driven by one person, which is much closer to the sled you'd buy today than the big machines that came before. Eliason built about 40 by hand. Around 1940 the FWD truck company of Clintonville, Wisconsin took over production for wartime orders, and from 1947 its Canadian plant in Kitchener, Ontario built them until the early 1960s.</p>
+
+        <h3>Propellers on the snow</h3>
+        <p>Another branch of the family pushed itself with an <b>airplane propeller</b> instead of a track. Russia's <b>aerosani</b> (propeller sleighs) carried mail and soldiers across frozen country, and in 1922 a 15-year-old in Valcourt, Quebec named <b>Joseph-Armand Bombardier</b> and his brother built a propeller sleigh from a Model T engine and a homemade prop. Their father made them take it apart because it was so dangerous. Propellers were noisy and could kill a bystander, so Bombardier spent the next decade working on tracks instead.</p>
+      </div>
+      <div class="art">
+        <figure class="plate" data-art="lombard"><figcaption><b><span class="yr">1901</span>Steam log hauler</b>Crawler tracks behind, steering runners in front. It pulled trains of log sleds through Maine's winter woods.</figcaption></figure>
+        <figure class="plate" data-art="modelT"><figcaption><b><span class="yr">1920s</span>Model T snow conversion</b>Front wheels swapped for skis, rear wheels wrapped in tracks. Popular with rural mail carriers and doctors.</figcaption></figure>
+        <figure class="plate" data-art="eliason"><figcaption><b><span class="yr">1924</span>Motor toboggan</b>A wooden toboggan with a small engine, a cleated track and two small steering skis. One person could drive it.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2 SNOW BUSES ============ -->
+<section class="chapter" id="snowbuses">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">ERA 2 · 1935–1955</span>
+      <h2>Snow buses, a family tragedy, and war</h2>
+      <p>Before the snowmobile was a toy it was a lifeline. For about twenty years, "snowmobile" meant an enclosed, heated machine the size of a van that carried seven to twelve people.</p>
+    </div>
+    <div class="era">
+      <div class="story">
+        <h3 style="margin-top:0">Why Bombardier kept going</h3>
+        <p>In the winter of 1934, Bombardier's two-year-old son <b>Yvon</b> became gravely ill. The roads around Valcourt were buried, there was no way to get him to a hospital in time, and he died of peritonitis. Bombardier had already been building snow machines for years; the loss pushed him to make one that could reliably get people through.</p>
+
+        <h3>The B7 and the B12 (1937–1940s)</h3>
+        <p>His breakthrough was a <b>sprocket wheel and track system</b>: a toothed drive wheel wrapped in rubber that meshed with a rubber-and-cotton track, so it gripped without packing up with snow or slipping. He patented it in 1937, the same winter he built the first seven <b>B7</b>s: a streamlined, teardrop-shaped cabin with portholes that sat seven people, with skis at the front and tracks at the back. The bigger <b>B12</b> (twelve passengers) was patented in 1942; about 2,800 were built by 1951.</p>
+        <p>These snow buses were bought by country doctors, priests, telephone and power companies, mail carriers, ambulance services, and school boards (some ran as school buses). In rural Quebec they changed winter life the way the pickup truck later changed farming.</p>
+
+        <h3>World War II</h3>
+        <p>Armies needed to move on snow too. Bombardier built tracked military vehicles for the Canadian army, including the <b>Kaki</b> and the armored <b>Penguin</b>; about 1,900 armored tracked vehicles came out of his shop between 1942 and 1946. In the U.S., Studebaker built the <b>M29 Weasel</b>, a small tracked carrier designed for a planned commando raid in snowy Norway that ended up serving on snow, mud and sand across the war.</p>
+
+        <h3>Plowed roads change the market</h3>
+        <p>After the war, provinces and states started <b>plowing rural roads</b> in winter. That was good news for everyone except snow-bus makers: once a car or truck could use the road, few people needed a 12-seat tracked machine. Bombardier turned to work vehicles for loggers, miners and oil crews, and started thinking about something small.</p>
+      </div>
+      <div class="art">
+        <figure class="plate" data-art="b7"><figcaption><b><span class="yr">1937</span>Enclosed snow bus</b>A heated, seven-seat cabin on skis and tracks. Doctors, priests, mail carriers and school boards were its customers.</figcaption></figure>
+        <div class="card">
+          <h4>What made tracks finally work</h4>
+          <p class="small" style="margin:0">Earlier tracks were steel or chain and clogged with packed snow, or slipped on ice. A toothed wheel driving a flexible rubber-and-fabric track with steel cleats stayed clean, gripped, and spread the weight. Modern tracks are the same idea in molded rubber with Kevlar or fiberglass rods inside.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3 PERSONAL ============ -->
+<section class="chapter" id="personal">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">ERA 3 · 1954–1965</span>
+      <h2>The one-person sled arrives</h2>
+      <p>Two things made the modern snowmobile possible in the late 1950s: <b>small, light, air-cooled engines</b> (the kind used on lawn and garden equipment) and <b>better rubber tracks</b>. Two companies, one in northern Minnesota and one in Quebec, got there almost at once.</p>
+    </div>
+    <div class="era">
+      <div class="story">
+        <h3 style="margin-top:0">Roseau, Minnesota: Polaris</h3>
+        <p><b>Edgar Hetteen</b>, his brother <b>Allan</b>, and their friend <b>David Johnson</b> ran a small farm-equipment and metal shop in Roseau, a few miles from the Canadian border, renamed <b>Polaris Industries</b> in 1954. In the winter of 1955–56, while Edgar was away, Johnson and the shop built a snow machine from scrap and sold it to a local lumberyard owner to make payroll. They called it the <b>Sno-Traveler</b>. Early versions were steel machines weighing around 1,000 lb that topped out near 20 mph: more a work vehicle than a toy.</p>
+        <p>To prove the machines were more than a gimmick, Edgar Hetteen and three companions drove Polaris sleds about <b>1,200 miles across Alaska in 1960</b>, from Bethel to Fairbanks, in 21 days. It made headlines. It also convinced Polaris's backers that Edgar was taking too many risks; he resigned that June and started over in Thief River Falls, Minnesota, with Polar Manufacturing, renamed <b>Arctic Enterprises</b> in 1962, maker of <b>Arctic Cat</b>.</p>
+
+        <h3>Valcourt, Quebec: the Ski-Doo</h3>
+        <p>Bombardier had wanted to build a small sled for years; now the engines existed. In 1959 his company sold the first <b>Ski-Doo</b>: a small yellow machine with an engine under a rounded hood in front, one wide track, two skis, a handlebar, and a padded bench seat. It had a 7 hp Kohler engine, ran up to about 25 mph and cost $900. According to the company's own story, it was meant to be called the <b>Ski-Dog</b>, a mechanical replacement for a dog team, but a printing mistake turned it into "Ski-Doo," and the name stuck. Bombardier built 225 that first winter and more than 8,000 four years later.</p>
+        <p>The first buyers were trappers, missionaries, prospectors and surveyors in the far north. Then people in towns discovered it was simply <b>fun</b>. That's the turn that created the sport.</p>
+
+        <ul class="miles">
+          <li><b>1954</b>The Hetteens' Roseau shop becomes Polaris Industries.</li>
+          <li><b>1956</b>First Polaris Sno-Traveler built and sold.</li>
+          <li><b>1959</b>Bombardier sells the first Ski-Doo.</li>
+          <li><b>1960</b>Hetteen's 1,200-mile Alaska trek; he leaves Polaris and founds what becomes Arctic Cat.</li>
+          <li><b>1962</b>First Arctic Cat sleds built in Thief River Falls.</li>
+        </ul>
+      </div>
+      <div class="art">
+        <figure class="plate" data-art="snotraveler"><figcaption><b><span class="yr">1956</span>Early steel work sled</b>Front engine, front skis, and a long track carried on small wheels. Heavy, slow and tough.</figcaption></figure>
+        <figure class="plate" data-art="first59"><figcaption><b><span class="yr">1959</span>The first one-person sled</b>Small engine up front, one wide track, a bench seat and a handlebar. The basic recipe of every sled since.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4 BOOM ============ -->
+<section class="chapter" id="boom">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">ERA 4 · 1965–1973</span>
+      <h2>The boom: everyone builds a snowmobile</h2>
+      <p>In about ten years, sledding went from a northern curiosity to a winter craze. Sales went from a few hundred a year to roughly half a million, and more than a hundred companies jumped in.</p>
+    </div>
+    <div class="card chart" id="salesCard">
+      <div class="charthead"><h3>Snowmobiles sold per year, worldwide (approximate)</h3><button class="viewtoggle" data-table="tblSales">Show table</button></div>
+      <div id="salesChart"></div>
+      <div class="datatable" id="tblSales"></div>
+      <p class="small" style="margin:10px 0 0" id="salesNote"></p>
+    </div>
+
+    <div class="era" style="margin-top:34px">
+      <div class="story">
+        <h3 style="margin-top:0">A hundred brands</h3>
+        <p>Outboard motor makers (<b>Johnson</b>, <b>Evinrude</b>, <b>Mercury</b>), tractor and lawn companies (<b>John Deere</b>, <b>Massey Ferguson</b>, <b>Wheel Horse</b>), motorcycle makers (<b>Harley-Davidson</b>, <b>Yamaha</b>) and dozens of small shops with names like <b>Sno-Jet</b>, <b>Moto-Ski</b>, <b>Skiroule</b>, <b>Scorpion</b>, <b>Rupp</b>, <b>Chaparral</b> and <b>Boa-Ski</b> all built sleds. Many were in tiny towns in Quebec, Minnesota and Wisconsin. Yamaha's first sled, the <b>SL350</b>, came out in 1968.</p>
+
+        <h3>Racing and the first trails</h3>
+        <p>Racing sold sleds. The <b>Eagle River World Championship Derby</b> in Wisconsin began in 1964 and is still run on an iced oval every January. Cross-country races, drag races on frozen lakes and the 500-mile <b>I-500</b> in Sault Ste. Marie, Michigan followed. Factories built wild race sleds and put race-inspired paint and names on showroom models.</p>
+        <p>With so many new riders, people formed <b>clubs</b> to cut, mark and groom trails across farmland and forest, usually on handshake agreements with landowners. That club-and-volunteer trail system still exists: most of North America's groomed trails are built and maintained by local clubs paid for by trail-permit fees.</p>
+
+        <h3>To the North Pole</h3>
+        <p>On April 19, 1968, an expedition led by Minnesota insurance man <b>Ralph Plaisted</b> reached the <b>North Pole on snowmobiles</b>, the first surface trip to the Pole confirmed by an independent position fix (a U.S. Air Force plane checked it the next day). It was a huge publicity coup for the little sleds.</p>
+      </div>
+      <div class="art">
+        <figure class="plate" data-art="boom70"><figcaption><b><span class="yr">c. 1970</span>Boom-era trail sled</b>Fiberglass hood, windshield, long bench seat. Skis on leaf springs and a track carried on little bogie wheels: comfortable at low speed, rough over bumps.</figcaption></figure>
+        <div class="card">
+          <h4>What a 1970 sled was like</h4>
+          <ul class="small" style="padding-left:1.1em;margin:0">
+            <li><b>Engine:</b> a two-stroke of roughly 300–800 cc, air-cooled by a fan; 15–40 hp was typical for a trail sled.</li>
+            <li><b>Suspension:</b> a few inches at best. Riders stood up over bumps to save their backs.</li>
+            <li><b>Brakes and lights:</b> basic. Early sleds were loud, smoky and hard to start in the cold.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5 BUST ============ -->
+<section class="chapter" id="bust">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">ERA 5 · 1973–1985</span>
+      <h2>The shakeout: from a hundred brands to a handful</h2>
+      <p>The boom ended almost as fast as it started. Too many companies had built too many sleds, and then several blows landed at once.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h4>Oil shock and recession</h4><p class="small">The 1973 Arab oil embargo sent gasoline prices up and the economy down. A second oil shock in 1979 and the early-1980s recession hit again. A snowmobile is the first thing a family stops buying.</p></div>
+      <div class="card"><h4>Thin winters and full lots</h4><p class="small">A few poor snow years in a row left dealers with unsold sleds, so makers slashed prices and lost money. Small makers with one model and no other business couldn't survive a bad winter.</p></div>
+      <div class="card"><h4>Rules arrive</h4><p class="small">States and provinces passed laws on noise, registration, trespassing and safety, and set aside trails. The makers' trade association (founded in 1965) set safety and sound standards. That made sleds better, but raised the cost of staying in the game.</p></div>
+    </div>
+
+    <div class="card lanes" style="margin-top:24px">
+      <div class="charthead"><h3>Who survived: the major brands, 1954–2027</h3><span class="small">Hover a dot for what happened</span></div>
+      <div style="overflow-x:auto"><svg id="laneSvg" role="img" aria-label="Lifespans of the main snowmobile brands"></svg></div>
+      <p class="small" style="margin:8px 0 0">Blue bars: still building sleds for 2027. Gray bars: gone. Green: electric. The bottom bar stands for the 100-plus smaller brands of the boom; almost all were gone by the early 1980s.</p>
+    </div>
+
+    <div class="grid g2" style="margin-top:22px">
+      <div class="card"><h4>Who was left</h4><p class="small">By the mid-1980s North America had four big makers: <b>Bombardier (Ski-Doo)</b>, <b>Polaris</b>, <b>Arctic Cat</b> and <b>Yamaha</b>. Bombardier had bought <b>Moto-Ski</b> in 1971, and big outsiders like <b>John Deere</b> (which built sleds for 1972 to 1984, then sold the line to Polaris) walked away. Even Arctic Cat's parent company went bankrupt in 1981; it was revived as <b>Arctco</b> in 1983.</p></div>
+      <div class="card"><h4>Why it matters to a buyer today</h4><p class="small">Only a few companies make sleds, so parts, dealers and engines are shared across many models. That's why a 15-year-old Ski-Doo or Polaris is still easy to fix, while parts for a 1972 orphan brand come from swap meets and collectors. Vintage sleds from the boom era are now a hobby of their own, with shows and "vintage races" every winter.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6 PERFORMANCE ============ -->
+<section class="chapter" id="performance">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">ERA 6 · 1980–2000</span>
+      <h2>Suspension, liquid cooling, and the horsepower race</h2>
+      <p>With fewer competitors, the survivors fought on engineering. In twenty years sleds went from bouncy, fan-cooled machines to long-travel, liquid-cooled rockets that could top 100 mph.</p>
+    </div>
+    <div class="era">
+      <div class="story">
+        <h3 style="margin-top:0">Suspension you can ride on</h3>
+        <p>The biggest change was underneath. The little <b>bogie wheels</b> that carried the track gave way to <b>slide rails</b>: two long metal rails with plastic strips (called <b>Hyfax</b>) that the track slides along. Slide rails first appeared in the mid-1960s and took over in the 70s; from the late 70s they got long arms, coil springs and real shocks. Up front, the 1980 Polaris <b>TX-L Indy</b> was the first production sled with <b>independent front suspension</b>, with each ski on its own arm and shock instead of a stiff leaf spring. Travel grew from a few inches to 8–10 inches front and rear, so riders could keep going fast over bumps that used to stop them.</p>
+
+        <h3>Engines that stay cool</h3>
+        <p><b>Liquid cooling</b> (a radiator, often built into the running boards or tunnel where snow cools it) let engines make more power without overheating. Electronic <b>fuel injection</b> started replacing carburetors, so sleds started more easily and ran better as elevation changed. Power climbed fast: the 1988 Arctic Cat Wildcat was the first production sled past 100 hp, and in 1993 the three-cylinder Thundercat made about 160.</p>
+
+        <h3>New ways to ride</h3>
+        <ul class="miles">
+          <li><b>Mountain sleds</b>Long tracks with tall paddles for western powder, and "boondocking" (riding off-trail in deep snow) became its own sport.</li>
+          <li><b>Snocross</b>Motocross-style racing on snow with jumps and berms grew through the 1980s and 90s and reached the Winter X Games in 1998.</li>
+          <li><b>Long-distance racing</b>Alaska's Iron Dog, first run in 1984, became the world's longest snowmobile race.</li>
+          <li><b>Second boom</b>Sales recovered to about 260,000 a year in the late 1990s, the highest since the early 70s.</li>
+        </ul>
+      </div>
+      <div class="art">
+        <figure class="plate" data-art="race80"><figcaption><b><span class="yr">1980s</span>Independent front suspension</b>Each ski on its own arm and shock, a slide-rail rear suspension, liquid cooling. Lower, longer and much faster.</figcaption></figure>
+        <div class="callout info" style="margin:0"><p><b>Two-stroke vs four-stroke, in one line:</b> a two-stroke fires every turn of the crankshaft, so it's light and punchy but burns oil mixed with the fuel; a four-stroke fires every other turn, so it's heavier but cleaner, quieter and more frugal. Sleds were nearly all two-strokes until 2000.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7 MODERN ============ -->
+<section class="chapter" id="modern">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">ERA 7 · 2000–2015</span>
+      <h2>Cleaner engines and riding standing up</h2>
+      <p>Two pressures shaped the 2000s: governments wanted sleds to be much cleaner and quieter, and riders wanted lighter machines that handled like dirt bikes.</p>
+    </div>
+    <div class="era">
+      <div class="story">
+        <h3 style="margin-top:0">Yellowstone and the EPA</h3>
+        <p>On winter days in the late 1990s, hundreds of old two-stroke sleds idling at Yellowstone's Old Faithful left a blue haze, and rangers at the entrance gates complained of headaches. A long legal fight followed. The park now admits only guided groups on sleds that meet a strict <b>Best Available Technology</b> standard for noise and emissions. Nationally, the U.S. <b>EPA</b> adopted the first snowmobile emission rules in 2002, phased in through 2012.</p>
+
+        <h3>Three answers to the emissions problem</h3>
+        <p><b>Four-strokes</b>: Yamaha's 2003 <b>RX-1</b> was the first high-performance four-stroke sled, and four-strokes became the default for touring and utility sleds (Ski-Doo's ACE engines, Arctic Cat's Yamaha-built engines). <b>Direct injection</b>: Ski-Doo's <b>E-TEC</b> two-stroke (first sold for 2009) squirts fuel straight into the cylinder after the exhaust port closes, so far less unburned fuel and oil goes out the pipe; it used far less oil and fuel than older two-strokes. <b>Better tuning</b> of conventional two-strokes with electronic injection did the rest.</p>
+
+        <h3>Rider-forward</h3>
+        <p>For the 2003 model year Ski-Doo launched the <b>REV</b> chassis. It moved the rider forward and up, closer to the sled's center of gravity, with the handlebar and footrests placed so you ride standing up and steer with your body, like a dirt bike. Everyone copied it within a few years. Since then, each new platform (Polaris AXYS and Matryx, Ski-Doo Gen4, Arctic Cat's Alpha One mountain sleds) has mostly chased the same goals: lighter, narrower, more nimble.</p>
+      </div>
+      <div class="art">
+        <figure class="plate" data-art="rev03"><figcaption><b><span class="yr">2003</span>Rider-forward chassis</b>The rider stands closer to the middle of the sled, the engine sits lower and farther back, and double A-arms carry the skis.</figcaption></figure>
+        <figure class="plate mini" data-art="posture"><figcaption><b>Where the rider sits: before and after</b>Gray: the sit-back position of the 1990s. Orange: rider-forward, standing over the middle of the sled.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8 TODAY ============ -->
+<section class="chapter" id="today">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">ERA 8 · 2015–2027</span>
+      <h2>Today: turbos, snow bikes, electrics and fewer brands</h2>
+      <p>The machine you'll shop for in 2027 is the product of all of the above. A few newer trends are reshaping it again.</p>
+    </div>
+    <div class="era">
+      <div class="story">
+        <h3 style="margin-top:0">Turbos from the factory</h3>
+        <p>Thin mountain air robs a normal engine of roughly 3% of its power per 1,000 feet. A <b>turbocharger</b> uses exhaust gas to spin a fan that pushes extra air into the engine, so it keeps its power up high. Riders bolted on aftermarket turbos for years; now all the big makers sell factory turbo sleds, and the strongest make around 180–200 hp.</p>
+
+        <h3>Snow bikes</h3>
+        <p>A <b>snow bike</b> is a dirt bike with the front wheel replaced by a ski and the rear wheel by a short track. They're narrow and can carve through tight trees where a sled can't go. Polaris bought the best-known kit maker, <b>Timbersled</b>, in 2015.</p>
+
+        <h3>Electric sleds</h3>
+        <p>Battery sleds are silent, have no tailpipe, and deliver instant power. Montreal's <b>Taiga</b> delivered the first mass-produced electric snowmobiles in 2022, and since the 2024 model year BRP has sold electric Ski-Doo and Lynx models aimed at resorts, tour operators and short trips. Range is still the catch: cold weather shrinks battery capacity, and there are few chargers on trails, so they make the most sense for short rides and commercial fleets for now.</p>
+
+        <h3>Fewer, bigger makers</h3>
+        <p><b>Yamaha</b> announced in 2023 that it would leave the snowmobile business after the 2025 model year, ending 57 years of Yamaha sleds. <b>Arctic Cat</b>, owned by Textron since 2017, paused production in late 2024; in 2025 it was sold to a group led by a former Arctic Cat executive and restarted its Thief River Falls factory that August. That leaves BRP (Ski-Doo and Lynx), Polaris and Arctic Cat as the big three, with electric newcomers alongside. Sales have settled at around 90,000–95,000 sleds a year worldwide, less than a fifth of the 1971 peak. The <a href="../#brands">Brands chapter</a> of the buyer's guide explains what that means when you shop.</p>
+      </div>
+      <div class="art">
+        <figure class="plate" data-art="mountain"><figcaption><b><span class="yr">2020s</span>Mountain sled</b>A 155–175 inch track with 3-inch paddles, narrow skis, tall handlebar risers. Often turbocharged.</figcaption></figure>
+        <figure class="plate" data-art="electric"><figcaption><b><span class="yr">2020s</span>Electric sled</b>A battery pack where the fuel tank and engine used to be. Silent, no tailpipe, but range drops in deep cold.</figcaption></figure>
+        <figure class="plate" data-art="snowbike"><figcaption><b><span class="yr">2010s–</span>Snow bike</b>A dirt bike on a ski and a short track. Narrow enough to thread through tight trees.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARTS ============ -->
+<section class="chapter" id="parts">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">HOW THE PARTS EVOLVED</span>
+      <h2>Then and now, part by part</h2>
+      <p>The basic layout hasn't changed since 1959. What changed is every part of it. If you've read the <a href="../#anatomy">Anatomy chapter</a> of the buyer's guide, here's where each part came from.</p>
+    </div>
+    <div class="tech" id="techCards"></div>
+
+    <h3 style="margin-top:40px">A 1959 sled next to a 2027 trail sled</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th></th><th>First one-person sled, 1959</th><th>Typical 2027 trail sled</th></tr></thead>
+        <tbody id="thenNow"></tbody>
+      </table>
+    </div>
+    <p class="small" style="margin-top:8px">1959 figures are commonly cited period figures; 2027 figures are typical ranges from the <a href="../models/">model catalog</a>.</p>
+  </div>
+</section>
+
+<!-- ============ IMPACT ============ -->
+<section class="chapter" id="impact">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">WHAT IT CHANGED</span>
+      <h2>A machine that reshaped winter</h2>
+      <p>Snowmobiles changed far more than weekend recreation. Historians and anthropologists have studied them as one of the most important technologies ever introduced to the far north.</p>
+    </div>
+    <div class="grid g3">
+      <div class="card"><h4>The Arctic</h4><p class="small">In the 1960s and 70s, Inuit, Cree, Sámi and other northern peoples switched from dog teams to snowmobiles within a few years. Hunters could travel farther and faster, but needed cash for fuel and parts, which pulled families into the wage economy. Anthropologist Pertti Pelto's 1973 book <i>The Snowmobile Revolution</i>, about Sámi reindeer herders in Finland, became a classic study of how one machine can reshape a society.</p></div>
+      <div class="card"><h4>Rescue, science and work</h4><p class="small">Search-and-rescue teams, ski patrols, utility crews, ranchers, trappers, wildlife biologists and polar researchers rely on sleds. Tracked vehicles descended from Bombardier's snow buses still groom ski slopes and supply research stations in Antarctica.</p></div>
+      <div class="card"><h4>Winter tourism</h4><p class="small">Snowmobiling turned small northern towns into winter destinations. Trail networks across the snowbelt link towns, gas stations and lodges, and riders spend billions a year on fuel, food and rooms. North America has roughly 225,000 miles of marked trails, most of them cared for by volunteer clubs.</p></div>
+      <div class="card"><h4>Conflict</h4><p class="small">Noise, exhaust, wildlife disturbance and avalanches made sleds controversial. Fights over access to national parks, wilderness areas and backcountry ski terrain continue. Snowmobilers are now one of the largest groups killed in avalanches in North America, which is why avalanche training is part of mountain riding today.</p></div>
+      <div class="card"><h4>Safety</h4><p class="small">Early sleds had weak brakes and lights and no rules about where to ride. Today there are registration and age laws, safety courses, trail signs, lighted reflective gear, and standards for brakes, lights and sound. The biggest killers remain the same: speed, alcohol, night riding, and thin ice.</p></div>
+      <div class="card"><h4>A hobby of its own</h4><p class="small">Vintage sled clubs, museums and races keep the boom-era machines running. If you want to see the real thing, the <b>J. Armand Bombardier Museum</b> in Valcourt, Quebec, and the <b>Snowmobile Hall of Fame and Museum</b> in St. Germain, Wisconsin, are the places to start.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PEOPLE ============ -->
+<section class="chapter" id="people">
+  <div class="wrap">
+    <div class="chapter-head">
+      <span class="num">WHO'S WHO</span>
+      <h2>People who shaped the snowmobile</h2>
+    </div>
+    <div class="people" id="peopleList"></div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap grid g2">
+    <div>
+      <h4>About this page</h4>
+      <p>Written in December 2026 as part of Sled School, a guide for first-time snowmobile buyers. Dates and figures are drawn from museum, company and industry histories; some early "firsts" are disputed between historians, and early sales figures are estimates. The drawings are simplified illustrations of typical machines from each period, not exact reproductions of any one model.</p>
+      <p><a href="../">← Back to the Sled School buyer's guide</a> · <a href="../models/">Model catalog</a></p>
+    </div>
+    <div>
+      <h4>Selected sources</h4>
+      <ul class="small" id="sources"></ul>
+    </div>
+  </div>
+</footer>
+
+<div id="tip" role="tooltip"></div>
+
+<script>
+(function(){
+'use strict';
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const NS = 'http://www.w3.org/2000/svg';
+
+/* ---------- theme (shared key with the other pages) ---------- */
+const savedTheme = store.get('sled-theme');
+if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+$('#themeBtn').addEventListener('click', () => {
+  const cur = document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  const next = cur === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = next; store.set('sled-theme', next);
+});
+
+/* ---------- tooltip ---------- */
+const tip = $('#tip');
+function showTip(html, x, y){
+  tip.innerHTML = html; tip.classList.add('on');
+  const r = tip.getBoundingClientRect();
+  let left = x + 14, top = y + 14;
+  if (left + r.width > innerWidth - 8) left = x - r.width - 14;
+  if (top + r.height > innerHeight - 8) top = y - r.height - 14;
+  tip.style.left = Math.max(8, left) + 'px'; tip.style.top = Math.max(8, top) + 'px';
+}
+function hideTip(){ tip.classList.remove('on'); }
+addEventListener('scroll', hideTip, {passive:true});
+
+/* =================================================================
+   DRAWINGS. Every machine is a 420×200 side view, nose to the left,
+   snow surface at y≈184. Colors are fixed paint colors on a light
+   winter-sky plate, so they read the same in light and dark mode.
+   ================================================================= */
+const O = 'stroke="#16212d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"';
+const P = {rub:'#2b333c', met:'#9aa8b6', dk:'#46525f', wood:'#b9824a', woodD:'#8a5a2b', glass:'#bfe2f7', seat:'#1f2730', lamp:'#fff3b0', shock:'#e9b949', jacket:'#2f3d4c', helmet:'#e2531b'};
+
+function track(x, y, w, h, lug = 4, step = 12){
+  let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" fill="${P.rub}" ${O}/>`;
+  for (let i = x + h/2; i < x + w - h/2; i += step) s += `<rect x="${i.toFixed(1)}" y="${y+h-1}" width="5" height="${lug}" rx="1" fill="${P.rub}"/>`;
+  return s;
+}
+function wheel(cx, cy, r, fill = P.met){
+  return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${fill}" ${O}/><circle cx="${cx}" cy="${cy}" r="${Math.max(2, r/3.5)}" fill="#16212d"/>`;
+}
+function ski(x1, x2, y = 179, fill = '#2b333c'){
+  return `<path d="M${x1-2} ${y-12} Q${x1-4} ${y+4} ${x1+16} ${y+5} L${x2} ${y+5} L${x2} ${y} L${x1+16} ${y} Q${x1+4} ${y-1} ${x1+5} ${y-12} Z" fill="${fill}" ${O}/>`;
+}
+function line(x1, y1, x2, y2, color, w){
+  return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="${w}" stroke-linecap="round"/>`;
+}
+function bar(x1, y1, x2, y2, color, w){ // outlined thick line
+  return line(x1, y1, x2, y2, '#16212d', w + 4) + line(x1, y1, x2, y2, color, w);
+}
+/* rider: hip, shoulder, hand, knee, foot */
+function rider(p, jacket = P.jacket, helmet = P.helmet){
+  const [hx,hy] = p.hip, [sx,sy] = p.sh, [ax,ay] = p.hand, [kx,ky] = p.knee, [fx,fy] = p.foot;
+  const hdx = sx + (p.headdx ?? -2), hdy = sy - 15;
+  return bar(kx,ky,fx,fy,'#1f2730',8) + bar(hx,hy,kx,ky,'#33404e',10) + bar(hx,hy,sx,sy,jacket,14) + bar(sx,sy,ax,ay,jacket,7)
+    + `<circle cx="${hdx}" cy="${hdy}" r="11" fill="${helmet}" ${O}/><path d="M${hdx-11} ${hdy-1} L${hdx-3} ${hdy-1} L${hdx-3} ${hdy+6} L${hdx-9} ${hdy+6} Z" fill="#1f2730"/>`;
+}
+const ground = `<path d="M0 184 Q210 178 420 184 L420 200 L0 200 Z" fill="var(--snow)"/>`;
+const hills = `<path d="M0 150 L60 120 L120 140 L190 100 L260 135 L330 110 L420 140 L420 200 L0 200 Z" fill="var(--hill)" opacity=".55"/>`;
+const shadow = (x1, x2) => `<ellipse cx="${(x1+x2)/2}" cy="186" rx="${(x2-x1)/2}" ry="4" fill="#16212d" opacity=".12"/>`;
+
+const ART = {
+lombard: () => shadow(30,380) +
+  // smoke
+  `<circle cx="134" cy="38" r="8" fill="#fff" opacity=".75"/><circle cx="150" cy="24" r="11" fill="#fff" opacity=".65"/><circle cx="172" cy="14" r="14" fill="#fff" opacity=".5"/>` +
+  track(200,138,180,42,4,14) + wheel(221,159,15) + wheel(359,159,15) + wheel(266,166,9) + wheel(312,166,9) +
+  // front runner sled
+  `<path d="M26 166 Q24 184 44 184 L124 184 L124 178 L46 178 Q36 178 36 166 Z" fill="${P.dk}" ${O}/>` +
+  bar(70,178,104,138,P.dk,5) + bar(112,178,120,138,P.dk,5) +
+  `<rect x="108" y="128" width="272" height="12" fill="${P.dk}" ${O}/>` +
+  // boiler
+  `<rect x="112" y="92" width="152" height="38" rx="14" fill="#39434d" ${O}/>` +
+  line(150,94,150,128,'#16212d',2) + line(190,94,190,128,'#16212d',2) + line(230,94,230,128,'#16212d',2) +
+  `<polygon points="120,52 146,52 141,64 141,93 125,93 125,64" fill="#2b333c" ${O}/>` +
+  // cab
+  `<rect x="262" y="66" width="104" height="64" fill="#9b3b2b" ${O}/><rect x="254" y="58" width="120" height="10" fill="#5b2a20" ${O}/>` +
+  `<rect x="280" y="78" width="34" height="26" fill="${P.glass}" ${O}/><rect x="324" y="78" width="28" height="26" fill="${P.glass}" ${O}/>` +
+  // steersman's wheel at the front
+  bar(96,128,92,100,P.dk,4) + `<ellipse cx="92" cy="98" rx="13" ry="4" fill="none" stroke="#16212d" stroke-width="3"/>` +
+  `<circle cx="109" cy="111" r="5" fill="${P.lamp}" ${O}/>`,
+
+modelT: () => shadow(30,370) +
+  track(222,140,150,40,4,13) + wheel(242,160,16,'#2b333c') + wheel(352,160,16,'#2b333c') + wheel(297,168,8) +
+  ski(40,170) + bar(116,179,122,146,P.met,4) +
+  `<path d="M222 140 Q236 118 262 118 Q286 118 300 140 Z" fill="#23282e" ${O}/>` +
+  `<rect x="90" y="112" width="84" height="32" fill="#23282e" ${O}/>` +
+  `<rect x="80" y="104" width="13" height="42" rx="2" fill="${P.met}" ${O}/>` +
+  `<path d="M172 144 L172 110 L184 104 L294 104 L300 144 Z" fill="#23282e" ${O}/>` +
+  `<rect x="180" y="64" width="112" height="44" fill="#23282e" ${O}/><rect x="172" y="57" width="128" height="9" rx="2" fill="#151a1f" ${O}/>` +
+  `<rect x="196" y="72" width="38" height="28" fill="${P.glass}" ${O}/><rect x="244" y="72" width="38" height="28" fill="${P.glass}" ${O}/>` +
+  `<rect x="140" y="142" width="86" height="5" fill="${P.dk}" ${O}/>` +
+  `<circle cx="86" cy="98" r="6" fill="${P.lamp}" ${O}/>` +
+  `<path d="M174 112 L180 76" stroke="#16212d" stroke-width="2"/>`,
+
+eliason: () => shadow(30,370) +
+  ski(34,118) + bar(74,164,80,179,P.met,4) +
+  track(186,163,150,17,4,11) + wheel(196,171,7) + wheel(326,171,7) +
+  `<path d="M70 156 L370 156 L370 164 L76 164 Q44 164 42 140 Q41 122 56 120 Q68 121 66 131 Q62 140 64 148 Q66 156 70 156 Z" fill="${P.wood}" ${O}/>` +
+  line(80,160,366,160,P.woodD,1.5) +
+  // outboard engine
+  `<rect x="176" y="108" width="40" height="48" rx="6" fill="#6a7684" ${O}/><circle cx="196" cy="112" r="12" fill="${P.met}" ${O}/>` +
+  bar(216,140,232,150,'#4a5562',4) +
+  // steering wheel and seat
+  bar(258,156,250,118,P.dk,4) + `<ellipse cx="249" cy="116" rx="4" ry="13" fill="none" stroke="#16212d" stroke-width="3"/>` +
+  `<rect x="282" y="144" width="62" height="12" rx="3" fill="#7a4a24" ${O}/>` +
+  rider({hip:[304,140], sh:[296,98], hand:[252,116], knee:[266,134], foot:[254,154]}, '#7a2f24', '#5b4a3a'),
+
+b7: () => shadow(26,384) +
+  track(220,140,156,40,4,13) +
+  `<circle cx="242" cy="160" r="19" fill="${P.met}" ${O}/>` +
+  [0,45,90,135].map(a => { const r = a*Math.PI/180; return line(242-17*Math.cos(r),160-17*Math.sin(r),242+17*Math.cos(r),160+17*Math.sin(r),'#16212d',2); }).join('') +
+  wheel(354,160,17) + wheel(298,168,9) +
+  ski(28,150) + bar(102,150,106,179,P.met,5) +
+  `<path d="M58 152 Q44 116 88 98 Q148 72 232 70 Q330 72 384 122 Q394 140 382 152 Z" fill="#b8322d" ${O}/>` +
+  `<path d="M54 134 Q200 126 390 134 L388 142 Q200 136 56 142 Z" fill="#f1e6c8"/>` +
+  `<path d="M116 92 Q140 78 170 75 L168 100 L112 106 Z" fill="${P.glass}" ${O}/>` +
+  [[196,102],[232,98],[268,100],[304,106],[338,116]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="9" fill="${P.glass}" ${O}/>`).join('') +
+  `<circle cx="64" cy="122" r="6" fill="${P.lamp}" ${O}/>`,
+
+snotraveler: () => shadow(20,380) +
+  track(90,140,282,40,4,13) + wheel(112,160,16) + wheel(350,160,16) +
+  [150,190,230,270,310].map(x => wheel(x,170,8)).join('') +
+  ski(18,128) + bar(68,146,72,179,P.met,5) +
+  `<rect x="84" y="120" width="296" height="26" fill="#5f6f3a" ${O}/>` +
+  `<rect x="84" y="88" width="104" height="34" rx="3" fill="#5f6f3a" ${O}/>` +
+  line(100,96,100,114,'#16212d',2) + line(112,96,112,114,'#16212d',2) + line(124,96,124,114,'#16212d',2) +
+  `<circle cx="90" cy="104" r="5" fill="${P.lamp}" ${O}/>` +
+  `<rect x="222" y="106" width="86" height="14" rx="3" fill="${P.seat}" ${O}/>` +
+  bar(192,120,210,88,P.dk,4) + bar(202,88,220,88,'#1f2730',4) +
+  rider({hip:[258,106], sh:[246,64], hand:[214,88], knee:[222,92], foot:[206,118]}, '#6b3b2a', '#cf3c2e'),
+
+first59: () => shadow(36,372) +
+  track(170,148,192,32,4,12) + wheel(190,164,11) + wheel(342,164,11) + [232,266,300].map(x => wheel(x,171,7)).join('') +
+  `<rect x="160" y="132" width="212" height="20" rx="3" fill="#e0ad1c" ${O}/>` +
+  ski(38,170) + `<path d="M92 179 Q124 168 156 179" fill="none" stroke="#16212d" stroke-width="3"/>` + bar(124,150,124,172,P.met,4) +
+  `<path d="M68 152 Q66 112 110 104 L190 100 Q206 102 210 134 L160 154 Z" fill="#f2c12e" ${O}/>` +
+  line(76,132,92,132,'#16212d',2) + line(74,140,94,140,'#16212d',2) +
+  `<circle cx="84" cy="120" r="6" fill="${P.lamp}" ${O}/>` +
+  `<path d="M188 102 L200 80 L210 82 L206 104 Z" fill="${P.glass}" ${O}/>` +
+  `<rect x="240" y="118" width="112" height="16" rx="6" fill="${P.seat}" ${O}/>` +
+  bar(214,130,226,96,P.dk,4) + bar(218,96,236,96,'#1f2730',4) +
+  rider({hip:[292,118], sh:[278,74], hand:[230,96], knee:[252,106], foot:[232,130]}),
+
+boom70: () => shadow(30,384) +
+  track(176,150,198,30,4,12) + wheel(196,165,10) + wheel(354,165,10) + [236,272,308].map(x => wheel(x,172,6)).join('') +
+  `<rect x="168" y="134" width="216" height="18" rx="3" fill="#b44a14" ${O}/>` +
+  ski(34,178) + `<path d="M90 179 Q124 168 158 179" fill="none" stroke="#16212d" stroke-width="3"/>` + bar(126,156,126,172,P.met,4) +
+  `<path d="M58 158 Q56 132 90 120 L200 104 Q222 104 226 136 L168 158 Z" fill="#ec6b23" ${O}/>` +
+  `<path d="M70 140 L210 120 L214 128 L74 148 Z" fill="#fff" opacity=".85"/>` +
+  `<path d="M52 158 L50 146" stroke="${P.met}" stroke-width="4" stroke-linecap="round"/>` +
+  `<circle cx="72" cy="130" r="6" fill="${P.lamp}" ${O}/>` +
+  `<path d="M194 106 L214 70 L228 72 L222 108 Z" fill="${P.glass}" ${O}/>` +
+  `<rect x="244" y="118" width="130" height="18" rx="7" fill="${P.seat}" ${O}/>` +
+  bar(228,132,238,100,P.dk,4) + bar(230,100,250,100,'#1f2730',4) +
+  rider({hip:[302,118], sh:[288,72], hand:[242,100], knee:[264,104], foot:[244,132]}, '#2a6fb0'),
+
+race80: () => shadow(36,384) +
+  track(168,152,214,28,4,12) + line(186,174,364,174,P.met,4) + wheel(186,166,10) + wheel(362,166,11) + wheel(272,172,6) +
+  bar(250,170,300,140,P.shock,4) +
+  `<rect x="160" y="136" width="228" height="18" rx="3" fill="#2b333c" ${O}/>` +
+  ski(38,182) + bar(122,160,172,150,P.met,5) + bar(124,166,152,124,P.shock,5) + bar(124,160,124,176,P.met,4) +
+  `<path d="M50 158 Q52 136 82 126 L210 108 Q232 108 236 140 L160 158 Z" fill="#c8322b" ${O}/>` +
+  `<path d="M60 146 L222 124 L226 132 L64 154 Z" fill="#fff"/>` +
+  `<circle cx="66" cy="136" r="6" fill="${P.lamp}" ${O}/>` +
+  `<path d="M204 110 L226 78 L242 80 L232 112 Z" fill="${P.glass}" ${O}/>` +
+  `<path d="M250 122 L380 128 L380 140 L250 140 Z" fill="${P.seat}" ${O}/>` +
+  bar(238,134,246,104,P.dk,4) + bar(238,104,258,104,'#1f2730',4) +
+  rider({hip:[310,120], sh:[280,80], hand:[250,104], knee:[272,108], foot:[254,136], headdx:-6}, '#c8322b', '#f2f2f2'),
+
+rev03: () => shadow(40,384) +
+  track(176,152,206,28,4,12) + line(192,174,366,174,P.met,4) + wheel(192,166,10) + wheel(366,166,11) + wheel(280,172,6) +
+  `<rect x="168" y="138" width="220" height="16" rx="3" fill="${P.dk}" ${O}/>` +
+  ski(44,182) + bar(120,164,176,152,P.met,4) + bar(120,172,178,160,P.met,4) + bar(126,162,166,124,P.shock,5) + bar(122,164,122,178,P.met,4) +
+  `<path d="M62 158 L72 136 L150 118 L218 112 L238 142 L176 158 Z" fill="#2a6fb0" ${O}/>` +
+  `<path d="M76 140 L150 124 L156 132 L80 148 Z" fill="#fff" opacity=".9"/>` +
+  `<path d="M70 146 L84 142" stroke="${P.lamp}" stroke-width="5" stroke-linecap="round"/>` +
+  `<path d="M194 114 L204 96 L216 98 L214 116 Z" fill="${P.glass}" ${O}/>` +
+  `<path d="M236 122 L340 124 L352 138 L236 138 Z" fill="${P.seat}" ${O}/>` +
+  bar(226,130,236,92,P.dk,4) + bar(228,92,248,92,'#1f2730',4) +
+  rider({hip:[262,98], sh:[246,56], hand:[238,92], knee:[258,124], foot:[248,152]}, '#1f2730', '#2a6fb0'),
+
+mountain: () =>
+  track(150,148,252,32,9,13) + line(166,172,386,172,P.met,4) + wheel(166,164,10) + wheel(386,164,12) +
+  `<rect x="150" y="136" width="256" height="14" rx="3" fill="${P.dk}" ${O}/>` +
+  ski(56,170) + bar(116,166,166,152,P.met,4) + bar(116,172,168,160,P.met,4) + bar(120,164,156,126,P.shock,5) +
+  `<path d="M70 160 L82 138 L160 120 L214 116 L230 142 L160 160 Z" fill="#e2531b" ${O}/>` +
+  `<path d="M86 144 L160 128 L166 136 L90 152 Z" fill="#1f2730" opacity=".85"/>` +
+  `<rect x="230" y="124" width="72" height="14" rx="4" fill="${P.seat}" ${O}/>` +
+  bar(222,134,230,70,P.dk,4) + bar(222,70,242,70,'#1f2730',4) +
+  rider({hip:[256,94], sh:[240,52], hand:[230,72], knee:[252,122], foot:[244,148]}, '#1b8a6b', '#f2f2f2') +
+  // powder
+  `<path d="M0 178 Q40 168 80 176 Q120 168 170 178 Q240 170 300 178 Q360 168 420 176 L420 200 L0 200 Z" fill="var(--snow)"/>` +
+  `<circle cx="404" cy="150" r="12" fill="#fff" opacity=".85"/><circle cx="414" cy="132" r="9" fill="#fff" opacity=".7"/><circle cx="396" cy="128" r="7" fill="#fff" opacity=".6"/>`,
+
+electric: () => shadow(36,384) +
+  track(176,152,206,28,4,12) + line(192,174,366,174,P.met,4) + wheel(192,166,10) + wheel(366,166,11) +
+  `<rect x="168" y="138" width="220" height="16" rx="3" fill="${P.dk}" ${O}/>` +
+  ski(40,180) + bar(120,164,176,152,P.met,4) + bar(120,172,178,160,P.met,4) + bar(126,162,166,124,P.shock,5) +
+  `<rect x="200" y="114" width="126" height="26" rx="5" fill="#23303c" ${O}/>` +
+  `<path d="M262 118 L252 130 L262 130 L256 140 L272 126 L262 126 L268 118 Z" fill="#4cc38a"/>` +
+  `<path d="M60 158 Q64 136 100 128 L216 114 Q236 116 240 142 L170 158 Z" fill="#e9eef3" ${O}/>` +
+  `<path d="M74 146 L224 126 L228 132 L78 152 Z" fill="#1baf7a"/>` +
+  `<path d="M70 146 L88 142" stroke="${P.lamp}" stroke-width="5" stroke-linecap="round"/>` +
+  `<path d="M200 116 L210 98 L222 100 L218 118 Z" fill="${P.glass}" ${O}/>` +
+  `<path d="M240 110 L350 112 L358 124 L240 124 Z" fill="${P.seat}" ${O}/>` +
+  bar(228,128,236,94,P.dk,4) + bar(230,94,250,94,'#1f2730',4) +
+  rider({hip:[288,108], sh:[270,66], hand:[240,94], knee:[256,102], foot:[244,136]}, '#1f2730', '#1baf7a'),
+
+snowbike: () => shadow(36,392) +
+  track(258,148,134,32,6,12) + wheel(272,164,12) + wheel(376,164,12) + bar(296,140,350,150,P.met,5) +
+  ski(36,150) + bar(118,178,156,92,P.met,6) +
+  `<rect x="176" y="118" width="62" height="38" rx="5" fill="${P.dk}" ${O}/>` +
+  bar(230,146,300,148,P.met,5) +
+  `<path d="M156 98 L232 94 L250 112 L164 122 Z" fill="#2f86c8" ${O}/>` +
+  `<path d="M232 98 L334 104 L336 114 L240 112 Z" fill="${P.seat}" ${O}/>` +
+  `<path d="M300 106 L356 104 L352 118 L310 118 Z" fill="#2f86c8" ${O}/>` +
+  bar(154,94,160,76,P.dk,4) + bar(150,76,172,76,'#1f2730',4) +
+  rider({hip:[214,86], sh:[192,48], hand:[164,76], knee:[206,116], foot:[204,146], headdx:-6}, '#f2c12e', '#1f2730'),
+
+posture: () => {
+  // a modern sled shell with two riders overlaid
+  const sled = track(176,152,206,28,4,12) + `<rect x="168" y="138" width="220" height="16" rx="3" fill="${P.dk}" ${O}/>` + ski(44,182) +
+    `<path d="M62 158 L72 136 L150 118 L218 112 L238 142 L176 158 Z" fill="#9aa8b6" ${O}/>` +
+    `<path d="M236 122 L352 124 L360 138 L236 138 Z" fill="${P.seat}" ${O}/>`;
+  const old = `<g opacity=".55">` + bar(236,128,262,96,'#8a97a5',4) + rider({hip:[312,120], sh:[300,74], hand:[262,96], knee:[276,106], foot:[268,136]}, '#7d8996', '#8a97a5') + `</g>`;
+  const nu = bar(226,130,236,92,'#c2410c',4) + rider({hip:[262,98], sh:[246,56], hand:[238,92], knee:[258,124], foot:[248,152]}, '#e2531b', '#c2410c');
+  const arrow = `<path d="M330 36 L278 36" stroke="#16212d" stroke-width="2.5" marker-end="url(#arr)"/><text x="408" y="22" text-anchor="end" font-family="Inter" font-size="13" font-weight="600" fill="#16212d">rider moves forward</text>`;
+  return `<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#16212d"/></marker></defs>` + shadow(40,384) + sled + old + nu + arrow;
+}
+};
+
+function drawing(key, opts = {}){
+  const bg = opts.bare ? '' : hills + ground;
+  const vb = opts.vb || '0 0 420 200';
+  return `<svg viewBox="${vb}" role="img" aria-label="${opts.label || ''}"${opts.bare ? ' preserveAspectRatio="xMidYMax meet"' : ''}>${bg}${ART[key]()}</svg>`;
+}
+$$('figure.plate[data-art]').forEach(f => {
+  const cap = f.querySelector('figcaption b');
+  f.insertAdjacentHTML('afterbegin', drawing(f.dataset.art, {label: 'Illustration: ' + (cap ? cap.textContent : '')}));
+});
+document.querySelectorAll('figure.plate[data-art]').forEach(f => f.setAttribute('aria-label', ''));
+
+/* hero parade: silhouettes, oldest to newest */
+$('#heroParade').innerHTML = ['eliason','first59','boom70','race80','rev03','mountain'].map(k =>
+  `<svg viewBox="20 30 400 160" preserveAspectRatio="xMidYMax meet"><g style="filter:brightness(0) invert(1)" opacity=".16">${ART[k]()}</g></svg>`).join('');
+
+/* line-up */
+const LINEUP = [
+  ['lombard','1901','Steam log hauler','tinkerers'],
+  ['modelT','1920s','Model T on skis','tinkerers'],
+  ['eliason','1924','Motor toboggan','tinkerers'],
+  ['b7','1937','Enclosed snow bus','snowbuses'],
+  ['snotraveler','1956','Steel work sled','personal'],
+  ['first59','1959','One-person sled','personal'],
+  ['boom70','c. 1970','Boom-era trail sled','boom'],
+  ['race80','1980s','Independent front end','performance'],
+  ['rev03','2003','Rider-forward','modern'],
+  ['mountain','2020s','Turbo mountain sled','today'],
+  ['snowbike','2010s','Snow bike','today'],
+  ['electric','2020s','Electric sled','today'],
+];
+$('#lineup').innerHTML = LINEUP.map(([k,y,t,sec]) =>
+  `<a href="#${sec}"><figure class="plate mini">${drawing(k,{label:'Illustration: '+t})}<figcaption><b><span class="yr">${y}</span>${t}</b></figcaption></figure></a>`).join('');
+
+/* =================================================================
+   OVERVIEW TIMELINE
+   ================================================================= */
+const ERAS = [
+  [1900,1935,'Tinkerers','tinkerers'],
+  [1935,1955,'Snow buses','snowbuses'],
+  [1955,1965,'Personal sled','personal'],
+  [1965,1973,'Boom','boom'],
+  [1973,1985,'Shakeout','bust'],
+  [1985,2000,'Horsepower','performance'],
+  [2000,2015,'Cleaner','modern'],
+  [2015,2027,'Today','today'],
+];
+const EVENTS = [
+  [1901,'Lombard steam log hauler','Tracks behind, steering runners in front: the layout every sled still uses.','tinkerers'],
+  [1916,'Muscott motor-sleigh patent','Skis in front, a track behind, patented in Michigan.','tinkerers'],
+  [1917,'"Snowmobile" named','Virgil White applies to patent his Model T snow kit and calls it a snowmobile.','tinkerers'],
+  [1922,'Teen builds a propeller sleigh','J.-A. Bombardier, 15, in Valcourt, Quebec.','tinkerers'],
+  [1924,'Eliason motor toboggan','A one-person toboggan with an engine, a track and steering skis.','tinkerers'],
+  [1937,'Bombardier B7','Patented sprocket-and-track drive; a 7-seat snow bus.','snowbuses'],
+  [1942,'B12 and wartime machines','12-seat snow buses; Bombardier\'s Penguin and the U.S. Weasel.','snowbuses'],
+  [1956,'Polaris Sno-Traveler','Built in Roseau, Minnesota, and sold to a lumberyard owner.','personal'],
+  [1959,'First Ski-Doo','The small one-person sled goes on sale: 7 hp, $900, 225 built.','personal'],
+  [1960,'1,200 miles across Alaska','Edgar Hetteen proves sleds can travel; he founds Arctic Cat.','personal'],
+  [1964,'Eagle River Derby','The famous oval race starts in Wisconsin.','boom'],
+  [1968,'North Pole by sled','Ralph Plaisted\'s team reaches the Pole; Yamaha enters.','boom'],
+  [1971,'Sales peak','About 495,000 sleds in the 1970–71 season; 100+ brands.','boom'],
+  [1973,'Oil crisis','Fuel prices and recession start the shakeout.','bust'],
+  [1981,'Arctic Cat\'s parent bankrupt','Revived as Arctco in 1983.','bust'],
+  [1984,'John Deere quits','Big outsiders leave; four major makers remain.','bust'],
+  [1980,'Independent front suspension','The Polaris TX-L Indy is the first production sled with it.','performance'],
+  [1988,'100 hp','Arctic Cat Wildcat: first production sled past 100 hp.','performance'],
+  [1998,'Snocross at the X Games','Racing with jumps reaches a TV audience.','performance'],
+  [2002,'EPA emission rules','Phased in through 2012.','modern'],
+  [2003,'REV and RX-1','Rider-forward chassis; first performance four-stroke.','modern'],
+  [2015,'Snow bikes go mainstream','Polaris buys Timbersled.','today'],
+  [2022,'Electric sleds deliver','Taiga delivers its first customer sleds in March.','today'],
+  [2025,'Yamaha exits; Arctic Cat sold','Yamaha\'s last model year; Arctic Cat sold and restarted. Three big makers remain.','today'],
+];
+function drawTimeline(){
+  const svg = $('#tlSvg');
+  const W = 1080, H = 230, L = 20, R = 20, y0 = 150;
+  const x = yr => L + (yr - 1900) / (2027 - 1900) * (W - L - R);
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  let s = '';
+  const tints = ['var(--surface-2)','var(--data-soft)'];
+  ERAS.forEach(([a,b,name,id], i) => {
+    s += `<g class="band"><a href="#${id}"><rect x="${x(a)}" y="${y0-8}" width="${x(b)-x(a)-2}" height="16" rx="3" fill="${tints[i%2]}"/>` +
+         `<text x="${(x(a)+x(b))/2}" y="${y0+30}" text-anchor="middle" fill="var(--ink-2)">${name}</text></a></g>`;
+  });
+  for (let yr = 1900; yr <= 2020; yr += 20) s += `<text class="yr" x="${x(yr)}" y="${y0+52}" text-anchor="middle">${yr}</text><line x1="${x(yr)}" x2="${x(yr)}" y1="${y0+8}" y2="${y0+38}" stroke="var(--line)"/>`;
+  // labels alternate height to avoid collisions
+  const sorted = EVENTS.slice().sort((a,b) => a[0]-b[0]);
+  const lastAt = [-999,-999,-999,-999];
+  sorted.forEach(([yr,title,desc,sec]) => {
+    const cx = x(yr);
+    let lvl = 0; while (lvl < 3 && cx - lastAt[lvl] < 92) lvl++;
+    lastAt[lvl] = cx;
+    const ly = y0 - 22 - lvl * 30;
+    s += `<g class="ev" tabindex="0" role="link" data-sec="${sec}" data-tip="<b>${yr} · ${title}</b>${desc}" aria-label="${yr}: ${title}. ${desc}">` +
+         `<line x1="${cx}" x2="${cx}" y1="${ly+4}" y2="${y0-6}" stroke="var(--line)"/>` +
+         `<text class="lbl" x="${cx}" y="${ly}" text-anchor="middle">${yr}</text>` +
+         `<circle cx="${cx}" cy="${y0}" r="6"/><rect x="${cx-14}" y="${ly-14}" width="28" height="${y0-ly+22}" fill="transparent"/></g>`;
+  });
+  svg.innerHTML = s;
+  svg.querySelectorAll('.ev').forEach(g => {
+    g.addEventListener('mousemove', e => showTip(g.dataset.tip, e.clientX, e.clientY));
+    g.addEventListener('mouseleave', hideTip);
+    g.addEventListener('focus', () => { const r = g.getBoundingClientRect(); showTip(g.dataset.tip, r.left, r.bottom); });
+    g.addEventListener('blur', hideTip);
+    const go = () => { hideTip(); document.getElementById(g.dataset.sec).scrollIntoView(); };
+    g.addEventListener('click', go);
+    g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+  });
+}
+drawTimeline();
+
+/* =================================================================
+   SALES CHART
+   ================================================================= */
+/* [first year of the season, units sold worldwide, true = ISMA industry figure] */
+const SALES = [
+  [1959,225,false],[1962,10000,false],[1964,35000,false],[1965,60000,false],[1966,120000,false],[1967,167000,false],
+  [1968,257000,false],[1969,453000,false],[1970,495000,false],[1971,460000,false],[1972,450000,false],[1973,435000,false],
+  [1978,267000,false],[1982,87000,false],[1995,252324,true],[1996,260000,false],[1999,208000,false],
+  [2004,173733,true],[2009,111492,true],[2013,157106,true],[2014,150713,true],[2017,124786,true],[2019,123862,true],
+  [2020,133444,true],[2021,130644,true],[2022,124769,true],[2023,112650,true],[2024,92387,true],[2025,93789,true]
+];
+const SALES_NOTE = 'Filled dots are figures from the International Snowmobile Manufacturers Association (ISMA, from 1995–96). Hollow dots are rough industry estimates from period sources; 1959–60 counts Ski-Doo alone. Dotted stretches are straight joins across years with no reliable figures (1974–78 and 1983–94), not data. A season runs fall to spring.';
+function drawSales(){
+  if (!SALES.length) return;
+  const W = 900, H = 320, m = {l:56, r:16, t:20, b:34};
+  const xs = SALES.map(d => d[0]), maxY = 550000;
+  const x0 = Math.min(...xs), x1 = Math.max(...xs);
+  const X = v => m.l + (v - x0) / (x1 - x0) * (W - m.l - m.r);
+  const Y = v => m.t + (1 - v / maxY) * (H - m.t - m.b);
+  let s = '';
+  for (let v = 0; v <= 500000; v += 100000) s += `<line class="grid-line" x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}"/><text class="axis-text" x="${m.l-8}" y="${Y(v)+4}" text-anchor="end">${v ? (v/1000)+'k' : '0'}</text>`;
+  for (let yr = Math.ceil(x0/10)*10; yr <= x1; yr += 10) s += `<text class="axis-text" x="${X(yr)}" y="${H-10}" text-anchor="middle">${yr}</text>`;
+  const pts = SALES.map(d => `${X(d[0]).toFixed(1)},${Y(d[1]).toFixed(1)}`);
+  s += `<path class="series-area" d="M${X(x0)},${Y(0)} L${pts.join(' L')} L${X(x1)},${Y(0)} Z"/>`;
+  // solid where seasons are close together; dashed across gaps with no figures
+  for (let i = 1; i < SALES.length; i++) {
+    const gap = SALES[i][0] - SALES[i-1][0] > 3;
+    s += `<path class="series" d="M${pts[i-1]} L${pts[i]}"${gap ? ' stroke-dasharray="2 6"' : ''}/>`;
+  }
+  SALES_ANNO.forEach(([yr, txt, dy, anchor]) => {
+    const d = SALES.find(r => r[0] === yr); if (!d) return;
+    const px = X(yr), py = Y(d[1]);
+    s += `<line class="anno-line" x1="${px}" x2="${px}" y1="${py-6}" y2="${py+dy+4}"/><text class="anno" x="${px + (anchor==='end'?-4:anchor==='start'?4:0)}" y="${py+dy}" text-anchor="${anchor||'middle'}">${txt}</text>`;
+  });
+  SALES.forEach(d => { s += `<circle cx="${X(d[0])}" cy="${Y(d[1])}" r="3.5" ${d[2] ? 'fill="var(--data)"' : 'fill="var(--surface)" stroke="var(--data)" stroke-width="1.5"'}/>`; });
+  s += `<line class="xhair" id="sX" y1="${m.t}" y2="${H-m.b}" style="display:none"/><circle class="dot" id="sD" r="5" style="display:none"/>`;
+  s += `<rect id="sHit" x="${m.l}" y="${m.t}" width="${W-m.l-m.r}" height="${H-m.t-m.b}" fill="transparent"/>`;
+  $('#salesChart').innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Line chart of annual snowmobile sales: a peak near 495,000 in 1970–71, a low near 87,000 in 1982–83, a second peak near 260,000 in 1996–97, then a slow decline to about 93,000 by 2025–26.">${s}</svg>`;
+  const svg = $('#salesChart svg'), hit = $('#sHit'), xh = $('#sX'), dot = $('#sD');
+  function move(e){
+    const r = svg.getBoundingClientRect();
+    const vx = (e.clientX - r.left) / r.width * W;
+    let best = SALES[0]; SALES.forEach(d => { if (Math.abs(X(d[0]) - vx) < Math.abs(X(best[0]) - vx)) best = d; });
+    xh.setAttribute('x1', X(best[0])); xh.setAttribute('x2', X(best[0])); xh.style.display = '';
+    dot.setAttribute('cx', X(best[0])); dot.setAttribute('cy', Y(best[1])); dot.style.display = '';
+    showTip(`<b>${seasonLabel(best[0])}</b>${best[1].toLocaleString('en-US')} sleds${best[2] ? '' : ' (rough estimate)'}`, e.clientX, e.clientY);
+  }
+  hit.addEventListener('mousemove', move);
+  hit.addEventListener('mouseleave', () => { xh.style.display = 'none'; dot.style.display = 'none'; hideTip(); });
+  $('#tblSales').innerHTML = `<table><thead><tr><th>Season</th><th style="text-align:right">Sleds sold</th><th>Quality</th></tr></thead><tbody>` +
+    SALES.map(d => `<tr><td>${seasonLabel(d[0])}</td><td class="n">${d[1].toLocaleString('en-US')}</td><td>${d[2] ? 'Industry figure' : 'Rough estimate'}</td></tr>`).join('') + `</tbody></table>`;
+  $('#salesNote').innerHTML = SALES_NOTE;
+}
+const SALES_ANNO = [
+  [1970,'Peak: ~495,000 (1970–71)',-12,'start'],
+  [1982,'Low: ~87,000 (1982–83)',22,'middle'],
+  [1996,'Second peak: ~260,000',-12,'start'],
+  [2024,'~92,000 today',24,'end'],
+];
+const seasonLabel = y => y + '–' + String(y + 1).slice(2);
+
+$$('.viewtoggle').forEach(b => b.addEventListener('click', () => {
+  const t = document.getElementById(b.dataset.table); t.classList.toggle('show');
+  b.textContent = t.classList.contains('show') ? 'Hide table' : 'Show table';
+}));
+
+/* =================================================================
+   BRAND LANES
+   ================================================================= */
+const LANES = [
+  {name:'Ski-Doo (Bombardier → BRP)', from:1959, to:2027, live:true, marks:[[1959,'First Ski-Doo sold'],[1971,'Bombardier buys Moto-Ski'],[2003,'Recreational products spun off as BRP'],[2027,'Still building, with Lynx']]},
+  {name:'Lynx (Finland; BRP)', from:1968, to:2027, live:true, marks:[[1968,'First Lynx built in Kurikka, Finland'],[1989,'Bought by Bombardier']]},
+  {name:'Polaris', from:1956, to:2027, live:true, marks:[[1956,'First Sno-Traveler (built winter 1955–56)'],[1980,'Indy brings independent front suspension'],[2015,'Buys Timbersled snow bikes']]},
+  {name:'Arctic Cat', from:1962, to:2027, live:true, marks:[[1962,'First Arctic Cat'],[1981,'Arctic Enterprises files for bankruptcy'],[1983,'Revived as Arctco (renamed Arctic Cat Inc. in 1996)'],[2017,'Bought by Textron'],[2025,'Sold by Textron after a 2024 production pause; factory restarts in August']]},
+  {name:'Yamaha', from:1968, to:2025, live:false, marks:[[1968,'First sled, the SL350'],[2003,'RX-1, first performance four-stroke'],[2025,'Last model year']]},
+  {name:'John Deere', from:1972, to:1984, live:false, marks:[[1972,'First model year'],[1984,'Last model year; line sold to Polaris']]},
+  {name:'Taiga (electric)', from:2022, to:2027, live:true, ev:true, marks:[[2022,'First customer deliveries']]},
+  {name:'100+ other boom-era brands', from:1962, to:1982, live:false, marks:[[1971,'Moto-Ski bought by Bombardier']]},
+];
+function drawLanes(){
+  const W = 900, rowH = 30, top = 14, L = 196, R = 16, H = top + LANES.length * rowH + 30;
+  const X = yr => L + (yr - 1954) / (2027 - 1954) * (W - L - R);
+  let s = '';
+  for (let yr = 1960; yr <= 2020; yr += 10) s += `<line class="grid-line" x1="${X(yr)}" x2="${X(yr)}" y1="${top-6}" y2="${H-26}"/><text class="axis-text" x="${X(yr)}" y="${H-8}" text-anchor="middle">${yr}</text>`;
+  LANES.forEach((ln, i) => {
+    const y = top + i * rowH;
+    s += `<text class="lane-name" x="${L-10}" y="${y+15}" text-anchor="end">${ln.name}</text>`;
+    s += `<rect class="lane-bar ${ln.ev ? 'ev' : ln.live ? '' : 'gone'}" x="${X(ln.from)}" y="${y+5}" width="${Math.max(4, X(ln.to)-X(ln.from))}" height="14" rx="4"/>`;
+    ln.marks.forEach(([yr, txt]) => {
+      s += `<g class="mark" tabindex="0" data-tip="<b>${yr} · ${ln.name.split(' (')[0]}</b>${txt}" aria-label="${yr}: ${txt}"><circle class="v" cx="${X(yr)}" cy="${y+12}" r="5"/><circle cx="${X(yr)}" cy="${y+12}" r="12" fill="transparent"/></g>`;
+    });
+  });
+  const svg = $('#laneSvg');
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.innerHTML = s;
+  svg.querySelectorAll('.mark').forEach(g => {
+    g.addEventListener('mousemove', e => showTip(g.dataset.tip, e.clientX, e.clientY));
+    g.addEventListener('mouseleave', hideTip);
+    g.addEventListener('focus', () => { const r = g.getBoundingClientRect(); showTip(g.dataset.tip, r.left, r.bottom); });
+    g.addEventListener('blur', hideTip);
+  });
+}
+drawLanes();
+
+/* =================================================================
+   PARTS: then-vs-now mini diagrams
+   ================================================================= */
+const TECH = [
+  {t:'Rear suspension', tags:['1960s: bogie wheels','1970s→: slide rails'],
+   svg: () => {
+     const a = track(20,40,170,30,4,12) + [40,72,104,136,170].map(x => wheel(x,62,7)).join('') + `<text x="105" y="22" text-anchor="middle" font-family="Inter" font-size="12" fill="#16212d">Bogie wheels</text>`;
+     const b = track(230,40,170,30,4,12) + line(246,62,384,62,P.met,4) + wheel(246,55,9) + wheel(384,55,10) + bar(292,60,340,30,P.shock,4) + bar(350,60,372,34,P.shock,4) + `<text x="315" y="22" text-anchor="middle" font-family="Inter" font-size="12" fill="#16212d">Slide rail + shocks</text>`;
+     return `<svg viewBox="0 0 420 86">${a}${b}</svg>`; },
+   p:'Early tracks rode on rows of small wheels on short springs. Slide rails let the whole track pivot on long arms with coil springs and gas shocks, so travel grew from a few inches to 14–16 inches on today\'s sleds.'},
+  {t:'Front suspension', tags:['to 1980: leaf springs','1980→: arms and shocks'],
+   svg: () => {
+     const a = ski(30,180,60) + `<path d="M60 60 Q105 44 150 60" fill="none" stroke="#16212d" stroke-width="3"/>` + bar(105,48,105,20,P.met,5) + `<text x="105" y="14" text-anchor="middle" font-family="Inter" font-size="12" fill="#16212d">Leaf spring</text>`;
+     const b = ski(240,390,60) + bar(312,58,372,40,P.met,4) + bar(312,64,374,50,P.met,4) + bar(316,54,356,20,P.shock,5) + `<text x="315" y="14" text-anchor="middle" font-family="Inter" font-size="12" fill="#16212d">A-arms + shock</text>`;
+     return `<svg viewBox="0 0 420 76">${a}${b}</svg>`; },
+   p:'A leaf spring is a stack of curved steel strips, like on an old truck: tough but stiff. Independent suspension puts each ski on its own pivoting arms with a shock absorber, so one ski can hit a bump without throwing the whole sled.'},
+  {t:'Track length and lug height', tags:['1959: ~15 × 120 in, flat cleats','2027: up to 175 in, 3+ in lugs'],
+   svg: () => {
+     const sc = 1.6, row = (y, len, lug, lbl) => track(20, y, len*sc, 16, lug, 10) + `<text x="${20+len*sc+8}" y="${y+12}" font-family="Inter" font-size="12" fill="#16212d">${lbl}</text>`;
+     return `<svg viewBox="0 0 420 116">${row(10,121,2,'121" trail, 1970s')}${row(44,137,4,'137" trail, 2027')}${row(80,165,9,'165" mountain, 2027')}</svg>`; },
+   p:'Longer tracks with taller lugs (the rubber paddles on the outside) float and dig in deep powder. Trail sleds stayed fairly short for agile handling; mountain sleds grew to 155–175 inches with paddles over 3 inches tall. Bars are drawn to scale with each other.'},
+  {t:'Engines', tags:['1959: 7 hp','1993: ~160 hp','2020s: ~200 hp turbo'],
+   svg: () => {
+     const items = [['1959',7],['c. 1970',40],['1988',105],['1993',160],['2017 turbo',180],['2020s turbo',200]];
+     const max = 210, w = 380, h = 64;
+     return `<svg viewBox="0 0 420 110">` + items.map(([lbl,hp],i) => {
+       const bw = 50, gap = (w - items.length*bw)/(items.length-1), x = 20 + i*(bw+gap), bh = hp/max*h;
+       return `<rect x="${x}" y="${84-bh}" width="${bw}" height="${bh}" rx="4" fill="#2a6fb0"/><text x="${x+bw/2}" y="${80-bh}" text-anchor="middle" font-family="Inter" font-size="11.5" font-weight="600" fill="#16212d">${hp}</text><text x="${x+bw/2}" y="100" text-anchor="middle" font-family="Inter" font-size="11" fill="#16212d">${lbl}</text>`;
+     }).join('') + `</svg>`; },
+   p:'Approximate horsepower of the most powerful production sleds of each period: the first Ski-Doo, a boom-era hot rod, the first sled past 100 hp, the first big triple, and factory turbos. Power went from chainsaw-sized engines to car-sized output, while engines also got far cleaner: today\'s two-strokes use direct injection, and four-strokes and electric motors are common.'},
+];
+$('#techCards').innerHTML = TECH.map(c => `<div class="card"><h4>${c.t}</h4><div>${c.tags.map((t,i) => `<span class="tag${i===c.tags.length-1?' o':''}">${t}</span>`).join('')}</div>${c.svg()}<p>${c.p}</p></div>`).join('');
+
+const THEN_NOW = [
+  ['Engine','7 hp single-cylinder Kohler four-stroke, air-cooled','50–180 hp; two-stroke with direct injection, four-stroke, turbo or electric'],
+  ['Top speed','About 25 mph','80–100+ mph for performance trail sleds'],
+  ['Suspension','Bogie wheels and spring-mounted skis; a few inches of travel','9–10 in front, 12–16 in rear, with adjustable shocks'],
+  ['Steering','Handlebar, no power assist','Handlebar; electric power steering on many models'],
+  ['Starting','Pull rope','Electric start on most; push-button reverse'],
+  ['Price','$900 Canadian, roughly $9,500 Canadian in today\'s money','$6,000–$26,000 MSRP'],
+];
+$('#thenNow').innerHTML = THEN_NOW.map(r => `<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
+
+/* =================================================================
+   PEOPLE
+   ================================================================= */
+const PEOPLE = [
+  ['AL','Alvin Lombard','1856–1937','Maine blacksmith whose 1901 steam log hauler put tracks behind and steering runners in front.'],
+  ['VW','Virgil White','Ford dealer, New Hampshire','Sold Model T snow conversion kits in the 1920s and is credited with coining the word "snowmobile."'],
+  ['CE','Carl Eliason','1899–1979','Wisconsin inventor whose 1924 motor toboggan, patented in 1927, set the pattern for the one-person sled.'],
+  ['JB','Joseph-Armand Bombardier','1907–1964','Quebec mechanic behind the sprocket-and-track drive, the B7 and B12 snow buses, and the Ski-Doo.'],
+  ['EH','Edgar Hetteen','1920–2011','Co-founder of Polaris, then founder of Arctic Cat. Proved sleds could travel with his 1960 Alaska trek.'],
+  ['DJ','David Johnson','Polaris co-founder','Built the first Sno-Traveler in the Roseau shop in the winter of 1955–56, while Edgar Hetteen was away.'],
+  ['RP','Ralph Plaisted','1927–2008','Led the 1968 snowmobile expedition that reached the North Pole.'],
+  ['PP','Pertti Pelto','Anthropologist','His 1973 book The Snowmobile Revolution followed Skolt Sámi reindeer herders in Finland as sleds reshaped their lives.'],
+];
+$('#peopleList').innerHTML = PEOPLE.map(([i,n,y,d]) => `<div class="card person"><div class="ini" aria-hidden="true">${i}</div><div><h4>${n}</h4><div class="yrs">${y}</div><p>${d}</p></div></div>`).join('');
+
+/* sources */
+const SOURCES = [
+  ['Lombard log-hauler patent, US 674,737 (1901)','https://patents.google.com/patent/US674737'],
+  ['Muscott motor-sleigh patent, US 1,188,981 (1916)','https://patents.google.com/patent/US1188981'],
+  ['Snowmobile Hall of Fame: Carl Eliason','https://www.snowmobilehalloffame.com/inductees/carl-eliason/'],
+  ['The Canadian Encyclopedia: Joseph-Armand Bombardier','https://thecanadianencyclopedia.ca/en/article/joseph-armand-bombardier'],
+  ['J. Armand Bombardier Museum: snow vehicles','https://museebombardier.com/en/?p=3781'],
+  ['J. Armand Bombardier Museum: the first Ski-Doo','https://museebombardier.com/en/?p=10378'],
+  ['Ingenium collection: 1959 Ski-Doo','https://collection.ingenium.ca/en/id/1971.0437.001'],
+  ['MNopedia: Polaris snowmobiles','https://www.mnhs.org/mnopedia/search/index/thing/polaris-snowmobiles'],
+  ['Snow Goer: Polaris\'s 1960 Alaska trek','https://snowgoer.com/news-info/polaris-at-60-the-alaskan-breaking-trail-trip/17104/'],
+  ['Snow Goer: snowmobiling\'s 10 most important designs','https://snowgoer.com/news-info/news/snowmobilings-10-most-important-designs/2840/'],
+  ['Snow Goer: the 1988 Arctic Cat Wildcat','https://snowgoer.com/news-info/news/flashback-1988-arctic-cat-wildcat/29825/'],
+  ['Snow Goer: snocross at the 1998 X Games','https://snowgoer.com/news-info/news/8-classic-photos-from-the-1998-snocross-debut-at-the-x-games/31887/'],
+  ['The early 1970s: the golden age of snowmobiles','https://blog.snowmobiletrail.com/mn/2016/10/18/the-early-1970s-the-golden-age-of-snowmobiles/'],
+  ['Ralph Plaisted (Wikipedia)','https://en.wikipedia.org/wiki/Ralph_Plaisted'],
+  ['World Championship Snowmobile Derby (Wikipedia)','https://en.wikipedia.org/wiki/World_Championship_Snowmobile_Derby'],
+  ['John Deere snowmobiles (Wikipedia)','https://en.wikipedia.org/wiki/John_Deere_snowmobiles'],
+  ['BRP: our story (Ski-Doo, Lynx, BRP)','https://brp.com/en/about-brp/our-story.html'],
+  ['Star Tribune: Textron sells Arctic Cat (2025)','https://www.startribune.com/textron-sells-arctic-cat-group-includes-former-executive/601338710'],
+  ['Yamaha: withdrawal from the snowmobile business (2023)','https://global.yamaha-motor.com/news/2023/0628/corporate.html'],
+  ['Polaris 2021 lineup (Matryx)','https://www.polaris.com/en-us/news/product/polaris-introduces-2021-snowmobile-lineup-shocking-the-industry-with-technology-innovation-and-performance/'],
+  ['EPA: snowmobile emission standards','https://www.epa.gov/node/158417'],
+  ['Electrek: Taiga starts deliveries (2022)','https://electrek.co/2022/03/18/taiga-starts-deliveries-electric-snowmobile/'],
+  ['ISMA: snowmobiling facts and sales','https://snowmobile.org/snowmobiling-statistics-and-facts.html'],
+  ['ISMA sales 1996–2015 (in a trails report)','https://www.snowmobileinfo.org/snowmobile-access-docs/assessment-of-wheeled-UTV-use-on-groomed-trails.pdf'],
+  ['Pelto, The Snowmobile Revolution (review)','https://journals.uair.arizona.edu/index.php/arizanthro/article/download/17948/17681'],
+];
+$('#sources').innerHTML = SOURCES.map(([t,u]) => `<li><a href="${u}">${t}</a></li>`).join('');
+
+/* era bar: highlight the section in view */
+const links = $$('#erabar a');
+const byId = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if (!en.isIntersecting) return;
+    links.forEach(a => a.classList.remove('active'));
+    const a = byId.get(en.target.id);
+    if (a) { a.classList.add('active'); const bar = a.parentElement; bar.scrollTo({left: a.offsetLeft - bar.clientWidth/2 + a.offsetWidth/2, behavior:'smooth'}); }
+  });
+}, {rootMargin:'-40% 0px -55% 0px'});
+$$('section.chapter').forEach(s => io.observe(s));
+
+drawSales();
+})();
+</script>
+</body>
+</html>
