@@ -63,7 +63,8 @@ button,input,select{font:inherit;color:inherit}
 .brand{font-family:"Barlow Condensed";font-weight:700;font-size:1.35rem;white-space:nowrap;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px}
 .brand svg{width:22px;height:22px}
 .navlinks{display:flex;gap:2px;min-width:0}
-@media (max-width:540px){.navlinks a:first-child{display:none}.topnav .wrap{gap:8px}}
+.navlinks .s{display:none}
+@media (max-width:540px){.navlinks .l,.brand .bt{display:none}.navlinks .s{display:inline}.navlinks a{padding:6px 7px}.topnav .wrap{gap:8px}}
 .navlinks a{white-space:nowrap;text-decoration:none;color:var(--ink-2);font-size:.86rem;font-weight:500;padding:6px 10px;border-radius:8px}
 .navlinks a:hover,.navlinks a.active{background:var(--surface-2);color:var(--ink)}
 .themebtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;width:34px;height:34px;display:grid;place-items:center;cursor:pointer;flex:none}
@@ -329,9 +330,9 @@ footer p{max-width:900px}
 
 <nav class="topnav" aria-label="Site">
   <div class="wrap">
-    <a class="brand" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2 2.5M12 2l2 2.5M12 22l-2-2.5M12 22l2-2.5"/></svg>Sled School</a>
+    <a class="brand" href="../"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2 2.5M12 2l2 2.5M12 22l-2-2.5M12 22l2-2.5"/></svg><span class="bt">Sled School</span></a>
     <div class="navlinks">
-      <a href="../">Buyer's guide</a><a href="./" class="active" aria-current="page">Model catalog</a>
+      <a href="../"><span class="l">Buyer's guide</span><span class="s">Guide</span></a><a href="./" class="active" aria-current="page"><span class="l">Model catalog</span><span class="s">Catalog</span></a><a href="../history/">History</a>
     </div>
     <span class="navmeta" id="asof">2027 model year</span>
     <div class="menu geo">
